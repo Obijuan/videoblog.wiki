@@ -7,7 +7,7 @@ Los **capitulos anteriores** se estaban documentando en otra wiki. Desde Diciemb
 
 [Capítulos anteriores del videoBlog](http://www.iearobotics.com/wiki/index.php?title=Videoblog)
 
-# Capítulos
+# Videoblogs
 
 | Wiki  |  Vídeo
 |-------|--------
