@@ -1,15 +1,11 @@
-# Introducción
-Hola! Soy obijuan y este es el video blog del 20 de diciembre de 2015. Os voy a hacer una demostración del uso de las herramientas del proyecto icestorm para trabajar con FPGAs
+# Descripción
 
-En marzo del 2015 ocurrió un hecho histórico: es la primera vez que se tienen herramientas libres para hacer el ciclo completo de trabajo con FPGA. Sólo con herramientas libres. Esto es super importante porque ya no dependemos de ningún fabricante y todo el conocimiento lo tenemos disponible.
+Por primera vez en la historia, disponemos de **herramientas libres** para cerrar el ciclo de trabajo con **FPGAs** usando **sólo** software libre. En este vídeo se muestra un ejemplo del uso de las herramientas del [proyecto icestorm](http://www.clifford.at/icestorm/). Se muestra el proceso completo: desde el **código Verilog** hasta la **generación del bitstream** y su descarga en la [Tarjeta icestick](http://www.latticesemi.com/icestick). Ejemplo: un contador de 26 bits
 
-Esta es la web del proyecto
+# Proyecto Icestorm
+A finales de **Mayo del 2015** ocurrió un hecho histórico: es la primera vez que se tienen herramientas libres para **realizar el ciclo completo de trabajo con FPGA usando únicamente herramientas libres**. Esto es super importante porque ya no dependemos de ningún fabricante y todo el conocimiento lo tenemos disponible. A partir de estas herramientas podemos crear cualquier interfaz, o cualquier aplicación que no haya sido prevista por el fabricante
 
-- Web del [proyecto icestorm](http://www.clifford.at/icestorm/)
-
-y navegando podéis acceder a toda la documentación sobre el bitstream
-
-- [documentación](http://www.clifford.at/icestorm/bitdocs-1k/)
+El proyecto se denomina: [proyecto icestorm](http://www.clifford.at/icestorm/), creado por Clifford Wolf. El objetivo fue hacer ingeniería inversa de las FPGAs de Lattice para descifrar el formato del bitstream y poder crear herramientas libres. Y lo más importante: [documentarlo todo](http://www.clifford.at/icestorm/bitdocs-1k/)
 
 De momento estas herramientas sólo nos permiten trabajar con FPGAs de lattice: los modelos xxx y xxxx. Pero al ser libre, entre toda la comunidad iremos aumentándolo a más FPGAs
 
