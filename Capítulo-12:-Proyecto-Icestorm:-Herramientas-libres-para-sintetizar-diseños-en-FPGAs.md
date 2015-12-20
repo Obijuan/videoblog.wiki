@@ -1,3 +1,5 @@
+![](https://github.com/Obijuan/videoblog/raw/master/Video-12-icetorm-fpga/images/tutorial-fpga-logo.png)
+
 # Descripción
 
 Por primera vez en la historia, disponemos de **herramientas libres** para cerrar el ciclo de trabajo con **FPGAs** usando **sólo** software libre. En este vídeo se muestra un ejemplo del uso de las herramientas del [proyecto icestorm](http://www.clifford.at/icestorm/). Se muestra el proceso completo: desde el **código Verilog** hasta la **generación del bitstream** y su descarga en la [Tarjeta icestick](http://www.latticesemi.com/icestick). Como ejemplo se usa un contador de 26 bits
