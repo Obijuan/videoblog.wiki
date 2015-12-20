@@ -7,9 +7,13 @@ Por primera vez en la historia, disponemos de **herramientas libres** para cerra
 # Proyecto Icestorm
 A finales de **Mayo del 2015** ocurrió un hecho histórico: es la primera vez que se tienen herramientas libres para **realizar el ciclo completo de trabajo con FPGA usando únicamente herramientas libres**. Esto es super importante porque ya no dependemos de ningún fabricante y todo el conocimiento lo tenemos disponible. A partir de estas herramientas podemos crear cualquier interfaz, o cualquier aplicación que no haya sido prevista por el fabricante
 
-El proyecto se denomina: [proyecto icestorm](http://www.clifford.at/icestorm/), creado por Clifford Wolf. El objetivo fue hacer ingeniería inversa de las FPGAs de Lattice para descifrar el formato del bitstream y poder crear herramientas libres. Y lo más importante: [documentarlo todo](http://www.clifford.at/icestorm/bitdocs-1k/)
+El proyecto se denomina: [proyecto icestorm](http://www.clifford.at/icestorm/), creado por **Clifford Wolf**. El objetivo fue hacer ingeniería inversa de las **FPGAs de Lattice** para descifrar el **formato del bitstream** y poder crear herramientas libres. Y lo más importante: [documentarlo todo](http://www.clifford.at/icestorm/bitdocs-1k/)
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-12-icetorm-fpga/images/icestick-1.png)
 
 De momento estas herramientas sólo nos permiten trabajar con FPGAs de lattice: los modelos xxx y xxxx. Pero al ser libre, entre toda la comunidad iremos aumentándolo a más FPGAs
+
+
 
 # Ejemplo completo: un contador
 
