@@ -50,9 +50,54 @@ assign leds = cont[N-1: N-6];
 endmodule
 ```
 
-Para hacer la simulación usamos las herramientas icarus verilog y gtkwave. Yo tengo aquí creado un fichero Makefile que me ejecuta todos los comandos. Así, para simular haríamos:
+Se trata de un **contador paramétrico**, donde **N** indica el número de bits. Sólo con cambiar este parámetro, generamos un contador de distinto tamaño.
 
-$ make sim
+Para la **simulación** usamos las herramientas [icarus verilog](http://iverilog.icarus.com/) y [gtkwave](http://gtkwave.sourceforge.net/). Ejecutamos la simulación con el comando:
+
+    $ make sim
+
+Se nos abre automáticamente **gtkwave** con el resultado de la simulación. Podemos ver cómo el contador se incrementa con cada flanco de subida de reloj. En la simulación, para que vaya más rápido, se ha usado un contador de 6 bits (El banco de pruebas intancia un contador de 6 bits).
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-12-icetorm-fpga/images/video-12-counter-sim.png)
+
+Para realizar simulaciones es necesario crear un **banco de pruebas**. En este caso tenemos contador_tb.v:
+
+```verilog
+`timescale 100 ns / 10 ns
+`default_nettype none
+
+module contador_tb;
+
+localparam N = 6;  //-- Numero de bits del contador
+
+reg clk = 0;
+
+wire [4:0] leds;
+
+//-- Clock generator
+always
+  # 0.5 clk <= ~clk;
+
+  contador #(
+             .N(N)
+  )  CONT0 (
+             .clk(clk),
+             .leds(leds)
+  );
+
+initial begin
+
+      //-- File where to store the simulation
+      $dumpfile("contador_tb.vcd");
+      $dumpvars(0, contador_tb);
+
+      #200 $display("END of the simulation");
+      $finish;
+    end
+
+endmodule
+```
+En este banco de pruebas se **genera la señal de reloj**, se instancia un **contador de 6 bits**, se almacenan los resultados de la simulación en el fichero contador_tb.vcd y se espera a que transcurran **200 periodos de reloj** (Cada **periodo** se ha configurado para ser de **100ns**)
 
 Lo interesante es lo sintetizar el circuito:
 
