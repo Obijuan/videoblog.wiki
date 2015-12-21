@@ -21,7 +21,7 @@ Estas FPGAs pasan a formar parte del **Patrimonio Tecnologico de la humanidad**.
 
 Como ejemplo de funcionamiento de las herramientas, simularemos y sintentizaremos un **contador de 26 bits** en la tarjeta Icestick, que muestra el valor de los 5 bits más significativos por los leds. 
 
-El primer paso es tener diseñado del circuito digital (en este caso el contador) usando un **lenguaje de descripción hardware**. Las herramientas libres de icestorm utilizan **Verilog**. El código es el siguiente:
+El primer paso es tener diseñado del circuito digital (en este caso el contador) usando un **lenguaje de descripción hardware**. Las herramientas libres de icestorm utilizan **Verilog**. El código del contador es el siguiente:
 
 ```verilog
 module contador #(
