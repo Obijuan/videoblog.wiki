@@ -115,11 +115,14 @@ Tarda 3 segundos. ¡Ya tenemos nuestro contador!
 
 Lo vamos a modificar, pasando de 26 a 28 bits para que vaya más lento.  Como es un diseño paramétrico, sólo cambiamos el parámetro N. Grabamos. Hacemos make prog... y listo!
 
-# Aprender verilog
+# Para aprender más
 
--Tutorial verilog
+Todavía hay poca información sobre las FPGAs libres. Para aprender más podéis recucurir a:
 
--Lista de FPGA-wars
+* [Diseño Digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki): Tutorial para aprender verilog y diseño digital usando sólo herramientas libres.
+
+* [Comunidad FPGA-wars: explorando el lado libre](https://groups.google.com/forum/#!forum/fpga-wars-explorando-el-lado-libre). Grupo donde compartir información, preguntar, hacer compras conjuntas sobre todo lo relacionado con las FPGAs libres
+
 
 
 
