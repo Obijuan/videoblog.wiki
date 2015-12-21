@@ -13,7 +13,7 @@ El proyecto se denomina: [proyecto icestorm](http://www.clifford.at/icestorm/), 
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-12-icetorm-fpga/images/icestick-1.png)
 
-De momento estas herramientas sólo nos permiten trabajar con las FPGAs de Lattice iCE40: los modelos HX1K-TQ144 y HX8K-CT256. Al ser un proyecto libre, la comunidad lo irá aumentando poco a poco. Ahora depende de nosotros.
+De momento estas herramientas sólo nos permiten trabajar con las **FPGAs de Lattice iCE40**: los modelos **HX1K-TQ144** y **HX8K-CT256**. Al ser un proyecto libre, la comunidad lo irá aumentando poco a poco. Ahora depende de nosotros.
 
 Estas FPGAs pasan a formar parte del **Patrimonio Tecnologico de la humanidad**.
 
