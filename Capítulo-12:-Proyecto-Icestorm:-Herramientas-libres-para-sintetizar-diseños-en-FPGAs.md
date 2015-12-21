@@ -1,6 +1,6 @@
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-12-icetorm-fpga/images/tutorial-fpga-logo.png)
 
-[https://github.com/Obijuan/videoblog/tree/master/Video-12-icetorm-fpga](Acceso al repositorio)
+[Acceso al repositorio](https://github.com/Obijuan/videoblog/tree/master/Video-12-icetorm-fpga)
 
 # Descripción
 
