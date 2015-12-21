@@ -99,17 +99,19 @@ endmodule
 ```
 En este banco de pruebas se **genera la señal de reloj**, se instancia un **contador de 6 bits**, se almacenan los resultados de la simulación en el fichero contador_tb.vcd y se espera a que transcurran **200 periodos de reloj** (Cada **periodo** se ha configurado para ser de **100ns**)
 
-Lo interesante es lo sintetizar el circuito:
+Pero lo interesante viene ahora: **Sintetizar el circuito**. Vamos a generar un circuito contador real, con existencia físcia. Esto es lo que no se podía hacer con herramientas libres, hasta ahora
 
-$ make sint
+Para ello ejecutamos el comando:
 
-Fijaros lo rápido que lo ha hecho.
+    $ make sint
 
-Ahora ya sólo queda configurar la FPGA:
+¡Fijaros qué rápido se ha generado!. Nos ha aparecido un nuevo fichero: **contador.bin**, que es el **bitstream** con la información para configurar la FPGA. 
 
-$ make prog
+Ahora ya sólo queda configurar la FPGA con el comando:
 
-Tarda 3 segundos y ya tenemos nuestro contador aquí.
+    $ make prog
+
+Tarda 3 segundos. ¡Ya tenemos nuestro contador!
 
 Lo vamos a modificar, pasando de 26 a 28 bits para que vaya más lento.  Como es un diseño paramétrico, sólo cambiamos el parámetro N. Grabamos. Hacemos make prog... y listo!
 
