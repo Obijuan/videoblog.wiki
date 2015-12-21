@@ -11,15 +11,18 @@ El proyecto se denomina: [proyecto icestorm](http://www.clifford.at/icestorm/), 
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-12-icetorm-fpga/images/icestick-1.png)
 
-De momento estas herramientas sólo nos permiten trabajar con FPGAs de lattice: los modelos xxx y xxxx. Pero al ser libre, entre toda la comunidad iremos aumentándolo a más FPGAs
+De momento estas herramientas sólo nos permiten trabajar con las FPGAs de Lattice iCE40: los modelos HX1K-TQ144 y HX8K-CT256. Al ser un proyecto libre, la comunidad lo irá aumentando poco a poco. Ahora depende de nosotros.
 
-
+Estas FPGAs pasan a formar parte del **Patrimonio Tecnologico de la humanidad**.
 
 # Ejemplo completo: un contador
 
-Os voy a hacer un ejemplo completo. Utilizaremos la placa icestick que tiene la FPGA modelo xxx y 5 leds: 4 rojos y 1 verde. Sintetizaremos y cargaremos un contador hardware, mostrando la cuenta por los leds.
+Como ejemplo de funcionamiento de las herramientas, simularemos y sintentizaremos un **contador de 26 bits** en la tarjeta Icestick, que muestra el valor de los 5 bits más significativos por los leds. 
 
-El código Verilog es este. No voy a entrar en detalles. Es la manera en la que describimos el hardware.
+El primer paso es tener diseñado el circuito digital (en este caso el contador) usando un lenguaje de descripción hardware. Las herramientas libres de icestorm utilizan Verilog. El código es el siguiente:
+
+```verilog
+```
 
 Para hacer la simulación usamos las herramientas icarus verilog y gtkwave. Yo tengo aquí creado un fichero Makefile que me ejecuta todos los comandos. Así, para simular haríamos:
 
