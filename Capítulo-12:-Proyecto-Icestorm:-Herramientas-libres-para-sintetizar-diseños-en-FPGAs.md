@@ -107,7 +107,7 @@ Para ello ejecutamos el comando:
 
 ¡Fijaros qué rápido se ha generado!. Nos ha aparecido un nuevo fichero: **contador.bin**, que es el **bitstream** con la información para configurar la FPGA. 
 
-Ahora ya sólo queda configurar la FPGA con el comando:
+Ahora ya sólo queda **configurar la FPGA** con el comando:
 
     $ make prog
 
