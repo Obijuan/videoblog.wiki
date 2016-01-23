@@ -1,6 +1,6 @@
 ![](https://github.com/Obijuan/videoblog/raw/master/doc/Videoblog-pildoras-conocimiento-2.png)
 
-# Introducción
+# VideoBlog: Píldoras de conocimiento
 En estos vídeos cortos mostraré cosas que me parecen interesantes: **píldoras de conocimiento**, demostraciones, últimas novedades, noticias, etc. Siempre la temática en común es **Software libre**, **hardware libre** y **patrimonio tecnológico de la humanidad**. No estoy interesado en la tecnología que no es libre.
 
 # Capítulos anteriores
