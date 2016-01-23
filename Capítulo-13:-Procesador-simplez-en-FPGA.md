@@ -1,2 +1,11 @@
 ![](https://github.com/Obijuan/videoblog/raw/master/video-13-simplez-fpga/images/icestick-simplez-2.png)
 
+# Descripción
+
+En las **FPGAs** podemos implementar cualquier **circuito digital**, como por ejemplo un **microprocesador**. Yo he implementado [el procesador educacional Símplez](https://github.com/Obijuan/simplez-fpga/wiki/Procesador-SIMPLEZ-F), creado por el **profesor Gregorio Fernández**. Simplez tiene 8 instrucciones y 512 palabras de memoria. Se ha implementado en lenguaje verilog y sintetizado con las **herramientas libres** del proyecto icestorm. En este videoblog se muestra cómo configurar la FPGA para tener Simplez, y ejemplos de ejecución de programas en él
+
+# Sintetizando a Simplez
+
+TODO
+
+# Enlaces
