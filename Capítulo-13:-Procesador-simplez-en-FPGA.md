@@ -125,7 +125,12 @@ Hola como estas... :-)
   ```
   El modo interactivo funciona como un terminal de comunicaciones. Las teclas que pulsamos se envían por el puerto serie a Simplez. Y todo lo que nos envía simplez se muestra por la pantalla. En este ejemplo, simplez nos devuelve todas las teclas que pulsamos (hace eco)
   
-  Salimos de este modo pulsando la tecla Control-D
+  Salimos de este modo pulsando la tecla **Control-D**
 
 # Enlaces
-* 
+
+* [Diseño Digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki): Tutorial para aprender verilog y diseño digital usando sólo herramientas libres.
+
+* [Comunidad FPGA-wars: explorando el lado libre](https://groups.google.com/forum/#!forum/fpga-wars-explorando-el-lado-libre). Grupo donde compartir información, preguntar, hacer compras conjuntas sobre todo lo relacionado con las FPGAs libres
+
+* [Documentación de Simplez F](https://github.com/Obijuan/simplez-fpga/wiki/Procesador-SIMPLEZ-F)
