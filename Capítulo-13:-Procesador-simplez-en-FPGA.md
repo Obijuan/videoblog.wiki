@@ -14,6 +14,75 @@ En las **FPGAs** podemos implementar cualquier **circuito digital**, como por ej
 
 # Sintetizando a Simplez
 
-TODO
+* Lo primero que hacemos es **clonarlos el repositorio** de github (o hacer un fork y luego clonarlo):
+
+    $ git clone https://github.com/Obijuan/simplez-fpga.git
+
+* Nos metemos en el **directorio simplez-fpga/verilog**
+
+    $ cd simplez-fpga/verilog
+
+* **Ensamblamos** el programa **bootloader** para sintetizar un simplez con ese programa metido en la memoria. Podríamos usar cualquier otro, pero el bootloader nos permite que usemos la herramienta **sboot** para descargar programas fácilmente en simplez:
+
+  ```
+$ ./sasm.py asm/boot.asm 
+Assembler for the SIMPLEZ microprocessor (Version: v1.2)
+Released under the GPL license
+
+OK! Machine code for SIMPLEZ generated
+
+File: prog.list
+Size:   60 words
+  Code: 50 words
+  data: 10 words
+  ```
+  
+  Esto genera el fichero **prog.list** con el **código máquina del bootloader**, que se cargará en la memoria RAM al realizarse la síntesis
+
+* Realizamos la **síntesis**:
+
+    $ make sint
+
+    Nos genera el fichero **simplez.bin** con el **bitstream** para configurar la FPGA
+
+* Configuramos la FPGA:
+
+    $ make prog
+
+  Ahora la **placa icestick tiene un simplez dentro**, con un bootloader en su RAM. Es como si hubiésemos comprado una placa con Simplez en una tienda. Si la desconectamos y la volvemos a conectar, simplez con su bootloader seguirán ahí. Es como nuestro propio arduino pero simplificado
+
+* Hacemos un **test de carga**, para comprobar que está todo ok:
+  ```$ ./sboot.py -t 1
+Test!
+Bootloader ready!!!!
+EXECUTING!!!
+  ``` 
+  Esto carga un programa de ejemplo que está dentro de la **herramienta sboot**. Hará que los leds roten en sentido horario. Nos sirve para comprobar que está todo ok
+
+* **Ensamblamos un programa nuestro**:
+  
+  ```$ ./sasm.py asm/boot_02_sec1.asm -o sec1.list
+Assembler for the SIMPLEZ microprocessor (Version: v1.2)
+Released under the GPL license
+
+OK! Machine code for SIMPLEZ generated
+
+File: sec1.list
+Size:   9 words
+  Code: 7 words
+  data: 2 words
+  ```
+  
+  Se crea el fichero **sec1.list** con el código máquina de nuestro programa
+
+* Cargamos sec1.list en la memoria de simplez, para que se ejecute:
+  ```$ ./sboot.py sec1.list
+File: sec1.list
+Size: 9 words
+Initial address: H'040
+Bootloader ready!!!!
+EXECUTING!!!
+  ```
+
 
 # Enlaces
