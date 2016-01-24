@@ -40,15 +40,15 @@ Size:   60 words
   Esto genera el fichero **prog.list** con el **código máquina del bootloader**, que se cargará en la memoria RAM al realizarse la síntesis
 
 * Realizamos la **síntesis**:
+  
+  ```$ make sint```
+  
+  Nos genera el fichero **simplez.bin** con el **bitstream** para configurar la FPGA
 
-    $ make sint
-
-    Nos genera el fichero **simplez.bin** con el **bitstream** para configurar la FPGA
-
-* Configuramos la FPGA:
-
-    $ make prog
-
+* **Configuramos la FPGA**:
+  
+  ```$ make prog```
+  
   Ahora la **placa icestick tiene un simplez dentro**, con un bootloader en su RAM. Es como si hubiésemos comprado una placa con Simplez en una tienda. Si la desconectamos y la volvemos a conectar, simplez con su bootloader seguirán ahí. Es como nuestro propio arduino pero simplificado
 
 * Hacemos un **test de carga**, para comprobar que está todo ok:
@@ -77,13 +77,12 @@ Size:   9 words
 
 * Cargamos sec1.list en la memoria de simplez, para que se ejecute:
 
-  ```$ ./sboot.py sec1.list
+$ ./sboot.py sec1.list
 File: sec1.list
 Size: 9 words
 Initial address: H'040
 Bootloader ready!!!!
 EXECUTING!!!
-  ```
 
 
 # Enlaces
