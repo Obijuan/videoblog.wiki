@@ -62,6 +62,8 @@ EXECUTING!!!
   
   Esto carga un programa de ejemplo que está dentro de la **herramienta sboot**. Hará que los leds roten en sentido horario. Nos sirve para comprobar que está todo ok
 
+# Cargando ejemplos en Simplez
+
 * **Ensamblamos un programa nuestro**:
   
   ```
@@ -90,5 +92,7 @@ Bootloader ready!!!!
 EXECUTING!!!
   ```
   Podemos ver la secuencia en los leds
+
+# Probando el modo interactivo
 
 # Enlaces
