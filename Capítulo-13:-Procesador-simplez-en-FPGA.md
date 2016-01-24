@@ -2,7 +2,9 @@
 
 # VideoBlog 13
 
+**VER VIDEO**:
 
+[![Click to see the youtube video](http://img.youtube.com/vi/_3sWETbaDig/0.jpg)](https://www.youtube.com/watch?v=_3sWETbaDig)
 
 # Descripción
 
