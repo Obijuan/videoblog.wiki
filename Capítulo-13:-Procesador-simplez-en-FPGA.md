@@ -76,6 +76,7 @@ Size:   9 words
   Se crea el fichero **sec1.list** con el código máquina de nuestro programa
 
 * Cargamos sec1.list en la memoria de simplez, para que se ejecute:
+
   ```$ ./sboot.py sec1.list
 File: sec1.list
 Size: 9 words
