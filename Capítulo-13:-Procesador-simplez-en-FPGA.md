@@ -52,16 +52,20 @@ Size:   60 words
   Ahora la **placa icestick tiene un simplez dentro**, con un bootloader en su RAM. Es como si hubiésemos comprado una placa con Simplez en una tienda. Si la desconectamos y la volvemos a conectar, simplez con su bootloader seguirán ahí. Es como nuestro propio arduino pero simplificado
 
 * Hacemos un **test de carga**, para comprobar que está todo ok:
-  ```$ ./sboot.py -t 1
+  
+  ```
+$ ./sboot.py -t 1
 Test!
 Bootloader ready!!!!
-EXECUTING!!!
-  ``` 
+EXECUTING!!! 
+  ```
+  
   Esto carga un programa de ejemplo que está dentro de la **herramienta sboot**. Hará que los leds roten en sentido horario. Nos sirve para comprobar que está todo ok
 
 * **Ensamblamos un programa nuestro**:
   
-  ```$ ./sasm.py asm/boot_02_sec1.asm -o sec1.list
+  ```
+$ ./sasm.py asm/boot_02_sec1.asm -o sec1.list
 Assembler for the SIMPLEZ microprocessor (Version: v1.2)
 Released under the GPL license
 
@@ -75,14 +79,16 @@ Size:   9 words
   
   Se crea el fichero **sec1.list** con el código máquina de nuestro programa
 
-* Cargamos sec1.list en la memoria de simplez, para que se ejecute:
-
+* **Cargamos sec1.list en la memoria de simplez**, para que se ejecute:
+  
+  ```
 $ ./sboot.py sec1.list
 File: sec1.list
 Size: 9 words
 Initial address: H'040
 Bootloader ready!!!!
 EXECUTING!!!
-
+  ```
+  Podemos ver la secuencia en los leds
 
 # Enlaces
