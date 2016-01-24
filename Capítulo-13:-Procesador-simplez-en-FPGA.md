@@ -95,4 +95,37 @@ EXECUTING!!!
 
 # Probando el modo interactivo
 
+* **Ensamblamos el ejemplo del eco**:
+  
+  ```
+$ ./sasm.py asm/boot_06_echo.asm -o eco.list
+Assembler for the SIMPLEZ microprocessor (Version: v1.2)
+Released under the GPL license
+
+OK! Machine code for SIMPLEZ generated
+
+File: eco.list
+Size:   17 words
+  Code: 15 words
+  data: 2 words
+  ```
+* Lo **cargamos con sboot**, en **modo interactivo**:
+  
+  ```
+$ ./sboot.py -i eco.list 
+File: eco.list
+Size: 17 words
+Initial address: H'040
+Bootloader ready!!!!
+EXECUTING!!!
+Entering the interactive mode...
+Press CTRL-D to exit
+
+Hola como estas... :-)
+  ```
+  El modo interactivo funciona como un terminal de comunicaciones. Las teclas que pulsamos se envían por el puerto serie a Simplez. Y todo lo que nos envía simplez se muestra por la pantalla. En este ejemplo, simplez nos devuelve todas las teclas que pulsamos (hace eco)
+  
+  Salimos de este modo pulsando la tecla Control-D
+
 # Enlaces
+* 
