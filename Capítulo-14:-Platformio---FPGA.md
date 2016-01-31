@@ -12,4 +12,6 @@
 
 * [Comunidad FPGA-wars: explorando el lado libre](https://groups.google.com/forum/#!forum/fpga-wars-explorando-el-lado-libre). Grupo donde compartir información, preguntar, hacer compras conjuntas sobre todo lo relacionado con las FPGAs libres
 
-* 
+* [Platformio-FPGA](https://github.com/bqlabs/Platformio-FPGA): Repositorio y wiki donde estamos integrando el soporte para las FPGA en Platformio
+
+* [PlaformIO](http://platformio.org/)
