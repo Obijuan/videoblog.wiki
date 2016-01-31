@@ -1,5 +1,3 @@
-![]()
-
 # VideoBlog 14
 
 **VER VIDEO**:
