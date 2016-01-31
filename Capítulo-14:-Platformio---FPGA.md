@@ -14,4 +14,4 @@
 
 * [Platformio-FPGA](https://github.com/bqlabs/Platformio-FPGA): Repositorio y wiki donde estamos integrando el soporte para las FPGA en Platformio
 
-* [PlaformIO](http://platformio.org/)
+* [PlaformIO](http://platformio.org/). Ecosistema para trabajar con sistemas empotrados
