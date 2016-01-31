@@ -1,1 +1,17 @@
-TODO
+![]()
+
+# VideoBlog 14
+
+**VER VIDEO**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/_3sWETbaDig/0.jpg)](https://www.youtube.com/watch?v=_3sWETbaDig)
+
+# Descripción
+
+# Enlaces
+
+* [Diseño Digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki): Tutorial para aprender verilog y diseño digital usando sólo herramientas libres.
+
+* [Comunidad FPGA-wars: explorando el lado libre](https://groups.google.com/forum/#!forum/fpga-wars-explorando-el-lado-libre). Grupo donde compartir información, preguntar, hacer compras conjuntas sobre todo lo relacionado con las FPGAs libres
+
+* 
