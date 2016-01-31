@@ -4,7 +4,7 @@
 
 **VER VIDEO**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi/_3sWETbaDig/0.jpg)](https://www.youtube.com/watch?v=_3sWETbaDig)
+[![Click to see the youtube video](http://img.youtube.com/vi/a_m_Nx66eOs/0.jpg)](https://www.youtube.com/watch?v=a_m_Nx66eOs)
 
 # Descripción
 
