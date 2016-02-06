@@ -2,7 +2,7 @@
 
 **VER VIDEO**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi/a_m_Nx66eOs/0.jpg)](https://www.youtube.com/watch?v=a_m_Nx66eOs)
+[![Click to see the youtube video](http://img.youtube.com/vi/3nnQ7VTrSLo/0.jpg)](https://www.youtube.com/watch?v=3nnQ7VTrSLo)
 
 # Descripción
 
