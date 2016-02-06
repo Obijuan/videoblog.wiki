@@ -5,11 +5,11 @@
 [![Click to see the youtube video](http://img.youtube.com/vi/3nnQ7VTrSLo/0.jpg)](https://www.youtube.com/watch?v=3nnQ7VTrSLo)
 
 # Descripción
-
+Demostración de cómo sintetizar hardware visualmente utilizando la aplicación [Icestudio](https://github.com/Jesus89/icestudio) desarrollada por **Jesus Arroyo**
 
 # Enlaces
 
-* Repo de icestudio
+* [Repositorio de icestudio](https://github.com/Jesus89/icestudio)
 
 * [Proyecto Icestorm](http://www.clifford.at/icestorm/). Herramientas libres para trabajar con FPGAs
 
