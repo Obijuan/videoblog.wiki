@@ -5,7 +5,7 @@
 [![Click to see the youtube video](http://img.youtube.com/vi/3nnQ7VTrSLo/0.jpg)](https://www.youtube.com/watch?v=3nnQ7VTrSLo)
 
 # Descripción
-Demostración de cómo ensamblar programas de simplez y descargarlos en la placa con FPGA icestick usando el entorno Platformio. Aprender a programar Simplez nunca fue tan fácil :-) 
+Demostración de cómo **ensamblar programas de simplez** y descargarlos en la placa con **FPGA** icestick usando el entorno **Platformio**. Aprender a programar Simplez nunca fue tan fácil :-) 
 
 # Enlaces
 
