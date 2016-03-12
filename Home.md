@@ -18,4 +18,4 @@ Los **capitulos anteriores** se estaban documentando en otra wiki. Desde Diciemb
 | [Capítulo 14: Platformio + FPGA](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-14:-Platformio---FPGA)  | [Videoblog 14](https://www.youtube.com/watch?v=a_m_Nx66eOs&index=14&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30)
 | [Capítulo 15: Icestudio: programación visual de hardware en FPGA](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-15:-Programaci%C3%B3n-visual-de-hardware-en-FPGA) | [Vídeoblog 15](https://www.youtube.com/watch?v=3nnQ7VTrSLo&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=15)
 | [Capítulo 16: Platformio + Símplez](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-16:-Platformio---S%C3%ADmplez)   |  [Videoblog 16](https://www.youtube.com/watch?v=oe4FMnoaX2c&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=16)
-| [Capítulo 17: Tarjeta IceZUM Alhambra. FPGA para todos]()  | Video
+| [Capítulo 17: Tarjeta IceZUM Alhambra. FPGA para todos]()  | Videoblog 17
