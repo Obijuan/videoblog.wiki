@@ -13,6 +13,8 @@ La **pinza** que sale en el vídeo os podéis descargar desde [este repo](https:
 
 # Enlaces
 
+* [Proyectos de BQlabs](http://bqlabs.github.io/)
+
 * [Tarjeta IceZUM Alhambra](https://github.com/bqlabs/icezum/wiki)
 
 * [Icestudio](https://github.com/bqlabs/icestudio)
