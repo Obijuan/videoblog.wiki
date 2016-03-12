@@ -7,6 +7,8 @@
 # Descripción
 Presentación de la nueva tarjeta con FPGA: [IceZUM Alhambra](https://github.com/bqlabs/icezum/wiki). Es un diseño derivado de la icestick de Lattice y la BQ ZUM. Permite cerrar el ciclo de diseño completo usando **Sólo herramientas libres**. Es genial para makers, porque se le pueden conectar shields de arduino y sensores muy fácilmente
 
+Los ejemplos mostrados en el videoblog [están disponibles en este repo](https://github.com/Obijuan/videoblog/tree/master/Video-17-icezum-alhambra)
+
 # Enlaces
 
 * [Tarjeta IceZUM Alhambra](https://github.com/bqlabs/icezum/wiki)
