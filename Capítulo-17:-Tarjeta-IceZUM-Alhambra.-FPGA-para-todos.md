@@ -5,15 +5,13 @@
 [![Click to see the youtube video](http://img.youtube.com/vi/LC8nucTiswM/0.jpg)](https://www.youtube.com/watch?v=LC8nucTiswM&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=17)
 
 # Descripción
-TODO
+Presentación de la nueva tarjeta con FPGA: [IceZUM Alhambra](https://github.com/bqlabs/icezum/wiki). Es un diseño derivado de la icestick de Lattice y la BQ ZUM. Permite cerrar el ciclo de diseño completo usando **Sólo herramientas libres**. Es genial para makers, porque se le pueden conectar shields de arduino y sensores muy fácilmente
 
 # Enlaces
 
 * [Tarjeta IceZUM Alhambra](https://github.com/bqlabs/icezum/wiki)
 
-* [Platformio para simplez](https://github.com/Obijuan/platformio-simplez)
-
-* [Resaltado de sintáxis para Simplez en Atom](https://github.com/Obijuan/simplez-grammar)
+* [Icestudio](https://github.com/bqlabs/icestudio)
 
 * [Proyecto Icestorm](http://www.clifford.at/icestorm/). Herramientas libres para trabajar con FPGAs
 
