@@ -34,7 +34,7 @@ Para aprender a hacer objetos paramétricos vamos a hacer uno muy sencillo: un *
 | [[https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-2.png|width=400px]] | Recipiente con diámetro = 50mm, altura = 20mm
 | [[https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-1.png|width=400px]] | Recipiente con diámetro = 40mm, altura = 40mm
 
-Arrancamos freecad y abrimos el fichero **parametric-container-init.fcstd**, que contiene una moneda de un euro que nos servirá de referencia para el tamaño del recimiento
+Arrancamos freecad y abrimos el fichero [parametric-container-init.fcstd](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/parametric-container-init.fcstd), que contiene una moneda de un euro que nos servirá de referencia para el tamaño del recipiente
 
 # Enlaces
 
