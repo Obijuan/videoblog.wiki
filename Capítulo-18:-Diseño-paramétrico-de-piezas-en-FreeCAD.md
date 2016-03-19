@@ -31,8 +31,8 @@ Para aprender a hacer objetos paramétricos vamos a hacer uno muy sencillo: un *
 
 | Image      |  Description
 |------------|--------------
-| [[|width=400px]] | Recipiente con diámetro = 50mm, altura = 20mm
-| [[|width=400px]] | Recipiente con diámetro = 40mm, altura = 40mm
+| [[https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-2.png|width=400px]] | Recipiente con diámetro = 50mm, altura = 20mm
+| [[https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-1.png|width=400px]] | Recipiente con diámetro = 40mm, altura = 40mm
 
 
 # Enlaces
