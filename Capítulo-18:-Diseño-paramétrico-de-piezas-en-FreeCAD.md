@@ -72,6 +72,12 @@ Obsérvese que hemos usado el parámetro diámetro aplicando una **división ent
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-8.png)
 
+Repetimos para el parámetro de la **altura**:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-9.png)
+
+
+
 # Enlaces
 
 * [Proyectos de BQlabs](http://bqlabs.github.io/)
