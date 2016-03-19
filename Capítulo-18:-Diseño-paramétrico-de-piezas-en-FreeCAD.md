@@ -8,6 +8,11 @@
 
 # Portamuestras paramétrico
 
+Vamos a abrir el [portamuestras](https://github.com/bqlabs/openlab/tree/master/sample-carrier/freecad-src) diseñado por **Angel Larrañaga**, del dpto de innovación y robotica de BQ ([bqlabs](http://bqlabs.github.io/)). Es un **objeto paramétrico** que nos permite seleccionar el número de muestras que quieres que tenga. A partir de este número se genera la pieza en 3D
+
+
+
+
 # Enlaces
 
 * [Proyectos de BQlabs](http://bqlabs.github.io/)
