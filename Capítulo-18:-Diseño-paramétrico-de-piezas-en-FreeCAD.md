@@ -96,7 +96,9 @@ Ahora nos vamos a la opción **Windows / Arrange Icons** del menú superior para
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-14.png)
 
+¡Ahora ya podemos **modificar los parámetros en la hoja de cálculo** y ver cómo se genera automáticamente nuestro recipiente! Por ejemplo, diḿetro = 30, altura = 50.
 
+![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-15.png)
 
 # Enlaces
 
@@ -107,4 +109,8 @@ Ahora nos vamos a la opción **Windows / Arrange Icons** del menú superior para
 * **Tutoriales de Freecad. Temporada II**: ([Wiki](http://www.iearobotics.com/wiki/index.php?title=Tutorial_Freecad._Temporada_2)), ([Videos](https://www.youtube.com/watch?v=tvevj-esu_E&index=1&list=PLmnz0JqIMEzUqEM-nxqhZoDaqszVXijOb)) 
 
 * [Proyecto OpenLab](https://github.com/bqlabs/openlab). El portamuestras paramétrico de Angel Larrañaga está en este proyecto
+
+# Créditos
+* **Angel Larrañaga** es el autor del portamuestras paramétrico. ¡Gracias!
+* **David Estévez** por descubrirme esta nueva funcionalidad de freeCAD. ¡Gracias!
 
