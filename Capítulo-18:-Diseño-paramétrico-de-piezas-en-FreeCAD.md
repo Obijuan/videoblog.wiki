@@ -40,7 +40,9 @@ Vamos al **banco de trabajo Spreedsheet** y le damos al icono de crear una hoja 
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-1.png)
 
+Se nos abre una hoja en blanco:
 
+![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-2.png)
 
 
 # Enlaces
