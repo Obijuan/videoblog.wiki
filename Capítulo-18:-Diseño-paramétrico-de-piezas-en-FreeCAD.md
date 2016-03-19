@@ -52,6 +52,10 @@ Las etiquetas de altura y diámetro son campos de texto normales, que nos sirven
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-4.png)
 
+Ahora la celda que contiene el valor del diámetro se pondrá con el **fondo amarillo**. Esto significa que tiene definido un parámetro. Repetimos los mismo para la altura. Le damos el nombre **altura**
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-5.png)
+
 # Enlaces
 
 * [Proyectos de BQlabs](http://bqlabs.github.io/)
