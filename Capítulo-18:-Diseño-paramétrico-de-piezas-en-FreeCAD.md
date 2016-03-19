@@ -44,7 +44,7 @@ Se nos abre una hoja en blanco:
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-2.png)
 
-Igual que en cualquier hoja de cálculo, escribimos los parámetros altura y diámetro y les damos unos valores iniciales. Usamos 4 celdas:
+Igual que en cualquier hoja de cálculo, escribimos los parámetros **altura** y **diámetro** y les damos unos valores iniciales. Usamos 4 celdas:
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-3.png)
 
