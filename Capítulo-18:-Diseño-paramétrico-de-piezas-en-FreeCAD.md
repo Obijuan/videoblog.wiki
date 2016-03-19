@@ -16,5 +16,5 @@
 
 * **Tutoriales de Freecad. Temporada II**: ([Wiki](http://www.iearobotics.com/wiki/index.php?title=Tutorial_Freecad._Temporada_2)), ([Videos](https://www.youtube.com/watch?v=tvevj-esu_E&index=1&list=PLmnz0JqIMEzUqEM-nxqhZoDaqszVXijOb)) 
 
-* [Proyecto OpenLab](https://github.com/bqlabs/openlab)
+* [Proyecto OpenLab](https://github.com/bqlabs/openlab). El portamuestras paramétrico de Angel Larrañaga está en este proyecto
 
