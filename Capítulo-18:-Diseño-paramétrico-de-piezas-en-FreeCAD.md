@@ -60,10 +60,15 @@ Los dos parámetros, **diámetro** y **altura**, estarán con el fondo amarillo
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-6.png)
 
-Abrimos el banco de trabajo part y creamos un cilindro. Nos vamos a su propiedad de radio:
+Abrimos el **banco de trabajo part** y creamos un cilindro. Nos vamos a su **propiedad de radio** y pinchamos en el icono azul de la derecha que pone **f(x)**:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-7bis.png)
+
+Ahí hacemos referencia al parámetro definido en la hoja de cálculo escribiendo **Spreadsheet.diametro/2**:
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-7.png)
 
+Obsérvese que hemos usado el parámetro diámetro aplicando una **división entre 2** para obtener el radio. Y es que los parémetros de los objetos **los podemos definir mediante funciones**, lo que nos permite aplicar operadores. Una vez creada la función en las propiedades del radio nos aparecerá el valor actual (50mm) y a la derecha **el símbolo f(x) tendrá el fondo azul**, indicando que hay **una función definda para ese parámetro**.
 
 # Enlaces
 
