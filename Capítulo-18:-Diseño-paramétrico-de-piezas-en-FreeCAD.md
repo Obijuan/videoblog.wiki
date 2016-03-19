@@ -84,6 +84,19 @@ Creamos un **segundo cilindro** y a su radio le asignamos la función **Spreedsh
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-11.png)
 
+A su altura le asignamos: Spreedsheet.altura y lo posicionamos 3mm sobre el eje z para que sobresalga sobre el primer cilindro
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-12.png)
+
+Al primer cilindro le **restamos** el segundo, obteniendo así nuestro **recipiente cilíndrico**:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-13.png)
+
+Ahora nos vamos a la opción **Windows / Arrange Icons** del menú superior para ver a la vez el objeto 3D y la hoja de cálculo
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-14.png)
+
+
 
 # Enlaces
 
