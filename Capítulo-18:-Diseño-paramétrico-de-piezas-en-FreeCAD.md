@@ -25,6 +25,10 @@ Le damos a la opción **Windows/Arrange icons** para ver las dos ventanas una al
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/Openlab-samples-carrier-screenshot-1.png)
 
+# Ejemplo hola mundo: recipiente parámétrico
+
+TODO
+
 # Enlaces
 
 * [Proyectos de BQlabs](http://bqlabs.github.io/)
