@@ -6,9 +6,13 @@
 
 # Descripción
 
+A partir de la **versión 0.16 de Freecad**, podemos hacer **diseños paramétricos** de piezas usando la hoja de cálculo integrada en el banco de trabajo **Spreadsheet**. En todas las propiedades de nuestro objetos podemos incluir **una expresión** para calcular el valor de esa propiedad, en vez de ser un número constante. Estas expresiones nos permiten obtener datos de la hoja de cálculo. De esta manera, simplemente cambiando los parámetros en la hoja de cálculo, se nos **genera automáticamente la pieza paramétrica**. 
+
+**Es un gran avance para Freecad y para el patrimonio tecnológico de la humanidad**
+
 # Portamuestras paramétrico
 
-Vamos a abrir el [portamuestras](https://github.com/bqlabs/openlab/tree/master/sample-carrier/freecad-src) diseñado por **Angel Larrañaga**, del dpto de innovación y robotica de BQ ([bqlabs](http://bqlabs.github.io/)). Es un **objeto paramétrico** que nos permite seleccionar el número de muestras que quieres que tenga. A partir de este número se genera la pieza en 3D
+Vamos a abrir el [portamuestras](https://github.com/bqlabs/openlab/tree/master/sample-carrier/freecad-src) diseñado por **Angel Larrañaga**, del dpto de innovación y robotica de BQ ([bqlabs](http://bqlabs.github.io/)). Es un **objeto paramétrico** que nos permite seleccionar el **número de muestras** que quieres que tenga. A partir de este número se genera la pieza en 3D
 
 
 
