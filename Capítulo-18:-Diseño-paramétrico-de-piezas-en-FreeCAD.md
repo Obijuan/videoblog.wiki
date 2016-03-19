@@ -19,7 +19,9 @@ Vamos a abrir el [portamuestras](https://github.com/bqlabs/openlab/tree/master/s
 | [[https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/openlab-sample-carrier-8-samples.png|width=400px]] | Porta muestras de 8 unidades
 | [[https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/openlab-sample-carrier-20-samples.png|width=400px]] | Porta muestras de 20 unidades
 
-TODO
+Pinchamos en la el objeto **Spreadsheet** para que se nos abra la hoja de cálculo. Vemos que aparece una celda con el texto "**Number of samples**" (Número de muestras) y a continuación el valor 15. Este es el parámetro que indica el número de uniades de portaobjetos que queremos tener
+
+Le damos a la opción **Windows/Arrange icons** para ver las dos ventanas una al lado de la otra: la hoja de cálculo y el diseño del portamuestras. Ahora cambiamos el **número de muestras a 8** en la hoja de cálculo. Automáticamente se empieza a **recalcular la pieza** (puede tardar varios segundos dependiendo del ordenador) y nos aparece un flamante portamuestras de 8 unidades :-)
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/Openlab-samples-carrier-screenshot-1.png)
 
