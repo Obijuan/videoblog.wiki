@@ -36,6 +36,13 @@ Para aprender a hacer objetos paramétricos vamos a hacer uno muy sencillo: un *
 
 Arrancamos freecad y abrimos el fichero [parametric-container-init.fcstd](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/parametric-container-init.fcstd), que contiene una moneda de un euro que nos servirá de referencia para el tamaño del recipiente
 
+Vamos al **banco de trabajo Spreedsheet** y le damos al icono de crear una hoja de cálculo nueva
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-1.png)
+
+
+
+
 # Enlaces
 
 * [Proyectos de BQlabs](http://bqlabs.github.io/)
