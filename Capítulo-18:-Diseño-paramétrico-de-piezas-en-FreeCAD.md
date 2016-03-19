@@ -14,7 +14,10 @@ A partir de la **versión 0.16 de Freecad**, podemos hacer **diseños paramétri
 
 Vamos a abrir el [portamuestras](https://github.com/bqlabs/openlab/tree/master/sample-carrier/freecad-src) diseñado por **Angel Larrañaga**, del dpto de innovación y robotica de BQ ([bqlabs](http://bqlabs.github.io/)). Es un **objeto paramétrico** que nos permite seleccionar el **número de muestras** que quieres que tenga. A partir de este número se genera la pieza en 3D
 
-
+| Image      |  Description
+|------------|--------------
+| [[|width=400px]] | Porta muestras de 8 unidades
+| [[|width=400px]] | Porta muestras de 20 unidades
 
 
 # Enlaces
