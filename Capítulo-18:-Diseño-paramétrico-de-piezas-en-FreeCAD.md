@@ -60,6 +60,9 @@ Los dos parámetros, **diámetro** y **altura**, estarán con el fondo amarillo
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-6.png)
 
+Abrimos el banco de trabajo part y creamos un cilindro. Nos vamos a su propiedad de radio:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-7.png)
 
 
 # Enlaces
