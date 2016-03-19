@@ -27,7 +27,13 @@ Le damos a la opción **Windows/Arrange icons** para ver las dos ventanas una al
 
 # Ejemplo hola mundo: recipiente parámétrico
 
-TODO
+Para aprender a hacer objetos paramétricos vamos a hacer uno muy sencillo: un **recipiente cilíndrico**, con sólo dos parámetros: la **altura** y el **diámetro**. Los grosores los dejaremos en 3mm
+
+| Image      |  Description
+|------------|--------------
+| [[|width=400px]] | Recipiente con diámetro = 50mm, altura = 20mm
+| [[|width=400px]] | Recipiente con diámetro = 40mm, altura = 40mm
+
 
 # Enlaces
 
