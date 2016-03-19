@@ -56,6 +56,12 @@ Ahora la celda que contiene el valor del diámetro se pondrá con el **fondo ama
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-5.png)
 
+Los dos parámetros, diámetro y altura, estarán con el fondo amarillo
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-6.png)
+
+
+
 # Enlaces
 
 * [Proyectos de BQlabs](http://bqlabs.github.io/)
