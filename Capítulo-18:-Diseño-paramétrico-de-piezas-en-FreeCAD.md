@@ -19,6 +19,9 @@ Vamos a abrir el [portamuestras](https://github.com/bqlabs/openlab/tree/master/s
 | [[https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/openlab-sample-carrier-8-samples.png|width=400px]] | Porta muestras de 8 unidades
 | [[https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/openlab-sample-carrier-20-samples.png|width=400px]] | Porta muestras de 20 unidades
 
+TODO
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/Openlab-samples-carrier-screenshot-1.png)
 
 # Enlaces
 
