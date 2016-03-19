@@ -48,6 +48,10 @@ Igual que en cualquier hoja de cálculo, escribimos los parámetros **altura** y
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-3.png)
 
+Las etiquetas de altura y diámetro son campos de texto normales, que nos sirven como documentación. Lo que nos interesa es usar los valores de las celdas numéricas. Para ello primero tenemos que **asignarles un nombre** para poder acceder a ellas desde nuestro **objetos de freecad**. Nos colocamos sobre la celda que contiene el valor del diámetro y con el botón derecho **abrimos sus propiedades**. En la **pestaña de Alias** le damos un nombre. Por ejemplo **diametro**
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-4.png)
+
 # Enlaces
 
 * [Proyectos de BQlabs](http://bqlabs.github.io/)
