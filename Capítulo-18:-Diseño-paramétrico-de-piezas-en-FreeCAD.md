@@ -76,6 +76,9 @@ Repetimos para el parámetro de la **altura**:
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-9.png)
 
+En la derecha veremos f(x) con fondo azul:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-10.png)
 
 
 # Enlaces
