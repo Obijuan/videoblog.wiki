@@ -80,6 +80,10 @@ En la derecha veremos **f(x) con fondo azul**:
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-10.png)
 
+Creamos un **segundo cilindro** y a su radio le asignamos la función **Spreedsheet.diametro/2 - 3**
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-18-diseno-parametrico-freecad/images/parametric-container-instr-11.png)
+
 
 # Enlaces
 
