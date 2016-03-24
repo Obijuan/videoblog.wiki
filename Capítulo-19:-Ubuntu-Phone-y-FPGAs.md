@@ -5,9 +5,11 @@
 [![Click to see the youtube video](http://img.youtube.com/vi/xZG6to8HW7I/0.jpg)](https://www.youtube.com/watch?v=xZG6to8HW7I&index=19&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30)
 
 # Descripción
-
+Ejemplo de cómo se ha cerrado el **ciclo de diseño para FPGA** desde el **ubuntu phone**: Desde el fichero verilog t2.v hasta la generación del bitstream (t2.bin) y finalmente la carga en la FPGA. Esto es posible porque las herramientas de síntesis y descarga son **libres**. Se han usado las herramientas del **proyecto icestorm**, de Clifford Wolf, que se han cross-compilado para funcionar en un Ubuntu phone
 
 # Enlaces
+
+* [Wiki con las pruebas de icestorm para ubuntu-phone](https://github.com/bqlabs/toolchain-icestorm/wiki/Testing-in-Ubuntu-phone)
 
 * [Proyectos de BQlabs](http://bqlabs.github.io/)
 
