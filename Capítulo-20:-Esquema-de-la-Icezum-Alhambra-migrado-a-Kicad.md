@@ -5,7 +5,7 @@
 [![Click to see the youtube video]()]()
 
 # Descripción
-
+La placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki), para trabajar con **FPGAs libres**, la estamos migrando a [Kicad](http://kicad-pcb.org/), una herramienta de diseño electrónico libre.
 
 # Enlaces
 
