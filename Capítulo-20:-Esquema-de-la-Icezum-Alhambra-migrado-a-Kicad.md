@@ -9,6 +9,7 @@ La placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki), para trabaj
 
 # Enlaces
 
+* [Kicad](http://kicad-pcb.org/)
 * [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 * [Esquemas en Kicad, en el repo](https://github.com/FPGAwars/icezum/tree/master/src-kicad)
 
