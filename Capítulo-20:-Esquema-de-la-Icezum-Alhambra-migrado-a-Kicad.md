@@ -28,6 +28,10 @@ Por eso, estamos migrando la placa a **Kicad**. ¿Por qué se diseñan placas us
 
 Arrancar Kicad y abrir el proyecto icezum, dándole a **File/Open project** y seleccionando el fichero **icezum/src-kicad/icezum.pro**
 
+![](https://github.com/Obijuan/videoblog/raw/master/Video-20-icezum-schematic-kicad/kicad-1.png)
+
+Pinchamos en **icezum.sch** para abrir el esquemático. Nos aparece la hoja superior (root):
+
 
 
 # Enlaces
