@@ -12,7 +12,7 @@ La placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) es una entre
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-20-icezum-schematic-kicad/icezum-rev1-1607-img5.png)
 
-La placa la estamos migrando a [Kicad](http://kicad-pcb.org/), una *herramienta libre de diseño electrónico*. El esquemático ya está completamente migrado.
+La placa la estamos migrando a [Kicad](http://kicad-pcb.org/), una **herramienta libre de diseño electrónico**. El esquemático ya está completamente migrado.
 
 
 
