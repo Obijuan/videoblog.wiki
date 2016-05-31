@@ -44,7 +44,7 @@ Pinchando en este icono de la barra superior
 
 centramos el esquema
 
-Pinchando en cualquiera de los **bloques** alrededor de la foto de la icezum Alhambra nos metemos en el correspondiente esquema (NOTA: No pinchar en el texto, que es un objeto diferente del esquema, no un hiperenlace :-) ). Pinchamos por ejempo en el bloque donde pone "FPGA". Se nos abré el esquema que contiene toda la parte de la FPGA
+Pinchando en cualquiera de los **bloques** alrededor de la foto de la icezum Alhambra nos metemos en el correspondiente esquema (NOTA: No pinchar en el texto, que es un objeto diferente del esquema, no un hiperenlace :-) ). Pinchamos por ejempo en el bloque donde pone "FPGA". Se nos abre el esquema que contiene toda la parte de la FPGA
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-20-icezum-schematic-kicad/kicad-5.png)
 
