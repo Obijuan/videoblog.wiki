@@ -22,3 +22,10 @@ Los **capitulos anteriores** se estaban documentando en otra wiki. Desde Diciemb
 | [Capítulo 18: Diseño paramétrico de piezas en FreeCAD](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-18:-Dise%C3%B1o-param%C3%A9trico-de-piezas-en-FreeCAD)  | [Videoblog 18](https://www.youtube.com/watch?v=LC8nucTiswM&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=18)
 | [Capítulo 19: Ubuntu Phone y FPGAs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-19:-Ubuntu-Phone-y-FPGAs)  | [Videoblog 19](https://www.youtube.com/watch?v=xZG6to8HW7I&index=19&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30)
 | [Capítulo 20: Esquema de la Icezum Alhambra migrado a Kicad](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-20:-Esquema-de-la-Icezum-Alhambra-migrado-a-Kicad) | [Videoblog 20]()
+
+# Sobre este VideoBlog
+Este videoblog está realizado exclusivamente **usando herramientas libres**
+
+* Sistema Operativo: [Ubuntu GNU/Linux 16.04](http://www.ubuntu.com/) 
+* Grabación escritorio: Kazam 1.4.5
+
