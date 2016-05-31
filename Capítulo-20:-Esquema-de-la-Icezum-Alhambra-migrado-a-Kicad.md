@@ -22,7 +22,10 @@ Por eso, estamos migrando la placa a **Kicad**. ¿Por qué se diseñan placas us
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-20-icezum-schematic-kicad/oshw-2.png)
 
-# Esquemas migrados a Kicad
+# Esquemas de la Icezum migrados a Kicad
+
+
+
 
 # Enlaces
 
