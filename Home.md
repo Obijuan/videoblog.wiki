@@ -28,4 +28,5 @@ Este videoblog está realizado exclusivamente **usando herramientas libres**
 
 * Sistema Operativo: [Ubuntu GNU/Linux 16.04](http://www.ubuntu.com/) 
 * Grabación escritorio: Kazam 1.4.5
+* Visualización de las pulsaciones del ratón: keymon 1.17
 
