@@ -24,6 +24,9 @@ Por eso, estamos migrando la placa a **Kicad**. ¿Por qué se diseñan placas us
 
 # Esquemas de la Icezum migrados a Kicad
 
+[Kicad](http://kicad-pcb.org/) es una herramienta libre para diseño electrónico, que está muy madura. Es libre y multplataforma (linux, mac, win). La está utilizando el [CERN](http://home.cern/), para que sus diseños estén disponibles en formatos abiertos, y está fomentando su uso. 
+
+Arrancar Kicad y abrir el proyecto icezum, dándole a **File/Open project** y seleccionando el fichero **icezum/src-kicad/icezum.pro**
 
 
 
