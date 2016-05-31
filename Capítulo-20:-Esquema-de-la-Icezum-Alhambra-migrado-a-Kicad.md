@@ -56,6 +56,13 @@ donde podemos seleccionar a qué hoja nos queremos mover. Si pinchamos en Root n
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-20-icezum-schematic-kicad/kicad-7.png)
 
+# Exportando a formato SVG
+
+TOdo
+
+# Pinout de Alberto Piganti en SVG
+
+Todo
 
 # Enlaces
 
