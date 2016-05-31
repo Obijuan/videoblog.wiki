@@ -58,7 +58,11 @@ donde podemos seleccionar a qué hoja nos queremos mover. Si pinchamos en **Root
 
 # Exportando a formato SVG
 
-TOdo
+Una característica muy buena de Kicad es que **permite exportar los esquemáticos al formato libre y vectorial SVG**. Esto permite que lo podamos abrir desde el [Inkscape](https://inkscape.org/es/), para así poder incluir partes del esquema en nuestras documentaciones
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-20-icezum-schematic-kicad/inkscape-1.png)
+
+
 
 # Pinout de Alberto Piganti en SVG
 
