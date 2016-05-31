@@ -2,7 +2,7 @@
 
 **VER VIDEO**:
 
-[![Click to see the youtube video]()]()
+[![Click to see the youtube video](http://img.youtube.com/vi/W0TgQ3Z_05g/0.jpg)]()
 
 # Descripción
 Los esquemáticos de la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) se han migrado a [Kicad](http://kicad-pcb.org/), una herramienta de diseño electrónico que pertenece al **patrimonio tecnológico de la humanidad**
