@@ -66,7 +66,15 @@ Una característica muy buena de Kicad es que **permite exportar los esquemátic
 
 # Pinout de Alberto Piganti en SVG
 
-Todo
+La disposición de los pines de la Icezum (Pinout) se obtiene del esquemática. Así podemos saber qué pin exterior se corresponde con qué pin de la FPGA. Sin embargo, [Alberto Piganti](http://www.pighixxx.com/test/), ha creado uno de sus caracteríticos [pinouts](http://www.pighixxx.com/test/2016/05/icezum-pinout/), mucho más bonito y útil para los usuarios.
+
+Este pinout [lo hemos portado a formato SVG](https://github.com/FPGAwars/icezum/tree/master/doc/pinout) para que también sea editable con el Inkscape y que se pueda reutilizar para usar en otros pinouts
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-20-icezum-schematic-kicad/inkscape-2.png)
+
+# Conclusiones
+
+Instálate Kicad. Bájate el repo de la Icezum y navega por su esquema, desde cualquier sistema operativo
 
 # Enlaces
 
