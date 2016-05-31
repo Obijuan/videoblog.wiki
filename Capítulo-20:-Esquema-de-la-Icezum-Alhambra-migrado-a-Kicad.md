@@ -34,6 +34,12 @@ Pinchamos en **icezum.sch** para abrir el esquemático. Nos aparece la hoja supe
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-20-icezum-schematic-kicad/kicad-2.png)
 
+Para **navegar por el esquemático** utilizamos la **rueda del ratón** para acercarnos o alejarnos.  El acercamiento se produce hacia la posición del cursor, de manera que sólo con la rueda y los movimientos del ratón podemos ir a cualquier parte del esquema. También nos podemos desplazar pinchando en la rueda del ratón y moviendo el ratón.
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-20-icezum-schematic-kicad/kicad-3.png)
+
+Pinchando en este icono XX centramos el esquema
+
 
 # Enlaces
 
