@@ -14,7 +14,9 @@ La placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) es una entre
 
 La placa la estamos migrando a [Kicad](http://kicad-pcb.org/), una **herramienta libre de diseño electrónico**. El esquemático ya está completamente migrado.
 
+La icezum Alhambra es **hardware libre**: todos los esquemas y ficheros de fabricación están liberados, y se conceden permisos explícitos para que cualquiera la pueda modificar, fabricar, distribuir, etc.  Sin embargo, ha sido diseñada con Altium, que NO pertenece al patrimonio tecnológico de la humanidad. Hay mucho hardware libre diseñado con herramientas privativas. Aunque es hardware libre, es necesario usar herramientas privativas para poder ejercer las libertades que se nos conceden. Y esto dificulta la compartición de los diseños. Para poder ejecer las libertades que el autor nos ha dado, tienes que usar el software privativo con las condiciones impuestas por el fabricante. Y, en realidad, estás cautivo.
 
+Por eso, estamos migrando la placa a Kicad. ¿Por qué se diseñan placas usando software privativo? Por costumbre y comodidad. Lleva tiempo aprender a usar estas herramientas, y los diseñadores electrónicos, una vez acostumbradas a ellas, no se plantean cambiar. Son muy productivos usando esas herramientas, y continúan haciéndolo.  Esto no es malo. Para eso estamos los miembros de la comunidad que podemos ir migrando los diseños a herramientas de nuestro patrimonio tecnológico.
 
 # Enlaces
 
