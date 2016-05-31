@@ -18,7 +18,7 @@ La icezum Alhambra es **hardware libre**: todos los esquemas y ficheros de fabri
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-20-icezum-schematic-kicad/kicad-logo.png)
 
-Por eso, estamos migrando la placa a *Kicad*. ¿Por qué se diseñan placas usando software privativo? Por costumbre y comodidad. Lleva tiempo aprender a usar estas herramientas, y los diseñadores electrónicos, una vez acostumbradas a ellas, no se plantean cambiar. Son muy productivos usando esas herramientas, y continúan haciéndolo.  Esto no es malo. Para eso estamos los miembros de la comunidad que podemos ir migrando los diseños a herramientas de nuestro patrimonio tecnológico.  Cuando un diseño hardware se ha hecho con software libre, decimos que es "*hardware libre al cuadrado*"
+Por eso, estamos migrando la placa a **Kicad**. ¿Por qué se diseñan placas usando software privativo? Por costumbre y comodidad. Lleva tiempo aprender a usar estas herramientas, y los diseñadores electrónicos, una vez acostumbradas a ellas, no se plantean cambiar. Son muy productivos usando esas herramientas, y continúan haciéndolo.  Esto no es malo. Para eso estamos los miembros de la comunidad que podemos ir migrando los diseños a herramientas de nuestro patrimonio tecnológico.  Cuando un diseño hardware se ha hecho con software libre, decimos que es "**hardware libre al cuadrado**"
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-20-icezum-schematic-kicad/oshw-2.png)
 
