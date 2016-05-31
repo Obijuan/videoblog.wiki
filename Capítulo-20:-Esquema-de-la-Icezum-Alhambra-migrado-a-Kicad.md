@@ -32,6 +32,7 @@ Arrancar Kicad y abrir el proyecto icezum, dándole a **File/Open project** y se
 
 Pinchamos en **icezum.sch** para abrir el esquemático. Nos aparece la hoja superior (root):
 
+![](https://github.com/Obijuan/videoblog/raw/master/Video-20-icezum-schematic-kicad/kicad-2.png)
 
 
 # Enlaces
