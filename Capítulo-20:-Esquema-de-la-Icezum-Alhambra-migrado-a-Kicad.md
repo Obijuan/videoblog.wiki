@@ -52,7 +52,7 @@ Para ir a otro esquema pinchamos en el icono de la barra superior:
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-20-icezum-schematic-kicad/kicad-6.png)
 
-donde podemos seleccionar a qué hoja nos queremos mover. Si pinchamos en Root nos vamos a la principal. Vamos a pinchar por ejemplo en "Arduino sockets"
+donde podemos seleccionar a qué hoja nos queremos mover. Si pinchamos en **Root** nos vamos a la principal. Vamos a pinchar por ejemplo en **Arduino sockets**
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-20-icezum-schematic-kicad/kicad-7.png)
 
