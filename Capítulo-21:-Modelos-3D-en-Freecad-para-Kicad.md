@@ -35,12 +35,14 @@ Es un circuito con sólo 3 componentes: el conector, el led y la resistencia
 
 Están las pistas y las serigrafías, pero NO los componentes
 
-## Modelando un Componente
+## Modelando el led en FreeCAD
 
-Modelaremos el borrador de un componente desde **FreeCAD**, y se lo asignaremos al LED. Para hacer el tutorial rápido, el componente lo vamos a **modelar de forma rápida**, sin entrar en detalles, mediante un cubo estirado y con bordes redondeados
+Modelaremos el borrador del led, para luego colocarlo en la placa en Kicad. El componente lo vamos a **modelar de forma rápida**, sin entrar en detalles, mediante un cubo estirado con bordes redondeados
 
-* Arrancamos FreeCAD
-* Creamos un sketch con un rectángulo centrado en el origen, cuyas dimensiones son: 
+* Arrancamos **FreeCAD**
+* Creamos un sketch con un **rectángulo centrado en el origen**, de dimensiones 1.65mm x 0.725mm:
+
+
 
 # Conclusiones
 
