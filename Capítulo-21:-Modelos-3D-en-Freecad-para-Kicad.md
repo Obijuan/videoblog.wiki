@@ -27,6 +27,8 @@ Es un circuito con sólo 3 componentes: el conector, el led y la resistencia
 
 * Abrimos el PCB, pinchando en el fichero test-led.kicad_pcb desde la pantalla principal de Kicad
 
+![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-03-kicad-pcb.png)
+
 # Conclusiones
 
 
