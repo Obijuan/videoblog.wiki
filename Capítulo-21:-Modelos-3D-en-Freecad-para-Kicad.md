@@ -29,9 +29,11 @@ Es un circuito con sólo 3 componentes: el conector, el led y la resistencia
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-03-kicad-pcb.png)
 
-* Pichamos en la opción View/3D viewer para ver una representación en 3D de la placa actual:
+* Pichamos en la opción **View/3D viewer** para ver una representación en 3D de la placa actual:
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-04-3d-viewer.png)
+
+Están las pistas y las serigrafías, pero NO los componentes
 
 # Conclusiones
 
