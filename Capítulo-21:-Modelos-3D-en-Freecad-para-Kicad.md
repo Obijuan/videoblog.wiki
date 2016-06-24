@@ -70,8 +70,19 @@ Ya tenemos nuestro boceto del led modelado.
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-10-kicad-import-2.png)
 
-# Conclusiones
+* En la versión actual de **Kicad (4.0.2)**, los ficheros .wrl se interpretan en **pulgadas**, mientras que con el Freecad lo hemos expresado en milímetros. Por ello tenemos que aplicar un **factor de escala de 0.3937** en los 3 ejes: x, y ,z. Colocamos este valor en las coordenadas donde pone "Shape scale"
 
+![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-11-kicad-import-3.png)
+
+En futuras versiones de Kicad se permitirá interpretar este fichero en mm, así como importar fichero .step, pero de momento hay que hacerlo así
+
+* Por último, volvermos a visualizar la placa en 3D, desde Kicad y nos aparecerá el componentes que acabamos de modelar:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-12-kicad-import-4.png)
+
+## Biblioteca de componentes de Freecad
+
+Muchos de los componentes 3D ya están modelados en Freecad. Se encuentra en [la biblioteca de piezas de Freecad](https://github.com/FreeCAD/FreeCAD-library). Podemos tomar cualquier de ellos, aprender cómo están hechos, modificarlos, cambiarles el color, etc... Luego simplemente lo exportamos a VRML 2.0, lo importamos en Kicad, lo escalamos y listo!
 
 # Enlaces
 
