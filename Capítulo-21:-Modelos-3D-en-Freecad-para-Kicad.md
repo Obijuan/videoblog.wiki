@@ -58,6 +58,18 @@ Ya tenemos nuestro boceto del led modelado.
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-08-freecad-export-vrlm.png)
 
+## Importando el modelo en Kicad
+
+* Volvemos al PCB del Kicad
+* Nos situamos encima del **componente D1** (el led) y pulsamos el botón derecho del ratón. Seleccionamos el **Footprint D1** y la opción **Edit Parameters**. Nos aparecerá esta ventana:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-09-kicad-import-1.png)
+
+* Pinchamos en "**ADD 3D shape**" y seleccionamos el archivo que exportamos de Freecad: myled.wrl
+* Para que el proyecto de kicad sea **multiplataforma** y se encuentre el modelo 3D correctamente desde cualquier Sistema operativo, conviene editar el nombre pinchando en la opción: "**Edit Filename**" y cambiar el nombre por: **${KIPRJMOD}/packages3d/myled.wrl**
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-10-kicad-import-2.png)
+
 # Conclusiones
 
 
