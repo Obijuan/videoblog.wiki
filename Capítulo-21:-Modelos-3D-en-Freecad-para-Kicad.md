@@ -40,9 +40,23 @@ Están las pistas y las serigrafías, pero NO los componentes
 Modelaremos el borrador del led, para luego colocarlo en la placa en Kicad. El componente lo vamos a **modelar de forma rápida**, sin entrar en detalles, mediante un cubo estirado con bordes redondeados
 
 * Arrancamos **FreeCAD**
-* Creamos un sketch con un **rectángulo centrado en el origen**, de dimensiones 1.65mm x 0.725mm:
+* Creamos un sketch con un **rectángulo centrado en el origen**, de dimensiones **1.65mm x 0.725mm**:
 
+![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-05-freecad-sketch.png)
 
+* Lo extruimos una altura de **0.65mm**:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-06-freecad-extrusion.png)
+
+* Asignamos material metalizado y un color azulado:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-07-freecad-materials.png)
+
+Ya tenemos nuestro boceto del led modelado.
+
+* Seleccionamos el componente y **lo exportamos a VRLM 2.0**. Usamos como nombre del fichero **myled.wrl**. Lo guardamos en la carpeta **packages3d** dentro del proyecto de kicad 
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-08-freecad-export-vrlm.png)
 
 # Conclusiones
 
