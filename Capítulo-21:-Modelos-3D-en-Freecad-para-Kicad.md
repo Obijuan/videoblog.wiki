@@ -19,10 +19,13 @@ Partiremos de un **proyecto "hola mundo"** hecho con Kicad. Es una placa muy sen
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-01-kicad-main.png)
 
-* Abrimos el esquemático, para curiosear un rato :-) Pinchamos en el fichero **test-led.sch**
+* Abrimos el esquemático, para curiosear un rato :-) Pinchamos en el fichero **test-led.sch**. Hacemos zoom para ver el circuito a pantalla completa
 
+![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-02-kicad-sch.png)
 
+Es un circuito con sólo 3 componentes: el conector, el led y la resistencia
 
+* Abrimos el PCB, pinchando en el fichero test-led.kicad_pcb desde la pantalla principal de Kicad
 
 # Conclusiones
 
