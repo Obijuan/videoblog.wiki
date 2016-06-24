@@ -19,7 +19,9 @@ Partiremos de un **proyecto "hola mundo"** hecho con Kicad. Es una placa muy sen
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-01-kicad-main.png)
 
-* Abrimos el esquemático, para curiosear un rato :-)
+* Abrimos el esquemático, para curiosear un rato :-) Pinchamos en el fichero **test-led.sch**
+
+
 
 
 # Conclusiones
