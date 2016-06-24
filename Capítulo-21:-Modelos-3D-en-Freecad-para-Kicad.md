@@ -15,7 +15,12 @@ Partiremos de un **proyecto "hola mundo"** hecho con Kicad. Es una placa muy sen
 
 * Nos clonamos o bajamos [el repo de este vídeoblog](https://github.com/Obijuan/videoblog)
 * Arrancamos el Kicad
-* Abrimos el proyecto **test-led.pro** situado en el directorio: Video-21-Freecad-Kicad/test-led
+* Abrimos el proyecto **test-led.pro** situado en el directorio: Video-21-Freecad-Kicad/test-led. Usamos la opción "File/Open Project"
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-01-kicad-main.png)
+
+* Abrimos el esquemático, para curiosear un rato :-)
+
 
 # Conclusiones
 
