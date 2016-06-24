@@ -11,6 +11,12 @@ Los modelos 3D hechos con [FreeCAD](http://www.freecadweb.org/) los podemos impo
 
 Partiremos de un **proyecto "hola mundo"** hecho con Kicad. Es una placa muy sencilla que sólo tiene un **led**, una **resistencia** y un **conector**. Esta placa nos podría servir para conectarse a una [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) y encender un led externo desde nuestros circuitos en la FPGA
 
+## Abriendo el proyecto en Kicad
+
+* Nos clonamos o bajamos [el repo de este vídeoblog](https://github.com/Obijuan/videoblog)
+* Arrancamos el Kicad
+* Abrimos el proyecto **test-led.pro** situado en el directorio: Video-21-Freecad-Kicad/test-led
+
 # Conclusiones
 
 
