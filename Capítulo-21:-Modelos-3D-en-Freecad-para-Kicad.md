@@ -2,7 +2,7 @@
 
 **VER VIDEO**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/iXh9xx3vBBg/0.jpg)](https://www.youtube.com/watch?v=iXh9xx3vBBg&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=21)
 
 # Descripción
 Los modelos 3D hechos con [FreeCAD](http://www.freecadweb.org/) los podemos importar desde [Kicad](http://kicad-pcb.org/) para generar la representación 3D de nuestros circuitos.  Tanto FreeCAD como KiCAD son herramientas libres, que pertenecen al **patrimonio tecnológico de la humanidad**
