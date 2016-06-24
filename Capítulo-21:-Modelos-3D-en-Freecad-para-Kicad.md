@@ -5,7 +5,11 @@
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 # Descripción
+Los modelos 3D hechos con [FreeCAD](http://www.freecadweb.org/) los podemos importar desde [Kicad](http://kicad-pcb.org/) para generar la representación 3D de nuestros circuitos.  Tanto FreeCAD como KiCAD son herramientas libres, que pertenecen al **patrimonio tecnológico de la humanidad**
 
+# Importando un componente "hola mundo"
+
+Partiremos de un **proyecto "hola mundo"** hecho con Kicad. Es una placa muy sencilla que sólo tiene un **led**, una **resistencia** y un **conector**. Esta placa nos podría servir para conectarse a una [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) y encender un led externo desde nuestros circuitos en la FPGA
 
 # Conclusiones
 
