@@ -70,7 +70,7 @@ Ya tenemos nuestro boceto del led modelado.
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-10-kicad-import-2.png)
 
-* En la versión actual de **Kicad (4.0.2)**, los ficheros .wrl se interpretan en **décimas de pulgadas**, mientras que con el Freecad lo hemos expresado en milímetros. Por ello tenemos que aplicar un **factor de escala de 1/2.54 = 0.3937** en los 3 ejes: x, y ,z. Colocamos este valor en las coordenadas donde pone "Shape scale"
+* En la versión actual de **Kicad (4.0.2)**, los ficheros .wrl se interpretan en **décimas de pulgadas**[1](http://roberthall.net/Wings3D_Tutorial_KiCad), mientras que con el Freecad lo hemos expresado en milímetros. Por ello tenemos que aplicar un **factor de escala de 1/2.54 = 0.3937** en los 3 ejes: x, y ,z. Colocamos este valor en las coordenadas donde pone "Shape scale"
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-21-Freecad-Kicad/images/screenshot-11-kicad-import-3.png)
 
