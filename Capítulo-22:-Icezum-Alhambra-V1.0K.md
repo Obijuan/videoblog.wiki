@@ -42,6 +42,8 @@ Ahora vamos a echar un vistazo al PCB. Desde el menú principal pinchamos en el 
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/05-kicad-pcb-1.png)
 
+La Icezum Alhambra tiene **4 capas** de cobre. En la parte de la derecha aparece un menú que nos permite seleccionar la capa actual y las que queremos visualizar. No sólo las de cobre, sino todas las demás: serigrafías, máscaras de soldaduras, contorno, etc.
+
 ## Enlaces
 * [Repositorio de la Icezum Alhambra](https://github.com/FPGAwars/icezum)
 
