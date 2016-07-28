@@ -68,9 +68,9 @@ Si **activamos la cara inferior**, nos aparecerán las **pistas en verde**. Tamb
 
 ## Modelos en 3D
 
-Todos los componentes de la Icezum Alhambra están modelados en FreeCAD, y sus fuentes están disponibles para podamos ver cómo están hechos, o para que los podamos modificar
+Todos los componentes de la Icezum Alhambra están modelados en **FreeCAD**, y sus **fuentes están disponibles** para podamos ver cómo están hechos, o para que los podamos modificar
 
-Desde el PCB, le damos a la opción View/3D Viewer y nos aparecerá un renderizado 3D de la placa:
+Desde el PCB, le damos a la opción **View/3D Viewer** y nos aparecerá un renderizado 3D de la placa:
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/12-kicad-3D-viewer-1.png)
 
