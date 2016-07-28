@@ -50,7 +50,7 @@ Ahora sólo vemos la **cara superior**, además de los **pads**, **vías** y **t
 
 ![](https://github.com/Obijuan/videoblog/raw/d6d639a6c6eeef3c82a12713d802e5798b6405c1/Video-22-Icezum-alhambra-v1.0K/07-kicad-pcb-top-1.png)
 
-Para ver mejor las pistas vamos a hacer que no se visualicen las zonas de rellenado de cobre. En el menú de la derecha, pinchamos en la opción marcada:
+Para ver mejor las pistas vamos a hacer que **no se visualicen las zonas de cobre**. En el menú de la derecha, pinchamos en la opción marcada:
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/08-kicad-pcb-top-2.png)
 
