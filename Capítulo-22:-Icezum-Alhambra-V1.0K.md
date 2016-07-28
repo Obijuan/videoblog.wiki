@@ -84,6 +84,11 @@ Pinchando con el **botón izquierdo y arrastrando** podemos **mover** el modelo 
 
 ## Modelos en Freecad
 
+Absolutamente todos los componentes 3D de la Icezum tienen sus **fuentes en Freecad**, por lo que podemos ver cómo están hechos y modificarlos según nuestas necesidades. Para **localizar** los ficheros fuente, nos vamos a [esta tabla índice con los componentes 3D](https://github.com/FPGAwars/icezum/wiki#footprints-and-3d-models):
+
+![]()
+
+
 ## Ficheros de fabricación (Gerbers)
 
 ## Pinout
