@@ -6,7 +6,7 @@
 
 * **Fecha**: 2016/Julio/28
 
-# Descripción
+## Descripción
 La placa [Icezum Alahmbra V1.0K](https://github.com/FPGAwars/icezum/releases/tag/v1.0k) está lista. Tiene la misma funcioalidad que la V1.0 pero se ha creado desde cero **utilizando sólo herramientas libres**, de nuestro *patrimonio tecnológico*. Esto garantiza que cualquier persona pueda acceder a todo el conocimiento de la placa para estudiarla, modificarla o reproducirla, usando las mismas herramientas con las que se ha diseñado
 
 * **Kicad 4.0.2**: Esquemático y PCB
@@ -14,8 +14,22 @@ La placa [Icezum Alahmbra V1.0K](https://github.com/FPGAwars/icezum/releases/tag
 * **Inkscape 0.91**: Diagrama del Pinout
 * **LibreOffice 5.1.4.2**: Listado de materiales
 
+## Bajando la versión del github
 
-# Enlaces
+La página oficial de la icezum es la [wiki del proyecto en github](https://github.com/FPGAwars/icezum/wiki):
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/01-wiki-icezum-alhambra.png)
+
+Para bajaros la versión 1.0K, ir a la Code/Releases y pinchad en [V1.0K: Technological Heritage Edition](https://github.com/FPGAwars/icezum/releases/tag/v1.0k):
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/02-github-v1.0k-release.png)
+
+
+## Esquemático de la placa
+
+
+
+# #Enlaces
 * [Repositorio de la Icezum Alhambra](https://github.com/FPGAwars/icezum)
 
 
