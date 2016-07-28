@@ -23,6 +23,8 @@ Los **capitulos anteriores** se estaban documentando en otra wiki. Desde Diciemb
 | [Capítulo 19: Ubuntu Phone y FPGAs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-19:-Ubuntu-Phone-y-FPGAs)  | [Videoblog 19](https://www.youtube.com/watch?v=xZG6to8HW7I&index=19&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30)
 | [Capítulo 20: Esquema de la Icezum Alhambra migrado a Kicad](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-20:-Esquema-de-la-Icezum-Alhambra-migrado-a-Kicad) | [Videoblog 20](https://www.youtube.com/watch?v=W0TgQ3Z_05g&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=20)
 | [Capítulo 21: Modelos 3D en Freecad para Kicad](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-21:-Modelos-3D-en-Freecad-para-Kicad) | [Videoblog 21](https://www.youtube.com/watch?v=iXh9xx3vBBg&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=21)
+| [Capítulo 22: Icezum Alhambra V1.0K](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-22:-Icezum-Alhambra-V1.0K) | [Videoblog 22]()]
+
 
 # Sobre este VideoBlog
 Este videoblog está realizado exclusivamente **usando herramientas libres**
