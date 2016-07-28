@@ -28,8 +28,13 @@ Bajaros el [archivo comprimido](https://github.com/FPGAwars/icezum/archive/v1.0k
 
 ## Esquemático de la placa
 
-Abrimos el **Kicad** y pinchamos en **icezum.sch** para que se nos habra primero el **esquema de la placa**. Aunque esto ya lo habíamos hecho en el [videoblog 20](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-20:-Esquema-de-la-Icezum-Alhambra-migrado-a-Kicad).
+Abrimos el **Kicad** y pinchamos en **icezum.sch**
 
+![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/03-kicad-main.png)
+
+ Se nos abrirá la página principal del **esquema de la placa**. Aunque esto ya lo habíamos hecho en el [videoblog 20](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-20:-Esquema-de-la-Icezum-Alhambra-migrado-a-Kicad).
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/04-kicad-schematics-1.png)
 
 ## Enlaces
 * [Repositorio de la Icezum Alhambra](https://github.com/FPGAwars/icezum)
