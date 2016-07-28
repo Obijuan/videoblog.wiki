@@ -46,7 +46,7 @@ La Icezum Alhambra tiene **4 capas** de cobre. En la parte de la derecha aparece
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/06-kicad-pcb-layers.png)
 
-Ahora sólo vemos la cara superior, además de los pads, vías y taladros
+Ahora sólo vemos la **cara superior**, además de los **pads**, **vías** y **taladros**
 
 ![](https://github.com/Obijuan/videoblog/raw/d6d639a6c6eeef3c82a12713d802e5798b6405c1/Video-22-Icezum-alhambra-v1.0K/07-kicad-pcb-top-1.png)
 
