@@ -62,7 +62,7 @@ Hacemos zoom y **pinchamos** con el botón izquierdo del ratón en **alguna de l
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/10-kicad-pcb-top-4.png)
 
-Si activamos la cara inferior, nos aparecerán las pistas en verde. También podemos pinchar en un componente y obtendremos su información: nombre, en qué biblioteca está, cuál es su fichero con el modelo en 3D, etc
+Si **activamos la cara inferior**, nos aparecerán las **pistas en verde**. También podemos pinchar en un componente y obtendremos su información: nombre, en qué biblioteca está, cuál es su fichero con el modelo en 3D, etc
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/11-kicad-pcb-top-bottom.png)
 
