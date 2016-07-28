@@ -82,7 +82,13 @@ Pinchando con el **botón izquierdo y arrastrando** podemos **mover** el modelo 
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/14-kicad-3D-viewer-3.png)
 
+## Modelos en Freecad
 
+## Ficheros de fabricación (Gerbers)
+
+## Listado de Componentes (BOM)
+
+## Conclusiones
 
 ## Enlaces
 * [Repositorio de la Icezum Alhambra](https://github.com/FPGAwars/icezum)
