@@ -20,7 +20,7 @@ La página oficial de la icezum es la [wiki del proyecto en github](https://gith
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/01-wiki-icezum-alhambra.png)
 
-Para bajaros la versión 1.0K, ir a la Code/Releases y pinchad en [V1.0K: Technological Heritage Edition](https://github.com/FPGAwars/icezum/releases/tag/v1.0k):
+Para bajaros la **versión V1.0K,** ir a la Code/Releases y pinchad en [V1.0K: Technological Heritage Edition](https://github.com/FPGAwars/icezum/releases/tag/v1.0k):
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/02-github-v1.0k-release.png)
 
