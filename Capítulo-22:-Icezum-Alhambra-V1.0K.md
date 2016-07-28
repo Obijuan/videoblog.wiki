@@ -86,6 +86,8 @@ Pinchando con el **botón izquierdo y arrastrando** podemos **mover** el modelo 
 
 ## Ficheros de fabricación (Gerbers)
 
+## Pinout
+
 ## Listado de Componentes (BOM)
 
 ## Conclusiones
