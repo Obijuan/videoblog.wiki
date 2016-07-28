@@ -50,6 +50,25 @@ Ahora sólo vemos la **cara superior**, además de los **pads**, **vías** y **t
 
 ![](https://github.com/Obijuan/videoblog/raw/d6d639a6c6eeef3c82a12713d802e5798b6405c1/Video-22-Icezum-alhambra-v1.0K/07-kicad-pcb-top-1.png)
 
+Para ver mejor las pistas vamos a hacer que no se visualicen las zonas de rellenado de cobre. En el menú de la derecha, pinchamos en la opción marcada:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/08-kicad-pcb-top-2.png)
+
+Ahora podremos ver claramente **las pistas** que conectan las patas de los circuitos integrados:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/09-kicad-pcb-top-3.png)
+
+Hacemos zoom y **pinchamos** con el botón izquierdo del ratón en **alguna de las pistas**. En la parte inferior de la ventana podemos ver su **información**: anchura, nombre del nodo, longitud, cara en la que está...
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/10-kicad-pcb-top-4.png)
+
+Si activamos la cara inferior, nos aparecerán las pistas en verde. También podemos pinchar en un componente y obtendremos su información: nombre, en qué biblioteca está, cuál es su fichero con el modelo en 3D, etc
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/11-kicad-pcb-top-bottom.png)
+
+
+
+
 ## Enlaces
 * [Repositorio de la Icezum Alhambra](https://github.com/FPGAwars/icezum)
 
