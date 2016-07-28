@@ -38,7 +38,7 @@ Abrimos el **Kicad** y pinchamos en **icezum.sch**
 
 ## PCB
 
-Ahora vamos a echar un vistazo al PCB. Desde el menú principal pinchamos en el archivo *icezum.kicad_pcb* y veremos el diseño de la placa de circuito impreso
+Ahora vamos a echar un vistazo al PCB. Desde el menú principal pinchamos en el archivo **icezum.kicad_pcb** y veremos el diseño de la placa de circuito impreso
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/05-kicad-pcb-1.png)
 
