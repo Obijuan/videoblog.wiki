@@ -24,7 +24,7 @@ Para bajaros la **versión V1.0K,** ir a la Code/Releases y pinchad en [V1.0K: T
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/02-github-v1.0k-release.png)
 
-Bajaros el archivo comprimido del proyecto y descomprimidlo en vuestro directorio de trabajo
+Bajaros el [archivo comprimido](https://github.com/FPGAwars/icezum/archive/v1.0k.zip) del proyecto y descomprimidlo en vuestro directorio de trabajo
 
 ## Esquemático de la placa
 
