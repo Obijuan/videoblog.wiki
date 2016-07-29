@@ -133,10 +133,23 @@ La documentación del pinout la ha hecho *Alberto Piganti*, y la hemos migrado a
 
 ## Listado de Componentes (BOM)
 
+Todos los componentes necesarios para la fabricación de la Icezum se encuentran en el fichero [icezum-bom.ods](https://github.com/FPGAwars/icezum/raw/master/doc/BOM/icezum-bom.ods), en la carpeta **icezum/doc/BOM**. Se abre con **LibreOffice** (pero también está la versión PDF):
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/23-LibreOffice-BOM.png)
+
+Se ha obtenido exportando desde Kicad el BOM a formato **.CSV**, y luego importándolo en LibreOffice para darle formato, añadir información y dejarlo bonito
+
 ## Conclusiones
+
+La tarjeta **Icezum Alhambra V1.0K** pertenece al **Patrimonio tecnológico de la Humanidad**. Pero no sólo eso, sino que **todos los programas necesarios para estudiarla y modificarla son libres y también pertenecen al Patrimonio tecnológico**. Descárgate todas estas herramientas libres. Estudia la Icezum. Aprende. Modifícala. Saca tus propias placas derivadas o usa sus partes en tus propios diseños. La icezum es de todos nosotros
 
 ## Enlaces
 * [Repositorio de la Icezum Alhambra](https://github.com/FPGAwars/icezum)
+* [Wiki de la Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+* [Kicad](http://kicad-pcb.org/)
+* [Freecad](http://www.freecadweb.org/)
+* [Inkscape](https://inkscape.org)
+* [LibreOffice](https://es.libreoffice.org/)
 
 
 
