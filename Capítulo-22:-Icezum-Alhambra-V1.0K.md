@@ -88,6 +88,15 @@ Absolutamente todos los componentes 3D de la Icezum tienen sus **fuentes en Free
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/15-Freecad-tabla-indice-3D.png)
 
+Vamos a editar en Freecad el conector micro-USB para ver cómo está hecho. Lo buscamos en la tabla:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/16-Freecad-tabla-indice-3D-conector-USB-micro.png)
+
+Descargamos el archivo xxxx  y lo abrimos con FreeCAD:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/17-Freecad-USB-micro.png)
+
+Si desplegamos los menús de la izquierda, podemos ver todas las operaciones realizadas para generar el conector
 
 ## Ficheros de fabricación (Gerbers)
 
