@@ -100,7 +100,31 @@ Si desplegamos los menús de la izquierda, podemos ver todas las **operaciones r
 
 ## Ficheros de fabricación (Gerbers)
 
-## Pinout
+Los ficheros de fabricación de la Icezum Alhambra V1.0K se encuentran en el directorio **icezum/Manufacturing-GERBERs/from-kicad**. Para verlos desde Kicad arrancamos la herramienta Gerbview desde la pantalla principal de Kicad pinchando en este icono:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/18-Gerberv-1.png)
+
+Nos vamos a **File/Load Gerber File** y cargamos por ejemplo la capa superior (Fichero [icezum-F.Cu.gbr](https://github.com/FPGAwars/icezum/raw/master/Manufacturing-GERBERs/from-kicad/icezum-F.Cu.gbr))
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/19-Gerberv-2.png)
+
+Podemos cargar varias capas para verlas superpuestas
+
+## Esquemas, PCB y pinout en SVG
+
+Tanto los esquemas de la icezum, como el PCB se pueden **exportar** desde Kicad al **formato vectorial libre SVG**. De esta forma los podemos abrir desde la aplicación libre **Inkscape** para editarlos e incluirlos en nuestras documentaciones
+
+Los SVGs de los esquemas se encuentra en la carpeta **icezum/doc/schematics/SVG**. Abrimos con el Inkscape por ejemplo el fichero [icezum-Peripherals.svg](https://github.com/FPGAwars/icezum/raw/master/doc/schematics/SVG/icezum-Peripherals.svg)
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/20-Inkscape-schematics-1.png)
+
+Los SVGs del PCB están en la carpeta **icezum/doc/PCB/svg**. Vamos a abrir la cara inferior: Fichero [icezum-B.Cu.svg](https://github.com/FPGAwars/icezum/raw/master/doc/PCB/SVG/icezum-B.Cu.svg)
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/21-Inkscape-pcb-1.png)
+
+La documentación del pinout la ha hecho *Alberto Piganti*, y la hemos migrado a SVG para **disponer de las fuentes** y poder editarlo o reutilizar los componentes. Se encuentra en la carpeta *icezum/doc/pinout*. El fichero es [Icezum-alhambra-pinout.svg](https://github.com/FPGAwars/icezum/raw/master/doc/pinout/Icezum-alhambra-pinout.svg)
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/22-Inkscape-pintout-1.png)
 
 ## Listado de Componentes (BOM)
 
