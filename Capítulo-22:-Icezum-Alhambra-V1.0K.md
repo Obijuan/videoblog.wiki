@@ -98,6 +98,11 @@ Vamos a editar en Freecad **el conector micro-USB** para ver cómo está hecho. 
 
 Si desplegamos los menús de la izquierda, podemos ver todas las **operaciones realizadas** para generar el conector
 
+La icezum completa se ha exportado a FreeCAD usando el script [KicadStepup](https://sourceforge.net/projects/kicadstepup/). El modelo 3D se encuentra en la carpeta **icezum/3D**:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/17-bis-Freecad-icezum.png)
+
+
 ## Ficheros de fabricación (Gerbers)
 
 Los ficheros de fabricación de la Icezum Alhambra V1.0K se encuentran en el directorio **icezum/Manufacturing-GERBERs/from-kicad**. Para verlos desde Kicad arrancamos la herramienta Gerbview desde la pantalla principal de Kicad pinchando en este icono:
