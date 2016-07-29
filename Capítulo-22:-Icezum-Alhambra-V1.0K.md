@@ -92,11 +92,11 @@ Vamos a editar en Freecad el conector micro-USB para ver cómo está hecho. Lo b
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/16-Freecad-tabla-indice-3D-conector-USB-micro.png)
 
-Descargamos el archivo xxxx  y lo abrimos con FreeCAD:
+**Descargamos** el archivo [USB-micro-B.fcstd](https://github.com/FreeCAD/FreeCAD-library/raw/master/Electrical%20Parts/electronic-components/USB-connectors/smd/USB-micro-B.fcstd)  y lo abrimos con FreeCAD:
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-22-Icezum-alhambra-v1.0K/17-Freecad-USB-micro.png)
 
-Si desplegamos los menús de la izquierda, podemos ver todas las operaciones realizadas para generar el conector
+Si desplegamos los menús de la izquierda, podemos ver todas las **operaciones realizadas** para generar el conector
 
 ## Ficheros de fabricación (Gerbers)
 
