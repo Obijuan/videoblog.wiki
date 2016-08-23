@@ -12,5 +12,5 @@ TODO
 ## Enlaces
 * [Wiki del proyecto ACC, en github](https://github.com/Obijuan/ACC/wiki)
 * [Noticia sobre la publicación del código del Apollo en Github](http://qz.com/726338/the-code-that-took-america-to-the-moon-was-just-published-to-github-and-its-like-a-1960s-time-capsule/)
-* [Repositorio del Apollo Guide Computer (AGC) en github](https://github.com/chrislgarry/Apollo-11)
+* [Repositorio del Apollo Guidance Computer (AGC) en github](https://github.com/chrislgarry/Apollo-11)
 
