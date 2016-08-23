@@ -1,1 +1,14 @@
+# VideoBlog 23
+
+**VER VIDEO**:
+
+[![Click to see the youtube video](http://img.youtube.com/vi/d-9dIAo4FVw/0.jpg)](https://www.youtube.com/watch?v=d-9dIAo4FVw&index=22&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30)
+
+* **Fecha**: 2016/Agosto/23
+
+## Descripción
 TODO
+
+## Enlaces
+TODO
+
