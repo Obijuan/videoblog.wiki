@@ -2,12 +2,16 @@
 
 **VER VIDEO**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi/d-9dIAo4FVw/0.jpg)](https://www.youtube.com/watch?v=d-9dIAo4FVw&index=22&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30)
+[![Click to see the youtube video](http://img.youtube.com/vi/2PzKB2mfwoU/0.jpg)](https://www.youtube.com/watch?v=2PzKB2mfwoU&index=23&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30)
 
 * **Fecha**: 2016/Agosto/23
 
 ## Descripción
-TODO
+Presentación del [proyecto ACC](https://github.com/Obijuan/ACC/wiki): **Apolo CPU Core**: La CPU original del apollo en **Verilog**, para sintetizarse en **FPGAs libres**. Es un proyecto que está en desarrollo. Empezaremos por un core mínimo, el **ACC0**, que sólo implementa una partes del mapa de memoria. Poco a poco se irán creando sucesivas versiones: ACC1, ACC2, ACC3... cada vez con más funcionalidad.
+
+## Objetivos: 
+* Aprender una CPU tan mítica como la del Apollo
+* Utilizarla en nuestros proyectos y robots :-)
 
 ## Enlaces
 * [Wiki del proyecto ACC, en github](https://github.com/Obijuan/ACC/wiki)
