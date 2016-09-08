@@ -25,7 +25,7 @@ Los **capitulos anteriores** se estaban documentando en otra wiki. Desde Diciemb
 | [Capítulo 21: Modelos 3D en Freecad para Kicad](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-21:-Modelos-3D-en-Freecad-para-Kicad) | [Videoblog 21](https://www.youtube.com/watch?v=iXh9xx3vBBg&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=21)
 | [Capítulo 22: Icezum Alhambra V1.0K](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-22:-Icezum-Alhambra-V1.0K) | [Videoblog 22](https://www.youtube.com/watch?v=d-9dIAo4FVw&index=22&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30)
 | [Capítulo 23: ACC: Apollo CPU Core](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-23:-ACC:-Apollo-CPU-Core) | [Videoblog 23](https://www.youtube.com/watch?v=2PzKB2mfwoU&index=23&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30)
-| [Capítulo 23: Teselación de Penrose (P2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-24:-Teselaci%C3%B3n-de-Penrose-P2) | []()
+| [Capítulo 24: Teselación de Penrose (P2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-24:-Teselaci%C3%B3n-de-Penrose-P2) | []()
 
 # Sobre este VideoBlog
 Este videoblog está realizado exclusivamente **usando herramientas libres**
