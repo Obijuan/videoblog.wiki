@@ -26,7 +26,7 @@ Los **capitulos anteriores** se estaban documentando en otra wiki. Desde Diciemb
 | [Capítulo 22: Icezum Alhambra V1.0K](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-22:-Icezum-Alhambra-V1.0K) | [Videoblog 22](https://www.youtube.com/watch?v=d-9dIAo4FVw&index=22&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30)
 | [Capítulo 23: ACC: Apollo CPU Core](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-23:-ACC:-Apollo-CPU-Core) | [Videoblog 23](https://www.youtube.com/watch?v=2PzKB2mfwoU&index=23&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30)
 | [Capítulo 24: Teselación de Penrose (P2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-24:-Teselaci%C3%B3n-de-Penrose-P2) | [VideoBlog 24](https://www.youtube.com/watch?v=FiMD4YtnTlE&index=24&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30)
-|[Capítulo 25: ACC1: Apollo CPU Core 1](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-25:-ACC1:-Apollo-CPU-Core-1) | [VideoBlog 25]()
+|[Capítulo 25: ACC1: Apollo CPU Core 1](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-25:-ACC1:-Apollo-CPU-Core-1) | [VideoBlog 25](https://www.youtube.com/watch?v=Gp6bjjnI1Oo&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=25)
 
 # Sobre este VideoBlog
 Este videoblog está realizado exclusivamente **usando herramientas libres**
