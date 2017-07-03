@@ -65,6 +65,7 @@ Si no dispones del analizador, puedes cargar los datos desde este fichero que se
 
 En este ejemplo muestrearemos una **señal del puerto** serie de la FPGA, y podremos ver el carácter transmitido a 115200 baudios. El circuito en Icestudio es el siguiente [Analizador-test2-serie.ice](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-test2-serie.ice)
 
+![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-07.png)
 
 ## Descargas
 
