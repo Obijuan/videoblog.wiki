@@ -8,6 +8,8 @@
 
 ## Descripción
 
+Ejemplo de uso del **analizador lógico Saleae**, con el software libre **Pulseview**. Utilizaremos circuitos sintetizados en la placa con FPGA **Icezum Alhambra**. Se muestran dos ejemplos de captura. Uno a baja frecuencia, mostrándose el valor de un pulsador externo. En el segundo se capturan los datos transmitidos por el puerto serie a 115200 baudios hacia el PC
+
 ## Analizador lógico Saleae
 
 TODO
