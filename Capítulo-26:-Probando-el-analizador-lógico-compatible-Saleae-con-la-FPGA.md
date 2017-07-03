@@ -23,19 +23,6 @@ Los [analizadores lógicos Saleae](https://www.saleae.com/) funcionan por USB y 
 
 ## Ejemplo 2: Señal de un transmisor seria asíncrono a 115200 baudios
 
-## Guion
-
--Mostrar el analizador. Datos: 24Mhz. 8 canales. USB. Software libre
--ejemplo 1: Conexion pulsador. Lectura por canal 8
-  * Circuito en icestudio 0.3.  Pulsador externo que entra por D13 y sale por D0
-  * PUlse view: Configuracion canal 0
--Ejemplo 2: Transmisor serie
-  * Envío de un caracter cada vez que se aprieta pulsador externo
-  * Mostrar su recepción en el ScriptCommunicator
-  * Mostrar cómo se captura con Pulse view
-  * Configuracion con trigger
-  * Protocolo serie
-
 
 ## Enlaces
 
