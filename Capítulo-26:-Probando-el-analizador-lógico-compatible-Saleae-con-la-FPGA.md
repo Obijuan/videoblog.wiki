@@ -85,6 +85,14 @@ Hacemos doble click sobre el canal D1. Cambiamos el nombre a **TX** y configuram
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-11.png)
 
+Pulsamos en el botón de **RUN** para empezar a capturar. Se queda esperando hasta que se cumpla la condición de que llegue un flanco de bajada. **Apretamos el pulsador** para empezar el envío y lograr la captura. Le damos al icono 
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Pulseview-icono-zoom-fit.png)
+
+para ver correctamente las muestras:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-12.png)
+
 TODO
 
 ## Descargas
