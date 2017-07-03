@@ -81,6 +81,10 @@ Vamos a capturar los datos con el analizador lógico. Lanzamos el **PulseVie**. 
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-10.png)
 
+Hacemos doble click sobre el canal D1. Cambiamos el nombre a **TX** y configuramos el **disparador** para que empiece a tomar muestra en cuanto llegue el primer **flanco de bajada** (La señal tx del puerto serie están a 1 y cuando llega un carácter baja a 0, debido al bit de start)
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-11.png)
+
 TODO
 
 ## Descargas
