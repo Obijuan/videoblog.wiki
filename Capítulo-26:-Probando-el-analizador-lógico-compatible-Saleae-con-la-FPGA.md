@@ -93,7 +93,15 @@ para ver correctamente las muestras:
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-12.png)
 
-TODO
+Para **decodificar** el puerto serie y comprobar si la información que se envía es correcta, apretamos el icono verde del +:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Pulseview-icono-add-protocol.png)
+
+y seleccionamos la **opción UART**
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-13.png)
+
+Ahora lo veremos todo mucho mejor: el valor de los bits individuales, el **bit de start** (S), el de **stop** (T) y el **valor recibido** (55) en hexadecimal
 
 ## Descargas
 
