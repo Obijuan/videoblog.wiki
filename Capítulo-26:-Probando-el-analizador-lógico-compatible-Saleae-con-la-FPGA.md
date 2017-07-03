@@ -14,7 +14,9 @@ Ejemplo de uso de un **analizador lógico compatible Saleae**, con el software l
 
 ## Analizador lógico compatible Saleae
 
-Los [analizadores lógicos Saleae](https://www.saleae.com/) funcionan por USB y son muy compactos. El más barato se puede comprar por unos $100. Sin embargo, existe una alternativa china extremadamente barata (menos de 10€) que se puede usar con el software libre **PulseView**.
+Los [analizadores lógicos Saleae](https://www.saleae.com/) funcionan por USB y son muy compactos. El más barato se puede comprar por unos $100. Sin embargo, existe una alternativa china extremadamente barata (menos de 10€) que se puede usar con el software libre **PulseView**
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-02.jpg)
 
 * Frecuencia de funcionamiento: **24MHz**
 * **8 Canales**
