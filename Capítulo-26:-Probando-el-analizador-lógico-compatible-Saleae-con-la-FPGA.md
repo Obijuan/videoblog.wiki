@@ -115,6 +115,11 @@ Ahora recibimos el valor AA, en vez del 55
 
 ## Descargas
 
+| Fichero  | Descripción |
+|----------|-------------|
+| [Analizador-test1-pulsador.ice](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-test1-pulsador.ice) | Ejemplo 1 de Circuito de prueba, para Icestudio: Pulsador |
+
+
 
 ## Enlaces
 
