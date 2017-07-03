@@ -2,7 +2,7 @@
 
 **VER VIDEO**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi/Gp6bjjnI1Oo/0.jpg)](https://www.youtube.com/watch?v=Gp6bjjnI1Oo&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=25)
+[![Click to see the youtube video](http://img.youtube.com/vi/ZPh1Goh93lk/0.jpg)](https://www.youtube.com/watch?v=ZPh1Goh93lk&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=26)
 
 * **Fecha**: 2017/Julio/3
 
