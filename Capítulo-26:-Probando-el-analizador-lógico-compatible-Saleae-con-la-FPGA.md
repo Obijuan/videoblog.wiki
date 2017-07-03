@@ -23,6 +23,8 @@ Los [analizadores lógicos Saleae](https://www.saleae.com/) funcionan por USB y 
 
 ## Ejemplo 2: Señal de un transmisor seria asíncrono a 115200 baudios
 
+## Descargas
+
 
 ## Enlaces
 
