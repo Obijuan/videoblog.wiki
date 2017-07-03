@@ -126,7 +126,9 @@ Ahora recibimos el valor AA, en vez del 55
 
 ## Enlaces
 
-TODO
+* [Proyecto sigrok](https://sigrok.org/)
+* [PulseView](https://sigrok.org/wiki/PulseView)
+* []()
 
 ## Autor
 
