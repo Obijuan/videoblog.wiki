@@ -51,9 +51,13 @@ Ahora configuramos la **frecuencia de muestreo** a **20Khz** y el **número de m
 
 Con estos valores se realizará un muestreo durante **5 segundos**. Pinchamos en el botón de **RUN** para comenzar. Apretamos el pulsador externo unas cuantas veces. Nos aparecerá el resultado:
 
-![]()
+![](https://github.com/Obijuan/videoblog/blob/master/Video-26-Analizador-Saleae/Analizador-06.png)
 
+Pulsar en el icono:
 
+![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Pulseview-icono-zoom-fit.png)
+
+para que las muestras de la señal ocupen toda la pantalla y se visualicen correctamente
 
 ## Ejemplo 2: Señal de un transmisor seria asíncrono a 115200 baudios
 
