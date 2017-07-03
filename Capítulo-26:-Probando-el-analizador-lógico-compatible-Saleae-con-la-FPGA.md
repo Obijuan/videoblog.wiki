@@ -77,6 +77,8 @@ Ahora pulsamos el botón externo, para que nuestro circuito empiece a transmitir
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-09.png)
 
+TODO
+
 ## Descargas
 
 
