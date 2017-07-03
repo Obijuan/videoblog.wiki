@@ -67,7 +67,15 @@ En este ejemplo muestrearemos una **señal del puerto** serie de la FPGA, y podr
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-07.png)
 
-TODO
+Cuando aprieta el pulsador, este circuito comienza a transmitir el **carácter 0x55** (hexadecimal), que se corresponde con el **número binario 01010101**. Es un número que se usa mucho en hardware, ya que intercala bits a 1 con 0.
+
+Lo cargamos. Hacemos una primera prueba lanzando el [ScriptCommunicator](https://github.com/szieke/ScriptCommunicator_serial-terminal). Es un programa de **comunicaciones serie**, que nos permite visualizar en pantalla todo lo que se envía por el transmisor serie metido en la FPGA. Lo arrancamos y nos situamos en la pestaña **HEX**
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-08.png)
+
+Ahora pulsamos el botón externo, para que nuestro circuito empiece a transmitir. La pantalla se nos llenará con el **valor 55**:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-09.png)
 
 ## Descargas
 
