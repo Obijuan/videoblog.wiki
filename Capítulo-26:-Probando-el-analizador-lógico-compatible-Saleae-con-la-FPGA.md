@@ -39,9 +39,9 @@ Cargamos el circuito en la Icezum Alhambra. Al apretar el pulsador veremos que e
 
 Abrimos el [PulseView](https://sigrok.org/wiki/PulseView). Pinchamos en el icono:
 
-![]
+![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Pulseview-icono-channels.png)
 
-y configuramos los canales para que sólo se visualice el 1
+y configuramos los canales para que **sólo se visualice el 1**
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-04.png) 
 
