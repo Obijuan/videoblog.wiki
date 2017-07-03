@@ -77,6 +77,10 @@ Ahora pulsamos el botón externo, para que nuestro circuito empiece a transmitir
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-09.png)
 
+Vamos a capturar los datos con el analizador lógico. Lanzamos el **PulseVie**. Configuramos la velocidad de muestreo a **12Mhz**, con **5k muestras**, sólo activamos el canal 1 y fijamos el **10%** en el parámetro **Pre-trigger capture ratio**, para que nos capture muestras antes de que se dispare la señal
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-10.png)
+
 TODO
 
 ## Descargas
