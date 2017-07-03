@@ -25,6 +25,15 @@ Los [analizadores lógicos Saleae](https://www.saleae.com/) funcionan por USB y 
 
 ## Ejemplo 1: Señal de un pulsador
 
+Empezamos con un ejemplo hola mundo. Conectamos el **cable negro** a **GND**, tanto en el analizador como en la Icezum Alhambra. Luego conectamos el **cable blanco** al **canal 1** y por el otro extremo al **pin D0**.  Usamos un **pulsador externo** que conectamos al **pin D13**
+
+Abrimos [Icestudio](https://github.com/FPGAwars/icestudio) y creamos el siguiente circuito:
+
+![]()
+
+(El fichero se puede descargar de aquí: []())
+
+
 ## Ejemplo 2: Señal de un transmisor seria asíncrono a 115200 baudios
 
 ## Descargas
