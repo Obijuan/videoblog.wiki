@@ -8,6 +8,14 @@
 
 ## Descripción
 
+## Analizador lógico Saleae
+
+TODO
+
+## Ejemplo 1: Señal de un pulsador
+
+## Ejemplo 2: Señal de un transmisor seria asíncrono a 115200 baudios
+
 ## Guion
 
 -Mostrar el analizador. Datos: 24Mhz. 8 canales. USB. Software libre
