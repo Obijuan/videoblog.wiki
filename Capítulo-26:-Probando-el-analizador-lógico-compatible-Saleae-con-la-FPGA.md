@@ -45,9 +45,9 @@ y configuramos los canales para que **sólo se visualice el 1**
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-04.png) 
 
+Ahora configuramos la **frecuencia de muestreo** a **20Khz** y el **número de muestras** a **100K**
 
-
-Configuramos la frecuencia de muestreo a 20Khz y el número de muestras a 
+![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-05.png)
 
 ## Ejemplo 2: Señal de un transmisor seria asíncrono a 115200 baudios
 
