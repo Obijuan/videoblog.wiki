@@ -117,9 +117,12 @@ Ahora recibimos el valor AA, en vez del 55
 
 | Fichero  | Descripción |
 |----------|-------------|
-| [Analizador-test1-pulsador.ice](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-test1-pulsador.ice) | Ejemplo 1 de Circuito de prueba, para Icestudio: Pulsador |
-|   [Analizador-test2-serie.ice](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-test2-serie.ice)      |  Ejemplo 2 de Circuito de prueba, para Icestudio: Transmisor serie. Valor 0x55  |
-|     |        |
+| [Analizador-test1-pulsador.ice](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-test1-pulsador.ice) | Ejemplo 1 de Circuito de prueba, para **Icestudio**: Pulsador |
+|   [Analizador-test2-serie.ice](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-test2-serie.ice)      |  Ejemplo 2 de Circuito de prueba, para **Icestudio**: Transmisor serie. Valor 0x55  |
+| [Analizador-test3-serie.ice](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-test3-serie.ice)    |  Ejemplo 3 de Circuito de prueba, para **Icestudio**: Transmisor serie. Valor 0xAA      |
+|    | Datos capturados del ejemplo 1, para **PulseView**   |
+|    | Datos capturados del ejemplo 2, para **PulseView**   |
+|    | Datos capturados del ejemplo 3, para **PulseView**   |
 
 ## Enlaces
 
