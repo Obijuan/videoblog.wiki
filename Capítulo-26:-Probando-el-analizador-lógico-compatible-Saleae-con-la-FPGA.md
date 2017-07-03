@@ -8,7 +8,7 @@
 
 ## Descripción
 
-Ejemplo de uso de un **analizador lógico compatible Saleae**, con el software libre **Pulseview**, que es parte del [proyecto Sigrok](https://sigrok.org/). El objetivo de este proyecto es crear un software libre que permita utilizar los analizadores lógicos del mercado. Utilizaremos circuitos sintetizados en la placa con FPGA [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) para las pruebas. Se muestran dos ejemplos de captura. Uno a baja frecuencia, mostrándose el valor de un pulsador externo. En el segundo se capturan los datos transmitidos por el puerto serie a 115200 baudios hacia el PC
+Ejemplo de uso de un **analizador lógico compatible Saleae**, con el software libre **Pulseview**, que es parte del [proyecto Sigrok](https://sigrok.org/). El objetivo de este proyecto es crear un **software libre** que permita utilizar los **analizadores lógicos** del mercado. Utilizaremos circuitos sintetizados en la placa con **FPGA** [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) para las pruebas. Se muestran dos ejemplos de captura. Uno a baja frecuencia, mostrándose el valor de un **pulsador externo**. En el segundo se capturan los datos transmitidos por el puerto serie de la FPGA, a **115200 baudios**.
 
 ## Analizador lógico compatible Saleae
 
