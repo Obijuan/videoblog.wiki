@@ -130,6 +130,7 @@ Ahora recibimos el valor AA, en vez del 55
 * [PulseView](https://sigrok.org/wiki/PulseView)
 * [Analizador compatible Salease, en AlienExpress](https://es.aliexpress.com/item/1set-New-Arrival-USB-Logic-Analyze-24M-8CH-MCU-ARM-FPGA-DSP-debug-tool/1971933314.html?spm=2114.13010608.0.0.mFIXDj)
 * [Placa con FPGA, Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+* [Icestudio](https://github.com/FPGAwars/icestudio)
 
 ## Autor
 
