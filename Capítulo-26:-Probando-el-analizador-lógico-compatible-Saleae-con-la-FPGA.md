@@ -8,16 +8,16 @@
 
 ## Descripción
 
-Ejemplo de uso de un **analizador lógico compatible Saleae**, con el software libre **Pulseview**. Utilizaremos circuitos sintetizados en la placa con FPGA **Icezum Alhambra**. Se muestran dos ejemplos de captura. Uno a baja frecuencia, mostrándose el valor de un pulsador externo. En el segundo se capturan los datos transmitidos por el puerto serie a 115200 baudios hacia el PC
+Ejemplo de uso de un **analizador lógico compatible Saleae**, con el software libre **Pulseview**, que es parte del [proyecto Sigrok](https://sigrok.org/). El objetivo de este proyecto es crear un software libre que permita utilizar los analizadores lógicos del mercado. Utilizaremos circuitos sintetizados en la placa con FPGA [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) para las pruebas. Se muestran dos ejemplos de captura. Uno a baja frecuencia, mostrándose el valor de un pulsador externo. En el segundo se capturan los datos transmitidos por el puerto serie a 115200 baudios hacia el PC
 
 ## Analizador lógico compatible Saleae
 
-Los [analizadores lógicos Saleae](https://www.saleae.com/) funcionan por USB y son muy compactos. El más barato se puede comprar por unos $100. Sin embargo, existe una alternativa china extremadamente barata (menos de 10€) que se puede usar con el software libre PulseView.
+Los [analizadores lógicos Saleae](https://www.saleae.com/) funcionan por USB y son muy compactos. El más barato se puede comprar por unos $100. Sin embargo, existe una alternativa china extremadamente barata (menos de 10€) que se puede usar con el software libre **PulseView**.
 
 * Frecuencia de funcionamiento: **24MHz**
 * **8 Canales**
-* Software: PulseView (Libre y multiplataforma)
-* Enlace para compra en AlienExpress
+* Software: PulseView (Libre y multiplataforma). [Proyecto Sigrok](https://sigrok.org/)
+* [Enlace para compra en AlienExpress](https://es.aliexpress.com/item/1set-New-Arrival-USB-Logic-Analyze-24M-8CH-MCU-ARM-FPGA-DSP-debug-tool/1971933314.html?spm=2114.13010608.0.0.mFIXDj)
 
 ## Ejemplo 1: Señal de un pulsador
 
