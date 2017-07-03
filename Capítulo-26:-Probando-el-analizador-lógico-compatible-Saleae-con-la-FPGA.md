@@ -33,6 +33,21 @@ Abrimos [Icestudio](https://github.com/FPGAwars/icestudio) y creamos el siguient
 
 (El fichero se puede descargar de aquí: [Analizador-test1-pulsador.ice](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-test1-pulsador.ice))
 
+El pulsador se conecta directamente al pin de salida **D0**, donde se ha conectado el analizador. Además se conecta también al **LED0** para comprobar que luce cuando se aprieta el pulsador
+
+Cargamos el circuito en la Icezum Alhambra. Al apretar el pulsador veremos que el led se enciende, y al soltarlo se apaga
+
+Abrimos el [PulseView](https://sigrok.org/wiki/PulseView). Pinchamos en el icono:
+
+![]
+
+y configuramos los canales para que sólo se visualice el 1
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-04.png) 
+
+
+
+Configuramos la frecuencia de muestreo a 20Khz y el número de muestras a 
 
 ## Ejemplo 2: Señal de un transmisor seria asíncrono a 115200 baudios
 
