@@ -103,6 +103,16 @@ y seleccionamos la **opción UART**
 
 Ahora lo veremos todo mucho mejor: el valor de los bits individuales, el **bit de start** (S), el de **stop** (T) y el **valor recibido** (55) en hexadecimal
 
+Probamos a cambiar el valor enviado a otro: **0xAA**. Editamos el circuito en Icestudio ([Analizador-test3-serie.ice](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-test3-serie.ice))
+
+![Analizador-14.png](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-14.png)
+
+**Cargamos** en la Icezum Alhambra y volvemos a **capturar** desde PulseView:
+
+![Analizador-15.png](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-15.png)
+
+Ahora recibimos el valor AA, en vez del 55
+
 ## Descargas
 
 
