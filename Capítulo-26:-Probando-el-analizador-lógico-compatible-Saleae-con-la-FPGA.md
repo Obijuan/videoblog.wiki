@@ -29,9 +29,9 @@ Empezamos con un ejemplo hola mundo. Conectamos el **cable negro** a **GND**, ta
 
 Abrimos [Icestudio](https://github.com/FPGAwars/icestudio) y creamos el siguiente circuito:
 
-![]()
+![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-03.png)
 
-(El fichero se puede descargar de aquí: []())
+(El fichero se puede descargar de aquí: [Analizador-test1-pulsador.ice](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-test1-pulsador.ice))
 
 
 ## Ejemplo 2: Señal de un transmisor seria asíncrono a 115200 baudios
