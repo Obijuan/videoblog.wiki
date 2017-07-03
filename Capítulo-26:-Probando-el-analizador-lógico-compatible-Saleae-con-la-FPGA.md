@@ -67,6 +67,8 @@ En este ejemplo muestrearemos una **señal del puerto** serie de la FPGA, y podr
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-07.png)
 
+TODO
+
 ## Descargas
 
 
