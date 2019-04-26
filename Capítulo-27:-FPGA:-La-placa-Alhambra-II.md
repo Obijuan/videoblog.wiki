@@ -12,7 +12,11 @@
 
 ## Draft
 
-* ddd
+* Nada más conectarla: Mini-demo
+* Hola mundo, puesta en marcha
+* Convertir ejemplos de la icezum alhambra
+* ejemplo de LED externo
+* Ejemplo de pulsador externo
 
 ## Descargas
 
