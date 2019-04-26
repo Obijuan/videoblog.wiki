@@ -13,6 +13,7 @@
 ## Draft
 
 * Nada más conectarla: Mini-demo
+* Icestudio 4.0-dev nightly
 * Hola mundo, puesta en marcha
 * Convertir ejemplos de la icezum alhambra
 * ejemplo de LED externo
