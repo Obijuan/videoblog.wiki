@@ -29,6 +29,7 @@
 | **Frecuencia**    | 12Mhz      |
 | **Periféricos**   | 8 LEDs, 2 pulsadores, 4 canales A/D  |
 | **Observaciones** | Hardware libre. Compatible Arduino |
+| **Repositorio**   | [https://github.com/FPGAwars/Alhambra-II-FPGA/wiki](https://github.com/FPGAwars/Alhambra-II-FPGA)
 
 Es la **evolución** de la Icezum Alhambra. Los **cambios más importantes** de la Alhambra II con respecto a la anterior son (Más información en [este hilo de FPGAwars](https://groups.google.com/forum/#!searchin/fpga-wars-explorando-el-lado-libre/alhambra$20II|sort:date/fpga-wars-explorando-el-lado-libre/flvaYt9nCaA/GVbCpPvPAQAJ
 )):
