@@ -13,6 +13,7 @@
 ## Contenido
 
 * [Ficha técnica](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II#ficha-t%C3%A9cnica)
+* [Primera prueba: Conectando la placa](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II#primera-prueba-conectando-la-placa)
 
 ## Ficha técnica
 
@@ -43,6 +44,8 @@ Es la **evolución** de la Icezum Alhambra. Los **cambios más importantes** de 
 * Pulsadores de usuario más cómodos de accionar (3 veces menos fuerza por unidad de superficie que los anteriores)
 
 ## Primera prueba: Conectando la placa
+
+
 
 (TODO)
 
