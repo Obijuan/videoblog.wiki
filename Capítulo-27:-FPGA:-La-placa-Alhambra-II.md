@@ -12,7 +12,7 @@
 
 ## Contenido
 
-* []()
+[](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II#draft)
 
 ## Ficha técnica
 
