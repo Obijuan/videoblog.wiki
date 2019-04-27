@@ -51,9 +51,8 @@ La placa se alimenta mediante un **conector micro-USB B**, como el que tienen lo
 
 La placa viene de **fábrica** con un [circuito de pruebas](https://github.com/FPGAwars/Alhambra-II-FPGA/tree/master/examples/user-test) ya grabado, de forma que simplemente con conectarla al PC empezarán a lucir sus **8 LEDs**. Este es el **escenario**:
 
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-02.png)
 
-
-(Escenario de conexión)  
 
 (Gif animado LEDs)
 
