@@ -45,7 +45,11 @@ Es la **evolución** de la Icezum Alhambra. Los **cambios más importantes** de 
 
 ## Primera prueba: Conectando la placa
 
+(Dibujo de los dos conectores de alimentación)
 
+(Escenario de conexión)  
+
+(Gif animado LEDs)
 
 (TODO)
 
