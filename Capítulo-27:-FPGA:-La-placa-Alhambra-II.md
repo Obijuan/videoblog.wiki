@@ -21,7 +21,7 @@
 
 | Ficha             |            |
 |-------------------|------------|
-| **Nombre**        | [Alhambra](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki)  |
+| **Nombre**        | [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki)  |
 | **Autor**         | Eladio Delgado
 | **Fabricante**    | [Mareldem Technologies](http://mareldem.com/), Pinos del valle, Granada, España  |
 | **Donde conseguirla** | [Alhambrabits](https://alhambrabits.com)
