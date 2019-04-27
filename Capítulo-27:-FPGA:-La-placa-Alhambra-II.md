@@ -45,9 +45,9 @@ Es la **evolución** de la Icezum Alhambra. Los **cambios más importantes** de 
 
 ## Primera prueba: Conectando la placa
 
-![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-01.png)
+La placa se alimenta mediante un **conector micro-USB B**, como el que tienen lo móviles. Tiene dos, uno **principal** para la **conexión al PC** y la **descarga** de circuitos. El segundo es para dar potencia adicional a los **periféricos** que conectemos
 
-(Dibujo de los dos conectores de alimentación)
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-01.png)
 
 (Escenario de conexión)  
 
