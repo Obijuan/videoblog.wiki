@@ -75,9 +75,12 @@ Este **circuito** de pruebas está disponible en el [repositorio de la alhambra 
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-05.png)
 
+## Cargando el circuito "hola mundo"
+
+(TODO)
+
 ## Draft
 
-* Nada más conectarla: Mini-demo
 * Icestudio 4.0-dev nightly
 * Hola mundo, puesta en marcha
 * Convertir ejemplos de la icezum alhambra
