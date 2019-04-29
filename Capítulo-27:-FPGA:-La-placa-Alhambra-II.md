@@ -127,7 +127,7 @@ En esta **animación** se muestra el proceso completo. Nos aparece una **notific
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-15.gif)
  
-Ahora lo **cargamos** en la placa como siempre (Herramientas/cargar o apretando las teclas ctrl+u) y comprobamos que el **LED0** permanece **encendido**
+Ahora lo **cargamos** en la placa como siempre (Herramientas/cargar o apretando las teclas ctrl+u). Este circuito hace que el **LED0** permanezca **encendido**
 
 (foto)
 
