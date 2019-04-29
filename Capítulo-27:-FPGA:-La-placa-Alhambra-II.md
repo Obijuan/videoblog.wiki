@@ -106,14 +106,9 @@ En Icestudio nos aparecerá una **notificación** de color verde, en la parte in
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-12.png)
 
+En este **vídeo** se puede ver con **más calidad** el funcionamiento del hola mundo
 
-. En este **vídeo** se puede ver con **más calidad** el funcionamiento del hola mundo
-
-(youtube)
-
-
-(TODO)
-
+[![Click to see the youtube video](http://img.youtube.com/vi/1Twexwy2Mcg/0.jpg)](https://www.youtube.com/watch?v=1Twexwy2Mcg)
 
 ## Draft
 
