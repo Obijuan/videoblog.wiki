@@ -65,6 +65,10 @@ Si apretamos el **pulsador SW1**, cambia la secuencia de los LEDs a la del [Coch
 
 [![Click to see the youtube video](http://img.youtube.com/vi/lw1tKbj9DDw/0.jpg)](https://www.youtube.com/watch?v=lw1tKbj9DDw)
 
+Si en el PC hemos abierto un **terminal serie**, a la velocidad de **115200 baudios**, veremos la cadena de prueba transmitida y podremos enviar caracteres para probar la **recepción**. Para más información sobre el puerto serie puedes consultar el [tutorial 30](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-30:-Puerto-serie)
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-04.png)
+
 (TODO)
 
 ## Draft
