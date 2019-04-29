@@ -131,7 +131,13 @@ Ahora lo **cargamos** en la placa como siempre (Herramientas/cargar o apretando 
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-16.png)
 
-Si al **abrir** el ejemplo en vez de pulsar sobre la opción de Convertir pinchamos en **CARGAR** se nos abre también el ejemplo pero la placa se **cambia** a la **icezum Alhambra**. Esto tiene el inconveniente de que si lo que tenemos es una Alhambra-II nos aparecerá un error indicando que la placa no se detecta
+### Posibles errores
+
+Si al **abrir** el ejemplo en vez de pulsar sobre la opción de Convertir pinchamos en **CARGAR** se nos abre también el ejemplo, pero la placa se **cambia** a la **icezum Alhambra**
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-17.gif)
+
+ Esto tiene el inconveniente de que si ahora cargamo el circuito, aparecerá un mensaje de error indicando que la placa no se ha detectado: lo que hay conectado es una Alhambra II, y NO una icezum Alhambra. Esto puede generar confusión
 
 
 (TODO)
