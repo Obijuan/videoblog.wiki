@@ -78,15 +78,19 @@ Este **circuito** de pruebas está disponible en el [repositorio de la alhambra 
 
 ## Cargando el circuito "hola mundo"
 
-
+(Instalar Icestudio 4.0-dev nightly)  
+(Instrucciones en tutorial xxxxx)  
+(Seleccionar placa Alhambra II)  
+(Abrimos el Hola mundo)  
+(Cargar!)   
 
 (TODO)
 
+
 ## Draft
 
-* Icestudio 4.0-dev nightly
-* Hola mundo, puesta en marcha
 * Convertir ejemplos de la icezum alhambra
+* colección Jedi
 * ejemplo de LED externo
 * Ejemplo de pulsador externo
 
@@ -94,7 +98,7 @@ Este **circuito** de pruebas está disponible en el [repositorio de la alhambra 
 
 | Fichero  | Descripción |
 |----------|-------------|
-| [Analizador-test1-pulsador.ice](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/Analizador-test1-pulsador.ice) | Ejemplo 1 de Circuito de prueba, para **Icestudio**: Pulsador |
+| []() |  |
 
 
 ## Enlaces
