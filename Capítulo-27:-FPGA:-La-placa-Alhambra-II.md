@@ -123,11 +123,9 @@ Pinchamos en la opción de **CONVERTIR** y se nos cargará el circuito con los *
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-14.png)
 
-En esta **animación** se muestra el proceso completo. Nos aparece una **notificación amarila** informando de que si aparecen pines de Entrada/Salida **vacíos**, tendremos que asinarnos nosotros **manualmente**. No es el caso de deste primer ejemplo, que se convierte sin problemas
+En esta **animación** se muestra el proceso completo. Nos aparece una **notificación amarila** informando de que si aparecen pines de Entrada/Salida **vacíos**, tendremos que asinarnos nosotros **manualmente**. No es el caso de este primer ejemplo, que se convierte sin problemas
 
-(Animación)
-
-(captura)
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-15.gif)
  
 
 (TODO)
