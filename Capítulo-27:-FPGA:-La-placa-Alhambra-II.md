@@ -86,6 +86,8 @@ Las **instrucciones de instalación** están en el [Tutorial 2](https://github.c
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-07.gif)
 
+Continuamos con la instalación de Icestudio, siguiendo los **pasos 4** y **5**. El **paso 6** lo hacemos con un circuito **hola mundo** preparado para la Alhambra II: **Descarga** este fichero xxx y ábrelo desde el **menú Archivo/Abrir...**
+
 (Abrimos el Hola mundo)  
 (Cargar!)   
 
