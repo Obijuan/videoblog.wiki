@@ -69,6 +69,8 @@ Si en el PC hemos abierto un **terminal serie**, a la velocidad de **115200 baud
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-04.png)
 
+Este **circuito** de pruebas está disponible en el [repositorio de la alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA/tree/master/examples/user-test). Si quieres probarlo, asegúrate de tener instalada la [última versión 0.4-dev nigthly](https://icestudio.io/#lk-download) (o superior) de **Icestudio**
+
 (TODO)
 
 ## Draft
