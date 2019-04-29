@@ -144,9 +144,6 @@ Si al **abrir** el ejemplo en vez de pulsar sobre la opción de Convertir pincha
 
 Tambén hay que tener en cuenta que en la Icezum Alhambra existen los **pines GPx**, que en la Alhambra II NO están. Al cargar un circuito que usa estos pines y convertirlo a la Alhambra II, al no haber correspondencia NO se asignan, y se dejan en blanco.
 
-**Bájate** este circuito para probar: [Icezum-Alhambra-GP0.ice](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/download/Icezum-Alhambra-GP0.ice) y **ábrelo** desde Icestudio. Pinchamos en convertir:
-
-(animación)
 
 (TODO)
 
