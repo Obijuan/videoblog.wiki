@@ -113,6 +113,13 @@ En este **vídeo** se puede ver con **más calidad** el funcionamiento del hola 
 
 ## Conversion de ejemplos desde la Icezum Alhambra
 
+Actualmente hay muchos **circuitos** de ejemplo para la placa **Icezum Alhambra**. Por ejemplo todos los del [tutorial de electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki). Si tenemos la **Alhambra II** es necesario realizar una **conversión**. Afortunadamente, desde la **versión 0.4-dev Nightly**, se hace **automáticamente**
+
+Vamos a probarlo. Abrimos **icestudio** y seleccionamos la **Alhambra II** (si es que no la teníamos seleccionada ya) y cargamos el **primer ejemplo** que viene en la **colección por defecto** , desde la opción **Archivo/ Ejemplos/1.Básicos/01.un LED**. Es un ejemplo para la Icezm Alhambra, por lo que nos aparecerá un mensaje de aviso
+
+(captura)
+ 
+
 (TODO)
 
 * Convertir ejemplos de la icezum alhambra
