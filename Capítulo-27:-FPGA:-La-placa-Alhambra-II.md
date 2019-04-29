@@ -92,7 +92,12 @@ En la **parte inferior derecha** nos aparecerá el nombre de la placa seleccioad
 
 Continuamos con la instalación de Icestudio, siguiendo los **pasos 4** y **5**. El **paso 6** lo hacemos con un circuito **hola mundo** preparado para la Alhambra II: **Descarga** este fichero [Alhambra-II-hola-mundo-01.ice](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/download/Alhambra-II-hola-mundo-01.ice) y ábrelo desde el **menú Archivo/Abrir...**
 
-(Abrimos el Hola mundo)  
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-10.gif)
+
+Nos aparecerá el siguiente **circuito**. Está formado por un **corazón** que bombea los bits 0 y 1 consecutivamente a un ritmo de **una vez por segundo**, hacia el **pin de salida** de la **FPGA** donde está conectado el **LED7**
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-09.png)
+
 (Cargar!)   
 
 (TODO)
