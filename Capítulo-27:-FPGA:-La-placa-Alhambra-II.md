@@ -102,9 +102,9 @@ Con la **Alhambra II conectada** al USB del PC, **cargamos** el circuito desde l
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-11.gif)
 
-En Icestudio nos aparecerá una **notificación** de color verde, en la parte inferior derecha indicando que la carga se ha realizado correctamente
+En Icestudio nos aparecerá una **notificación** de color verde, en la parte inferior derecha indicando que la **carga** se ha realizado **correctamente**
 
-
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-12.png)
 
 
 . En este **vídeo** se puede ver con **más calidad** el funcionamiento del hola mundo
