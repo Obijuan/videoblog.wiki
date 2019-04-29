@@ -98,11 +98,13 @@ Nos aparecerá el siguiente **circuito**. Está formado por un **corazón** que 
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-09.png)
 
-Con la **Alhambra II conectada** al USB del PC, **cargamos** el circuito desde la opción **Herramientas/cargar** (o pulsamos las teclas Ctrl+u). El circuito se empieza a **sintetizar** y luego a **cargar**. Mientras se descarga se encederá el **led naranja CFG**. Al cabo de **xx segundos** el LED7 comenzará a **parpadear**
+Con la **Alhambra II conectada** al USB del PC, **cargamos** el circuito desde la opción **Herramientas/cargar** (o pulsamos las teclas Ctrl+u). El circuito se empieza a **sintetizar** y luego a **cargar**. Mientras se descarga se encederá el **led naranja CFG**. Al cabo de unos **5 segundos** el LED7 comenzará a **parpadear**
 
-(Cargar! gif)   
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-11.gif)
 
-(mostrar placa con el led parpadeando. Medir el tiempo)
+En este **vídeo** se puede ver con **más calidad** el funcionamiento del hola mundo
+
+(youtube)
 
 
 (TODO)
