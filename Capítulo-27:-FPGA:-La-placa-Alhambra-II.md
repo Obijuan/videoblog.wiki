@@ -15,7 +15,7 @@
 * [Ficha técnica](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II#ficha-t%C3%A9cnica)
 * [Primera prueba: Conectando la placa](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II#primera-prueba-conectando-la-placa)
 * [Cargando el circuito "Hola mundo"](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II#cargando-el-circuito-hola-mundo)
-* [Conversió de ejemplos desde la icezum Alhambra](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II#conversion-de-ejemplos-desde-la-icezum-alhambra)
+* [Conversión de ejemplos desde la icezum Alhambra](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II#conversion-de-ejemplos-desde-la-icezum-alhambra)
 
 ## Ficha técnica
 
