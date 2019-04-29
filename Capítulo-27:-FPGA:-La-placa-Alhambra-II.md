@@ -127,10 +127,15 @@ En esta **animación** se muestra el proceso completo. Nos aparece una **notific
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-15.gif)
  
+Ahora lo **cargamos** en la placa como siempre (Herramientas/cargar o apretando las teclas ctrl+u) y comprobamos que el **LED0** permanece **encendido**
+
+(foto)
+
+Si al **abrir** el ejemplo en vez de pulsar sobre la opción de Convertir pinchamos en **CARGAR** se nos abre también el ejemplo pero la placa se **cambia** a la **icezum Alhambra**. Esto tiene el inconveniente de que si lo que tenemos es una Alhambra-II nos aparecerá un error indicando que la placa no se detecta
+
 
 (TODO)
 
-* Convertir ejemplos de la icezum alhambra
 * colección Jedi
 * ejemplo de LED externo
 * Ejemplo de pulsador externo
