@@ -138,9 +138,11 @@ Si al **abrir** el ejemplo en vez de pulsar sobre la opción de Convertir pincha
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-17.gif)
 
- Esto tiene el inconveniente de que si ahora cargamo el circuito, aparecerá un **mensaje de error** indicando que la placa **no se ha detectado**: lo que hay conectado es una Alhambra II, y NO una icezum Alhambra. Esto puede generar confusión
+ Esto tiene el inconveniente de que si ahora cargamo el circuito, aparecerá un **mensaje de error** indicando que la placa **no se ha detectado**: Claro, lo que hay conectado es una Alhambra II, y NO una icezum Alhambra. Esto puede generar confusión
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-18.png)
+
+Tambén hay que tener en cuenta que en la Icezum Alhambra existen los **pines GPx**, que en la Alhambra II NO están. Al cargar un circuito que usa estos pines y convertirlo a la Alhambra II, al no haber correspondencia NO se asignan, y se dejan en blanco.
 
 (TODO)
 
