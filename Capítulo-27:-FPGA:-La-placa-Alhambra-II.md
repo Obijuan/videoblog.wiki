@@ -84,7 +84,7 @@ Este **circuito** de pruebas está disponible en el [repositorio de la alhambra 
 
 Las **instrucciones de instalación** están en el [Tutorial 3](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-2:-%C2%A1Poniendo-en-marcha-Icestudio!). Realizar hasta el **paso 3**: Configuración del idioma. Icestudio usa por defecto la placa Icezum Alhambra, así que seleccionamos la **Alhambra-II** desde el **menú Seleccionar/placa/Alhambra II**
 
-(gif animado)
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-07.gif)
 
 (Abrimos el Hola mundo)  
 (Cargar!)   
