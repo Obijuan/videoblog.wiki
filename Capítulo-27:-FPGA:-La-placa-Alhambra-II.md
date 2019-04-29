@@ -148,7 +148,7 @@ Si al **abrir** el ejemplo en vez de pulsar sobre la opción de Convertir pincha
 (Dibujo en Fritzing)  
 (Montaje real)  
 (Vídeo)  
-
+(Tutorial 8: Pines y leds externos: https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos)
 
 (TODO)
 
