@@ -56,7 +56,7 @@ La placa viene de **fábrica** con un [circuito de pruebas](https://github.com/F
 
 (Gif animado LEDs)
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/9CnM1MF9lJc/0.jpg)](https://www.youtube.com/watch?v=9CnM1MF9lJc)
 
 (TODO)
 
