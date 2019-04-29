@@ -78,7 +78,12 @@ Este **circuito** de pruebas está disponible en el [repositorio de la alhambra 
 
 ## Cargando el circuito "hola mundo"
 
-(Instalar Icestudio 4.0-dev nightly)  
+**Sintetizaremos** y **cargaremos** un circuito que hace parpadear el **LED 7** de la Alhambra II. Instalar la **última versión** de icestudio, que actualente es la **0.4-dev nightly** que puedes [descargar de este enlace](https://icestudio.io/#lk-download) para Linux, Mac y Windows
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-06.png)
+
+Las **instrucciones de instalación** están en el [Tutorial 3](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-2:-%C2%A1Poniendo-en-marcha-Icestudio!). Realizar hasta el paso 5: Instalación de los drivers
+
 (Instrucciones en tutorial xxxxx)  
 (Seleccionar placa Alhambra II)  
 (Abrimos el Hola mundo)  
