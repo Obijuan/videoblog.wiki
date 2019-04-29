@@ -145,6 +145,10 @@ Si al **abrir** el ejemplo en vez de pulsar sobre la opción de Convertir pincha
 
 ## Conexión de un LED externo
 
+(Dibujo en Fritzing)  
+(Montaje real)  
+(Vídeo)  
+
 
 (TODO)
 
