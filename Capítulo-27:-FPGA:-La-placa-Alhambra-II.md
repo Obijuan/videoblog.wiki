@@ -117,6 +117,16 @@ Actualmente hay muchos **circuitos** de ejemplo para la placa **Icezum Alhambra*
 
 Vamos a probarlo. Abrimos **icestudio** y seleccionamos la **Alhambra II** (si es que no la teníamos seleccionada ya) y cargamos el **primer ejemplo** que viene en la **colección por defecto** , desde la opción **Archivo/ Ejemplos/1.Básicos/01.un LED**. Es un ejemplo para la Icezm Alhambra, por lo que nos aparecerá un mensaje de aviso
 
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-13.png)
+
+Pinchamos en la opción de **CONVERTIR** y se nos cargará el circuito con los **pines actualizados** para la **Alhambra-II**
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-14.png)
+
+En esta **animación** se muestra el proceso completo. Nos aparece una **notificación amarila** informando de que si aparecen pines de Entrada/Salida **vacíos**, tendremos que asinarnos nosotros **manualmente**. No es el caso de deste primer ejemplo, que se convierte sin problemas
+
+(Animación)
+
 (captura)
  
 
