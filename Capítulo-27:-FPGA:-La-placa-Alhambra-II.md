@@ -61,6 +61,10 @@ Esto mismo se puede ver con más calidad en este **vídeo de Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/9CnM1MF9lJc/0.jpg)](https://www.youtube.com/watch?v=9CnM1MF9lJc)
 
+Si apretamos el **pulsador SW1**, cambia la secuencia de los LEDs a la del [Coche fantástico](https://es.wikipedia.org/wiki/Knight_Rider). Si volvemos a **pulsar SW1** se cambia al modo de **transmisión serie**, en el que se envía una cadena por el **puerto serie** al PC, al apretar **SW2**. Al apretar otra vez **SW1** pasamos al **modo de recepción serie**: todo lo recibido desde el PC se mostrará en los LEDs. Por último, si apretamos **SW1** nuevamente volvemos al **modo pulsante inicial**
+
+
+
 (TODO)
 
 ## Draft
