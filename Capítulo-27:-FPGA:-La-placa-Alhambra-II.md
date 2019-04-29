@@ -53,8 +53,11 @@ La placa viene de **fábrica** con un [circuito de pruebas](https://github.com/F
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-02.png)
 
+En esta **animación** se muestra el funcionamiento. En cuanto se conecta el USB para **alimentar** la placa, los 8 LEDs se encienden y empiezan varíar su **intensidad** de luz de forma **pulsante**
 
-(Gif animado LEDs)
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-03.gif)
+
+Esto mismo se puede ver con más calidad en este **vídeo de Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/9CnM1MF9lJc/0.jpg)](https://www.youtube.com/watch?v=9CnM1MF9lJc)
 
