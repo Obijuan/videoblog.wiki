@@ -140,6 +140,7 @@ Si al **abrir** el ejemplo en vez de pulsar sobre la opción de Convertir pincha
 
  Esto tiene el inconveniente de que si ahora cargamo el circuito, aparecerá un **mensaje de error** indicando que la placa **no se ha detectado**: lo que hay conectado es una Alhambra II, y NO una icezum Alhambra. Esto puede generar confusión
 
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-18.png)
 
 (TODO)
 
