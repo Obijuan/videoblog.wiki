@@ -145,7 +145,10 @@ Si al **abrir** el ejemplo en vez de pulsar sobre la opción de Convertir pincha
 
 ## Conexión de un LED externo
 
-(Dibujo en Fritzing)  
+La conexión de un **LED externo** en la Alhambra II es **extremadamente fácil**. La configuración más básica es pinchar el LED directamente, sin ninguna resistencia. En este ejemplo está conectado al **pin D3** (y la otra pata a GND). Igual que con **Arduino**:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/A2-led-01.png)
+
 (Montaje real)  
 (Vídeo)  
 (Tutorial 8: Pines y leds externos: https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos)
