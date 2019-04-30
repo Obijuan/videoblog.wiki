@@ -166,6 +166,7 @@ Si al **abrir** el ejemplo en vez de pulsar sobre la opción de Convertir pincha
 ## Enlaces
 
 * [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
+* [Cuadernos técnicos sobre FPGAs Libres](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki)
 
 ## Autor
 
