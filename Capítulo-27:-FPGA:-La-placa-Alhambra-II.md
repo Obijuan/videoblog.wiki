@@ -201,11 +201,13 @@ Este es el **escenario real**, para hacer las **pruebas**
 
 El **circuito de pruebas** es el mismo de antes: un **cable** para unir el **pulsador** con el LED, de forma que al apretar el botón se enciende el **LED externo**
 
+([Alhambra-II-Pulsador-D0-LED-D13.ice](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/download/Alhambra-II-Pulsador-D0-LED-D13.ice))
+
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/A2-button-06.png)
 
-(Vídeo)  
+Lo **cargamos** y lo **probamos**. ¡Conectar LEDs y pulsadores externos a la Alhambra II es muy muy fácil! :-)
 
-(TODO)
+[![Click to see the youtube video](http://img.youtube.com/vi/H8aneWIys1c/0.jpg)](https://www.youtube.com/watch?v=H8aneWIys1c)
 
 ## Descargas
 
