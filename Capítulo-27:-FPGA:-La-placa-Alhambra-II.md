@@ -178,6 +178,10 @@ También es posible utilizar las **resistencias de pull-up internas** de las sal
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/A2-button-02.png)
 
+Para probarlo usamos el siguiente **circuito**, que simplemente usa **un cable** para conectar la entrada del pulsador al **LED0**. Cada vez que se apriete se enciende el LED0
+
+https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/A2-button-03.png
+
 (TODO)
 
 ## Descargas
