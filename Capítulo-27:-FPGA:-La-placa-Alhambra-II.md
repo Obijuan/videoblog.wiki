@@ -235,7 +235,11 @@ Lo **cargamos** y lo **probamos**. ¡Conectar LEDs y pulsadores externos a la Al
 
 # Créditos y agradecimientos
 
-* La plaza Alhambra II no se podría haber realizado sin la ayuada de toda la comunidad de FPGAwars y de todos los que nos habéis ayudado a financiarla. ¡Muchísimas gracias! :-)
+* La plaza Alhambra II no se podría haber realizado sin la ayuada de toda la **comunidad de FPGAwars** y de todos los que nos habéis ayudado a financiarla. ¡Muchísimas gracias! :-)
+* **Jesús Arroyo** es el autor original de [Icestudio](https://github.com/FPGAwars/icestudio), la herramienta libre visual clave para el avance de las FPGAs libres, y su uso en la comunidad maker. ¡Muchas gracias! :-)
+* **Carlos Venegas** (charli) es el creador de las versiones [Nigtly Build de Icestudio](https://icestudio.io/) y las mejoras en Icestudio para hacer fácil la conversión desde la Icezum Alhambra a la Alhambra II. ¡Muchas gracias!
+* **Eladio Delgado**: Diseñador principal de la Alhambra II. ¡Muchísimas gracias!
+* **María Delgado**: Creadora del pinout de la Alhambra II, en Inkscape y de los primeros prototipos de la placa. La fabricación sólo es posible gracias a ella. ¡Muchísimas gracias! 
 
 ## Enlaces
 
