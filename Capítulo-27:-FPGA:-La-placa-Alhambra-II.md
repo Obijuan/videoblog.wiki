@@ -157,8 +157,11 @@ Hacemos **parpadear el LED** mediante este **circuito**, que conecta un **coraz�
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/A2-led-03.png)
 
-(Vídeo)  
-(Tutorial 8: Pines y leds externos: https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos)
+Lo **cargamos** en la Alhambra II y lo **probamos**. Nuestro LED verde está parpadeando
+
+[![Click to see the youtube video](http://img.youtube.com/vi/LWrjiu119f8/0.jpg)](https://www.youtube.com/watch?v=LWrjiu119f8)
+
+
 
 (TODO)
 
@@ -177,6 +180,7 @@ Hacemos **parpadear el LED** mediante este **circuito**, que conecta un **coraz�
 
 * [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
 * [Cuadernos técnicos sobre FPGAs Libres](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki)
+* [Tutorial 8: Pines y leds externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos)
 
 ## Autor
 
