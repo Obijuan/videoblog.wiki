@@ -169,6 +169,10 @@ Los LEDs externos los podemos colocar en una **placa de entrenamiento**, por si 
 
 ## Conexión de un pulsador externo
 
+Los **pulsadores** los conectamos igual que con **Arduino**. En este ejemplo usamos una resistencia de **pull-down** típica de **4k7 ohm**, conectada entre **GND** y la **entrada D0**. El pulsador conecta **D0** con la alimentación de **5v**. Este es el esquema:
+
+(fritzing)  
+
 (TODO)
 
 ## Descargas
