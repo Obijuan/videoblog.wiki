@@ -184,7 +184,11 @@ Para probarlo usamos el siguiente **circuito**, que simplemente usa **un cable**
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/A2-button-03.png)
 
+Lo **cargamos** en la Alhambra II y lo **probamos**
 
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+(Vídeo)
 
 (TODO)
 
