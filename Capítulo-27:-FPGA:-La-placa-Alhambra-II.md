@@ -199,7 +199,9 @@ Este es el **escenario real**, para hacer las **pruebas**
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/A2-button-05.png)
 
-(Circuito)  
+El **circuito de pruebas** es el mismo de antes: un **cable** para unir el **pulsador** con el LED, de forma que al apretar el botón se enciende el **LED externo**
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/A2-button-06.png)
 
 (Vídeo)  
 
