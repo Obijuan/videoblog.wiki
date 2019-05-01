@@ -220,18 +220,22 @@ Lo **cargamos** y lo **probamos**. ¡Conectar LEDs y pulsadores externos a la Al
 | [Alhambra-II-Pulsador-D0.ice](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/download/Alhambra-II-Pulsador-D0.ice) | Ejemplo de pulsador externo (D0)  |
 | [Alhambra-II-Pulsador-D0-LED-D13.ice](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/download/Alhambra-II-Pulsador-D0-LED-D13.ice) | Ejemplo de pulsador y LED externos (D0 y D13) |
 
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Créditos y agradecimientos
+
+* La plaza Alhambra II no se podría haber realizado sin la ayuada de toda la comunidad de FPGAwars y de todos los que nos habéis ayudado a financiarla. ¡Muchísimas gracias! :-)
+
 ## Enlaces
 
 * [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
 * [Cuadernos técnicos sobre FPGAs Libres](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki)
 * [Tutorial 8: Pines y leds externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos)
-
-## Autor
-
-* [Juan Gonzalez-Gomez](https://github.com/Obijuan) (Obijuan)
-
-## Licencia
-
-![](https://github.com/Obijuan/videoblog/raw/master/Video-26-Analizador-Saleae/attribution-share-alike-creative-commons-license.png)
-
-
