@@ -21,7 +21,10 @@
 * [Conexión de un pulsador externo](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II#conexi%C3%B3n-de-un-pulsador-externo)
 * [Ejemplo: conexión de un pulsador y un LED externos](#ejemplo-conexi%C3%B3n-de-un-pulsador-y-un-led-externos)
 * [Descargas](#descargas)
-
+* [Autor](#autor)
+* [Licencia](#licencia)
+* [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
+* [Enlaces](#enlaces)
 
 ## Ficha técnica
 
