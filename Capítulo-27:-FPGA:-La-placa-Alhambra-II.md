@@ -186,9 +186,9 @@ Para probarlo usamos el siguiente **circuito**, que simplemente usa **un cable**
 
 Lo **cargamos** en la Alhambra II y lo **probamos**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](https://www.youtube.com/watch?v=lLL56GYpidg)
 
-(Vídeo)
+### Ejemplo: Conexión de un pulsador y un LED externos
 
 (TODO)
 
