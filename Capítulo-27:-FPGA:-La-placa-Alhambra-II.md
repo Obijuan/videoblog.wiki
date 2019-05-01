@@ -161,6 +161,7 @@ Lo **cargamos** en la Alhambra II y lo **probamos**. Nuestro LED verde está par
 
 [![Click to see the youtube video](http://img.youtube.com/vi/LWrjiu119f8/0.jpg)](https://www.youtube.com/watch?v=LWrjiu119f8)
 
+Los LEDs externos los podemos colocar en una **placa de entrenamiento**, por si quieremos añadir una resistencia en serie o más componentes. Este es el mismo escenario anterior, pero el LED verde está en la **protoboard**, conectado al **pin D13** y a **GND** mediante dos **cables macho-hembra**
 
 
 (TODO)
