@@ -155,6 +155,8 @@ Este es el **escenario real**, con la Alhambra II conectada al PC y el **LED ver
 
 Hacemos **parpadear el LED** mediante este **circuito**, que conecta un **corazón de 1Hz** al pin D13, para bombear los bits 0 y 1 y cambiar el LED de estado **periódicamente**
 
+([Alhambra-II-LED13.ice](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/download/Alhambra-II-LED13.ice))
+
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/A2-led-03.png)
 
 Lo **cargamos** en la Alhambra II y lo **probamos**. Nuestro LED verde está parpadeando
