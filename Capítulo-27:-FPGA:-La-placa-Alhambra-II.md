@@ -10,7 +10,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ## Descripción
 
-(TODO)
+**Puesta en marcha** de la placa con FPGA **Alhambra-II**, y carga de los **primeros ejemplos** para hacer parpadear un **LED**. También se muestra cómo conectar un LED y un **pulsador** externos
 
 ## Contenido
 
