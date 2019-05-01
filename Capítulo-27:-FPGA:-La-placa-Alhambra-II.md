@@ -163,8 +163,7 @@ Lo **cargamos** en la Alhambra II y lo **probamos**. Nuestro LED verde está par
 
 Los LEDs externos los podemos colocar en una **placa de entrenamiento**, por si quieremos añadir una resistencia en serie o más componentes. Este es el mismo escenario anterior, pero el LED verde está en la **protoboard**, conectado al **pin D13** y a **GND** mediante dos **cables macho-hembra**
 
-
-(TODO)
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/A2-led-04.png)
 
 ## Conexión de un pulsador externo
 
