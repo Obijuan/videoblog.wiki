@@ -2,11 +2,11 @@
 
 # Vídeo
 
+* **Fecha**: 2019/Mayo/02
+
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 Haz click en la imagen para ver el **vídeo en Youtube**
-
-* **Fecha**: 2019/Mayo/02
 
 ## Descripción
 
