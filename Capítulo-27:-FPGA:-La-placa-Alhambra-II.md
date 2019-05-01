@@ -191,7 +191,7 @@ Lo **cargamos** en la Alhambra II y lo **probamos**
 
 ### Ejemplo: Conexión de un pulsador y un LED externos
 
-Como último ejemplo vamos a conectar un **LED** y un **pulsador** externos, en los pines **D13** y **D0** respectivamente. El conexionado es el siguiente:
+Como último ejemplo vamos a conectar un **LED** y un **pulsador** externos, en los pines **D13** y **D0** respectivamente. El **conexionado** es el siguiente:
 
 (Dibujo fritzing)  
 
