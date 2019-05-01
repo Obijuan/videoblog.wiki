@@ -193,7 +193,7 @@ Lo **cargamos** en la Alhambra II y lo **probamos**
 
 Como último ejemplo vamos a conectar un **LED** y un **pulsador** externos, en los pines **D13** y **D0** respectivamente. El **conexionado** es el siguiente:
 
-(Dibujo fritzing)  
+![](https://github.com/Obijuan/videoblog/raw/75dfe008f6c5f927bfd2f5d7ca74dbd7e69a6d15/Video-27-FPGA-La-placa-Alhambra-II/wiki/A2-led-04.png)
 
 (Montaje real)  
 
