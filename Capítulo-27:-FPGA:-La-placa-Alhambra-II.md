@@ -176,7 +176,7 @@ Los **pulsadores** los conectamos igual que con **Arduino**. En este ejemplo usa
 
 También es posible utilizar las **resistencias de pull-up internas** de las salidas de la **FPGA**, pero eso lo veremos en otro cuaderno técnico más adelante. El **montaje real** es el siguiente:
 
-(foto montaje)
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/A2-button-02.png)
 
 (TODO)
 
