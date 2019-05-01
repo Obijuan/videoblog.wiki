@@ -195,7 +195,9 @@ Como último ejemplo vamos a conectar un **LED** y un **pulsador** externos, en 
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/A2-button-04.png)
 
-(Montaje real)  
+Este es el **escenario real**, para hacer las **pruebas**
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/A2-button-05.png)
 
 (Circuito)  
 
