@@ -1,12 +1,12 @@
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Portada/2019-05-02-cover.png)
 
-# VideoBlog 27
-
-**VER VIDEO**:
+# Vídeo
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
-* **Fecha**: 2019/Abril/xx
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+* **Fecha**: 2019/Mayo/02
 
 ## Descripción
 
