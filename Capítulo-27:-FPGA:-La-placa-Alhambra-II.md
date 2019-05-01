@@ -169,9 +169,13 @@ Los LEDs externos los podemos colocar en una **placa de entrenamiento**, por si 
 
 ## Conexión de un pulsador externo
 
-Los **pulsadores** los conectamos igual que con **Arduino**. En este ejemplo usamos una resistencia de **pull-down** típica de **4k7 ohm**, conectada entre **GND** y la **entrada D0**. El pulsador conecta **D0** con la alimentación de **5v**. Este es el esquema:
+Los **pulsadores** los conectamos igual que con **Arduino**. En este ejemplo usamos una resistencia de **pull-down** típica de **4K7 ohm**, conectada entre **GND** y la **entrada D0**. El pulsador conecta **D0** con la alimentación de **5v**. Este es el esquema:
 
-(fritzing)  
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/A2-button-01.png)
+
+También es posible utilizar las **resistencias de pull-up internas** de las salidas de la **FPGA**, pero eso lo veremos en otro cuaderno técnico más adelante. El **montaje real** es el siguiente:
+
+(foto montaje)
 
 (TODO)
 
