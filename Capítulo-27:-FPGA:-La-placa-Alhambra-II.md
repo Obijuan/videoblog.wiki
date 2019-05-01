@@ -151,7 +151,8 @@ La conexión de un **LED externo** en la Alhambra II es **extremadamente fácil*
 
 Este es el **escenario real**, con la Alhambra II conectada al PC y el **LED verde** pinchado entre **D13** y **GND**
 
-(Montaje real)  
+![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/A2-led-02.png)
+
 (Circuito)  
 (Vídeo)  
 (Tutorial 8: Pines y leds externos: https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos)
