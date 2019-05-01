@@ -215,8 +215,10 @@ Lo **cargamos** y lo **probamos**. ¡Conectar LEDs y pulsadores externos a la Al
 
 | Fichero  | Descripción |
 |----------|-------------|
-| []() |  |
-
+| [Alhambra-II-hola-mundo-01.ice](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/download/Alhambra-II-hola-mundo-01.ice) | Ejemplo "Hola mundo" para la Alhambra II |
+| [Alhambra-II-LED13.ice](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/download/Alhambra-II-LED13.ice) | Ejemplo de manejo de un LED externo (D13) |
+| [Alhambra-II-Pulsador-D0.ice](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/download/Alhambra-II-Pulsador-D0.ice) | Ejemplo de pulsador externo (D0)  |
+| [Alhambra-II-Pulsador-D0-LED-D13.ice](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/download/Alhambra-II-Pulsador-D0-LED-D13.ice) | Ejemplo de pulsador y LED externos (D0 y D13) |
 
 ## Enlaces
 
