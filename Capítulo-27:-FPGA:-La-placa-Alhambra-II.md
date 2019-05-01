@@ -240,6 +240,7 @@ Lo **cargamos** y lo **probamos**. ¡Conectar LEDs y pulsadores externos a la Al
 * **Carlos Venegas** (charli) es el creador de las versiones [Nigtly Build de Icestudio](https://icestudio.io/) y las mejoras en Icestudio para hacer fácil la conversión desde la Icezum Alhambra a la Alhambra II. ¡Muchas gracias!
 * **Eladio Delgado**: Diseñador principal de la Alhambra II. ¡Muchísimas gracias!
 * **María Delgado**: Creadora del pinout de la Alhambra II, en Inkscape y de los primeros prototipos de la placa. La fabricación sólo es posible gracias a ella. ¡Muchísimas gracias! 
+* **Andrés Prieto-Moreno**. Muchísimas gracias por toda tu ayuda con la financiación, la web y el sorpote técnico en USA
 
 ## Enlaces
 
