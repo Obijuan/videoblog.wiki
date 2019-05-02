@@ -246,6 +246,8 @@ Lo **cargamos** y lo **probamos**. ¡Conectar LEDs y pulsadores externos a la Al
 
 ## Enlaces
 
+* [Icestudio, Nigthly builds](https://icestudio.io/)
 * [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
 * [Cuadernos técnicos sobre FPGAs Libres](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki)
 * [Tutorial 8: Pines y leds externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos)
+
