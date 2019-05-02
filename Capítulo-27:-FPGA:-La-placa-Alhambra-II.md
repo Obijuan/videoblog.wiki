@@ -4,9 +4,9 @@
 
 * **Fecha**: 2019/Mayo/02
 
-[![Click to see the youtube video](http://img.youtube.com/vi/czBUt7ZjJfU/0.jpg)](https://www.youtube.com/watch?v=czBUt7ZjJfU&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=28&t=43s)
-
 Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/czBUt7ZjJfU/0.jpg)](https://www.youtube.com/watch?v=czBUt7ZjJfU&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=28&t=43s)
 
 ## Descripción
 
