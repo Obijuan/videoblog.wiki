@@ -28,7 +28,7 @@ Los **capitulos anteriores** se estaban documentando en otra wiki. Desde Diciemb
 | [Capítulo 24: Teselación de Penrose (P2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-24:-Teselaci%C3%B3n-de-Penrose-P2) | [VideoBlog 24](https://www.youtube.com/watch?v=FiMD4YtnTlE&index=24&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30)
 |[Capítulo 25: ACC1: Apollo CPU Core 1](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-25:-ACC1:-Apollo-CPU-Core-1) | [VideoBlog 25](https://www.youtube.com/watch?v=Gp6bjjnI1Oo&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=25)
 |[Capítulo 26: Probando el analizador lógico compatible Saleae con la FPGA](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-26:-Probando-el-analizador-l%C3%B3gico-compatible-Saleae-con-la-FPGA) | [VideoBlog 26](https://www.youtube.com/watch?v=ZPh1Goh93lk&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=26) |
-| [Capítulo 27: FPGA: La placa Alhambra-II](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II) | [VideoBlog 27](https://www.youtube.com/watch?v=czBUt7ZjJfU&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=28) |
+| [Capítulo 27: FPGA: La placa Alhambra-II](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II) | [Videoblog 27](https://www.youtube.com/watch?v=czBUt7ZjJfU&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=28) |
 
 # Sobre este VideoBlog
 Este videoblog está realizado exclusivamente **usando herramientas libres**
