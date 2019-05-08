@@ -16,6 +16,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 * [Instrucciones](#instrucciones)
 * [Introducción](#introducci%C3%B3n)
+* [Etiquetando cables](#etiquetando-cables)
 * [Descargas](#descargas)
 * [Autor](#autor)
 * [Licencia](#licencia)
