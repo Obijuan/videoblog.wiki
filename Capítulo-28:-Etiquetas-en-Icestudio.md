@@ -32,6 +32,8 @@ Para hacer los **ejemplos** mostrados en este videoblog necesitarás:
 * [Jedi collection 1.4.0](https://github.com/FPGAwars/Collection-Jedi). Colección Jedi de bloques para Icestudio (1.4.0 ó superior)
 * [Icestudio 0.4-dev nightly](https://icestudio.io/#lk-download). Versión de icestudio 0.4-dev Nightly o superior
 
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-01.png)
+
 ## Introducción
 
 Los **circuitos digitales** ocupan un **espacio** físico. Los **bits** se **transportan** de un componente a otro mediante **cables**. Cuando hay muchos elementos, el cableado se vuelve complejo
