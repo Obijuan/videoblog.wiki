@@ -44,6 +44,12 @@ Gracias a [Carlos Venegas](https://github.com/orgs/FPGAwars/people/cavearr) (Cha
 
 ## Etiquetando cables
 
+Vamos a aprender a **poner etiquetas** en Icestudio
+
+### Ejemplo 1: Bombeo de bits por cable
+
+
+
 (TODO)
 
 ## Descargas
