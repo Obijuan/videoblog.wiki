@@ -42,7 +42,7 @@ Los **circuitos digitales** ocupan un **espacio** físico. Los **bits** se **tra
 
 En las **herramientas de diseño electrónico** se usan **etiquetas** para definir las **uniones entre los elementos**, evitando así el tener que dibujar los cables explícitamente, y facilitando la **legibilidad** de los diseños
 
-(pantallazo esquema icezum alhambra en kicad con etiquetas)
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-03.png)
 
 Gracias a [Carlos Venegas](https://github.com/orgs/FPGAwars/people/cavearr) (Charli), disponemos de **etiquetas en Icestudio**, a partir de la versión **0.4-dev nightly**
 
