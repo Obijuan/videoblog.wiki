@@ -41,6 +41,10 @@ En las **herramientas de diseño electrónico** se usan **etiquetas** para defin
 
 Gracias a [Carlos Venegas](https://github.com/orgs/FPGAwars/people/cavearr) (Charli), disponemos de **etiquetas en Icestudio**, a partir de la versión **0.4-dev nightly**
 
+## Etiquetando cables
+
+(TODO)
+
 ## Descargas
 
 | Fichero  | Descripción |
