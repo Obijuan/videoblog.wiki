@@ -51,6 +51,9 @@ Vamos a aprender a **poner etiquetas** en Icestudio
 
 Partimos de un **ejemplo** que ya conocemos muy bien: hacer **parpadear** un led. Usamos un **corazón** de 1Hz para **bombear** bits al LED7 de la placa **Alhambra II**
 
+(pantallazo circuito)
+
+### Ejemplo 2: Mi primera conexión con etiquetas
 
 (TODO)
 
