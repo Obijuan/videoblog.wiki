@@ -56,6 +56,10 @@ Partimos de un **ejemplo** que ya conocemos muy bien: hacer **parpadear** un led
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-04.png)
 
+Este es el **circuito equivalente** pero usando la **etiqueta parpadeo** para hacer la **conexión** entre el corazón y el pin de salida donde está conectado el LED
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-05.png)
+
 (TODO)
 
 ### Ejemplo 2: Mi primera conexión con etiquetas
