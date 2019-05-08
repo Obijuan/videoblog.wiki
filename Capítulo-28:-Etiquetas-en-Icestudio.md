@@ -33,6 +33,14 @@ Para hacer los **ejemplos** mostrados en este videoblog necesitarás:
 
 Los **circuitos digitales** ocupan un **espacio** físico. Los **bits** se **transportan** de un componente a otro mediante **cables**. Cuando hay muchos elementos, el cableado se vuelve complejo
 
+(foto cableado caótico)
+
+En las **herramientas de diseño electrónico** se usan **etiquetas** para definir las **uniones entre los elementos**, evitando así el tener que dibujar el cable explícitamente, y facilitando la **legibilidad** de los diseños
+
+(pantallazo esquema icezum alhambra en kicad con etiquetas)
+
+Gracias a [Carlos Venegas](https://github.com/orgs/FPGAwars/people/cavearr) (Charli), disponemos de **etiquetas en Icestudio**, a partir de la versión **0.4-dev nightly**
+
 ## Descargas
 
 | Fichero  | Descripción |
