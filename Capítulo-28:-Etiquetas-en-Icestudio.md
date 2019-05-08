@@ -52,9 +52,11 @@ Vamos a aprender a **poner etiquetas** en Icestudio
 
 ### Ejemplo 1: Bombeo de bits por cable
 
-Partimos de un **ejemplo** que ya conocemos muy bien: hacer **parpadear** un led. Usamos un **corazón** de 1Hz para **bombear** bits al LED7 de la placa **Alhambra II**
+Partimos de un **ejemplo** que ya conocemos muy bien: hacer **parpadear** un led. Usamos un **corazón** de 1Hz para **bombear** bits al LED7 de la placa **Alhambra II**. La conexión se hace con un cable
 
-(pantallazo circuito)
+![https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-04.png]
+
+(TODO)
 
 ### Ejemplo 2: Mi primera conexión con etiquetas
 
