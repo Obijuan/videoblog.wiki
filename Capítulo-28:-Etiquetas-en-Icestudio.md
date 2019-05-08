@@ -38,7 +38,7 @@ Para hacer los **ejemplos** mostrados en este videoblog necesitarás:
 
 Los **circuitos digitales** ocupan un **espacio** físico. Los **bits** se **transportan** de un componente a otro mediante **cables**. Cuando hay muchos elementos, el cableado se vuelve complejo
 
-(foto cableado caótico)
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-02.jpg)
 
 En las **herramientas de diseño electrónico** se usan **etiquetas** para definir las **uniones entre los elementos**, evitando así el tener que dibujar los cables explícitamente, y facilitando la **legibilidad** de los diseños
 
