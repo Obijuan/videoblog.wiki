@@ -30,7 +30,8 @@ Para hacer los **ejemplos** mostrados en este videoblog necesitarás:
 * [Icestudio 0.4-dev nightly](https://icestudio.io/#lk-download). Versión de icestudio 0.4-dev Nightly o superior
 
 ## Introducción
-(TODO)
+
+Los **circuitos digitales** ocupan un **espacio** físico. Los **bits** se **transportan** de un componente a otro mediante **cables**. Cuando hay muchos elementos, el cableado se vuelve complejo
 
 ## Descargas
 
