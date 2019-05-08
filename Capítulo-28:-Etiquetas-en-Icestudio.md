@@ -59,6 +59,12 @@ Partimos de un **ejemplo** que ya conocemos muy bien: hacer **parpadear** un led
 Este es el **circuito equivalente** pero usando la **etiqueta parpadeo** para hacer la **conexión** entre el corazón y el pin de salida donde está conectado el LED
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-05.png)
+ 
+**Cargamos** el circuito para **probarlo**, y comprobamos que efectivamente el LED 0 parpadea. Funciona exactamente igual que si lo hubiésemos conectado explícitamente con un **cable**
+
+(Vídeo)
+
+(Es importante que los nombres de ambas etiquetas sea el mismo: es el nombre el que establece la conexión)
 
 (TODO)
 
