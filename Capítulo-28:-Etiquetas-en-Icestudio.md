@@ -23,6 +23,11 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ## Introducción
 
+Para hacer los **ejemplos** mostrados en este videoblog necesitarás:
+
+* [Jedi collection 1.4.0](https://github.com/FPGAwars/Collection-Jedi). Colección Jedi de bloques para Icestudio (1.4.0 ó superior)
+* [Icestudio 0.4-dev nightly](https://icestudio.io/#lk-download). Versión de icestudio 0.4-dev Nightly o superior
+
 (TODO)
 
 ## Descargas
