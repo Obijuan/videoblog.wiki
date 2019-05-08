@@ -35,7 +35,7 @@ Los **circuitos digitales** ocupan un **espacio** físico. Los **bits** se **tra
 
 (foto cableado caótico)
 
-En las **herramientas de diseño electrónico** se usan **etiquetas** para definir las **uniones entre los elementos**, evitando así el tener que dibujar el cable explícitamente, y facilitando la **legibilidad** de los diseños
+En las **herramientas de diseño electrónico** se usan **etiquetas** para definir las **uniones entre los elementos**, evitando así el tener que dibujar los cables explícitamente, y facilitando la **legibilidad** de los diseños
 
 (pantallazo esquema icezum alhambra en kicad con etiquetas)
 
