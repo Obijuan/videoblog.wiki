@@ -52,6 +52,7 @@ Los **circuitos digitales** ocupan un **espacio** físico. Los **bits** se **tra
 # Créditos y agradecimientos
 
 * Carlos Venagas (Charli)
+* Imagen cableado caótico: https://blog.dotcom-monitor.com/dotcom-monitor-news/server-cable-hell-worst-wiring-jobs-ever/
 
 ## Enlaces
 
