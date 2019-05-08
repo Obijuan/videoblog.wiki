@@ -17,6 +17,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 * [Instrucciones](#instrucciones)
 * [Introducción](#introducci%C3%B3n)
 * [Etiquetando cables](#etiquetando-cables)
+  * [Ejemplo 1: Bombeo de bits por cable](#ejemplo-1-bombeo-de-bits-por-cable)
 * [Descargas](#descargas)
 * [Autor](#autor)
 * [Licencia](#licencia)
