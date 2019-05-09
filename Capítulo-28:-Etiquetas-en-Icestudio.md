@@ -62,9 +62,9 @@ Este es el **circuito equivalente** pero usando la **etiqueta parpadeo** para ha
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-05.png)
  
-**Cargamos** el circuito para **probarlo**, y comprobamos que efectivamente el LED 0 parpadea. Funciona exactamente igual que si lo hubiésemos conectado explícitamente con un **cable**
+**Cargamos** el circuito para **probarlo**, y comprobamos que efectivamente el LED 0 parpadea. Funciona exactamente igual que si lo hubiésemos conectado explícitamente con un **cable**. En esta animación lo vemos en funcionamiento
 
-(Vídeo)
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-06.gif)
 
 (Es importante que los nombres de ambas etiquetas sea el mismo: es el nombre el que establece la conexión)
 
