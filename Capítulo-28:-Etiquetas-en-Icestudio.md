@@ -66,6 +66,8 @@ Este es el **circuito equivalente** pero usando la **etiqueta parpadeo** para ha
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-06.gif)
 
+(Animacio de la creación de las etiquetas)
+
 (Es importante que los nombres de ambas etiquetas sea el mismo: es el nombre el que establece la conexión)
 
 (TODO)
