@@ -22,6 +22,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Ejemplo 3: LEDs alternantes](#ejemplo-3-leds-alternantes)
   * [Ejemplo 4: Varias etiquetas de salida](#ejemplo-4-varias-etiquetas-de-salida)
   * [Ejemplo 5: Tomando medidas](#ejemplo-5-tomando-medidas)
+* [Etiquetando buses](#etiquetando-buses)
 * [Descargas](#descargas)
 * [Autor](#autor)
 * [Licencia](#licencia)
