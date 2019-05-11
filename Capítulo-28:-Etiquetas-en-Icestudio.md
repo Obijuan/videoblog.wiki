@@ -66,6 +66,12 @@ Este es el **circuito equivalente** pero usando la **etiqueta parpadeo** para ha
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-06.gif)
 
+La etiqueta por donde "entra" el cable se denomina **etiqueta de entrada** y es la que usamos para **exportar** ese cable. Está accesible desde el menú **Básico/etiqueta de entrada**. La otra etiqueta recibe el nombre de **etiqueta de salida**. Está accesible en **Básico/etiqueta de salida**
+
+(Dibujo con nombre de las etiquetas)
+
+
+
 (Animacio de la creación de las etiquetas)
 
 (Es importante que los nombres de ambas etiquetas sea el mismo: es el nombre el que establece la conexión)
