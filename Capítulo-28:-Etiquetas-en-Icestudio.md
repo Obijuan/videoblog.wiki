@@ -88,7 +88,7 @@ Lo **cargamos** y lo **probamos**. En esta **animación** vemos el resultado. No
 
 ### Ejemplo 4: Varias etiquetas de salida
 
-Por cada **etiqueta de entrada**, puede haber ninguna, una o **varias etiquetas de salida**. Cuando hay más de una, todas son el **mismo cable**, aunque se dibujen en posiciones separadas. Este es el ejemplo anterior modificado para usar 2 etiquetas de salida:
+Por cada **etiqueta de entrada**, puede haber ninguna, una o **varias etiquetas de salida**. Cuando hay más de una, todas son el **mismo cable**, aunque se dibujen en posiciones separadas. Este es el ejemplo anterior modificado para usar 2 etiquetas de salida. Es totalmente equivalente
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-11.png)
 
