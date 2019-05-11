@@ -126,6 +126,15 @@ Empezamos por un circuito que **bombea números** de 8 bits a los **LEDs** para 
 
 ### Ejemplo 7: Bombeo de números por etiquetas
 
+(circuito)  
+(vídeo)  
+
+## Múltiples etiquetas
+
+(Ejemplo que viene con la Alhambra II)  
+(Múltiples colores)  
+(Múltiples etiquetas)  
+
 (TODO)
 
 ## Descargas
