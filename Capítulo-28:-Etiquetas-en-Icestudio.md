@@ -119,6 +119,8 @@ Los **buses** también se pueden **etiquetar**, ya que al fin y al cabo, no son 
 
 ### Ejemplo 6: Bombeo de números por bus
 
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-15.png)
+
 (TODO)
 
 ## Descargas
