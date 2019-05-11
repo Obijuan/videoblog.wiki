@@ -74,6 +74,11 @@ Para que las etiquetas estén conectadas, es necesario que tengan **el mismo nom
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-08.gif)
 
+### Ejemplo 3: LEDs alternantes
+
+Modificamos el **ejemplo** anterior para tener dos LEDs, el 7 y el 0 **parpadeando alternativamente**. Los cables que van a los pines de los LEDs los sacamos de la **etiqueta de salida**. Se comporta como **cualquier otro bloque**, y su salida la podemos **conectar** donde queramos
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-09.png)
 
 (TODO)
 
