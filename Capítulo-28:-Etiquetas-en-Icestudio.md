@@ -21,6 +21,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Ejemplo 2: Mi primera conexión con etiquetas](#ejemplo-2-mi-primera-conexi%C3%B3n-con-etiquetas)
   * [Ejemplo 3: LEDs alternantes](#ejemplo-3-leds-alternantes)
   * [Ejemplo 4: Varias etiquetas de salida](#ejemplo-4-varias-etiquetas-de-salida)
+  * [Ejemplo 5: Tomando medidas](#ejemplo-5-tomando-medidas)
 * [Descargas](#descargas)
 * [Autor](#autor)
 * [Licencia](#licencia)
