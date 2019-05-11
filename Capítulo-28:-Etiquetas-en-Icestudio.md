@@ -103,6 +103,10 @@ Este es el **escenario**, con la **Alhambra II** y el **analizador lógico** com
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-13.png)
 
+Y esto es lo que se observa en la pantala del **PulseView**
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-14.png)
+
 (Animación de la captura con el analizador)
 
 (TODO)
