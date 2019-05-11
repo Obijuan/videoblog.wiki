@@ -23,6 +23,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Ejemplo 4: Varias etiquetas de salida](#ejemplo-4-varias-etiquetas-de-salida)
   * [Ejemplo 5: Tomando medidas](#ejemplo-5-tomando-medidas)
 * [Etiquetando buses](#etiquetando-buses)
+  * [Ejemplo 6: Bombeo de números por bus](#ejemplo-6-bombeo-de-n%C3%BAmeros-por-bus)
 * [Descargas](#descargas)
 * [Autor](#autor)
 * [Licencia](#licencia)
