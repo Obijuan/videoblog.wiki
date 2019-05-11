@@ -68,8 +68,7 @@ Este es el **circuito equivalente** pero usando la **etiqueta parpadeo** para ha
 
 La etiqueta por donde "entra" el cable se denomina **etiqueta de entrada** y es la que usamos para **exportar** ese cable. Está accesible desde el menú **Básico/etiqueta de entrada**. La otra etiqueta recibe el nombre de **etiqueta de salida**. Está accesible en **Básico/etiqueta de salida**
 
-(Dibujo con nombre de las etiquetas)
-
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-07.png)
 
 
 (Animacio de la creación de las etiquetas)
