@@ -123,6 +123,8 @@ Empezamos por un circuito que **bombea números** de 8 bits a los **LEDs** para 
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-15.png)
 
+### Ejemplo 7: Bombeo de números por etiquetas
+
 (TODO)
 
 ## Descargas
