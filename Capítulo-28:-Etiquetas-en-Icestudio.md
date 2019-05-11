@@ -107,7 +107,10 @@ Y esto es lo que se observa en la pantala del **PulseView**
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-14.png)
 
-(Animación de la captura con el analizador)
+Como la frecuencia del parpadeo es baja (4Hz) en el analizador vemos en tiempo real su estado: alto o bajo. Esto no tiene nada que ver con este tutorial, pero mola :-). Aquí podéis ver la **animación**
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-15.gif)
+
 
 (TODO)
 
