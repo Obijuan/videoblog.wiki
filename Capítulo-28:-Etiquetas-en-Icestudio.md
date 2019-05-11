@@ -70,10 +70,10 @@ La etiqueta por donde "entra" el cable se denomina **etiqueta de entrada** y es 
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-07.png)
 
+Para que las etiquetas estén conectadas, es necesario que tengan **el mismo nombre**. En esta **animación** se muestra cómo se colocan las etiquetas de entrada y salida del ejemplo 2
 
 (Animacio de la creación de las etiquetas)
 
-(Es importante que los nombres de ambas etiquetas sea el mismo: es el nombre el que establece la conexión)
 
 (TODO)
 
