@@ -119,6 +119,8 @@ Los **buses** también se pueden **etiquetar**, ya que al fin y al cabo, no son 
 
 ### Ejemplo 6: Bombeo de números por bus
 
+Empezamos por un circuito que **bombea números** de 8 bits a los **LEDs** para mostrar una **secuencia de dos estados**. El corazón hace que el **multiplexor** seleccione el número **0x55** ó el **0xAA** para sacar por los LEDs. La salida del multiplexor se conecta con un **bus explícito** a los LEDs
+
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-15.png)
 
 (TODO)
