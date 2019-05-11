@@ -81,6 +81,10 @@ Modificamos el **ejemplo** anterior para tener dos LEDs, el 7 y el 0 **parpadean
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-09.png)
 
+Lo **cargamos** y lo **probamos**. En esta **animación** vemos el resultado. No es nada nuevo, ya lo hemos hecho muchas veces en los tutoriales ;-)
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-10.gif)
+
 (TODO)
 
 ## Descargas
