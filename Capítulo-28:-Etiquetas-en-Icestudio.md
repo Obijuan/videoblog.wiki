@@ -99,6 +99,10 @@ Las etiquetas son muy cómodas para **tomar mediciones** fácilmente, sin modifi
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-12.png)
 
+Este es el **escenario**, con la **Alhambra II** y el **analizador lógico** compatible Saleae, conectado al pin **D0**
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-13.png)
+
 (TODO)
 
 ## Descargas
