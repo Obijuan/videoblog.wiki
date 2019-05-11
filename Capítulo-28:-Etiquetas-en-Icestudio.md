@@ -92,7 +92,11 @@ Por cada **etiqueta de entrada**, puede haber ninguna, una o **varias etiquetas 
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-11.png)
 
+### Ejemplo 5: tomando medidas
 
+Las etiquetas son muy cómodas para **tomar mediciones** fácilmente, sin modificar el circuito original y sin entorpecerlo. Así por ejemplo, si queremos **medir** la señal de **parpadeo** del ejemplo 5 sólo habría que añadir una **etiqueta de salida** conectada al **pin de medición**, en cualquier lugar del circuito
+
+(Dibujo)
 
 (TODO)
 
