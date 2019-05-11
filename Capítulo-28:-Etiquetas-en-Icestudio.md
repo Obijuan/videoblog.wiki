@@ -19,6 +19,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 * [Etiquetando cables](#etiquetando-cables)
   * [Ejemplo 1: Bombeo de bits por cable](#ejemplo-1-bombeo-de-bits-por-cable)
   * [Ejemplo 2: Mi primera conexión con etiquetas](#ejemplo-2-mi-primera-conexi%C3%B3n-con-etiquetas)
+  * [Ejemplo 3: LEDs alternantes](#ejemplo-3-leds-alternantes)
 * [Descargas](#descargas)
 * [Autor](#autor)
 * [Licencia](#licencia)
