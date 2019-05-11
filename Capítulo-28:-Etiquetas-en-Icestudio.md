@@ -111,6 +111,11 @@ Como la **frecuencia del parpadeo es baja** (4Hz) en el analizador vemos en tiem
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-15.gif)
 
+## Etiquetando buses
+
+Los **buses** también se pueden **etiquetar**, ya que al fin y al cabo, no son más que cables. Basta con colocar los corchetes al final de la etiqueta e indicar el bit de mayor y menos peso respectivamente. Vamos a ver **ejemplos** de ello
+
+### Ejemplo 6: Bombeo de números por bus
 
 (TODO)
 
