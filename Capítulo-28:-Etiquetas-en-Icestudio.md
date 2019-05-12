@@ -174,7 +174,7 @@ Este circuito se está disponible en el **repositorio de la alhambra II**, y se 
 
 | Fichero  | Descripción |
 |----------|-------------|
-| [Ejemplo-1-bombeo-bits.ice](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/examples/Ejemplo-1-bombeo-bits.ice) | Ejemplo 1: Bombeo de bits por cable |
+| [Ejemplo-1-bombeo-bits.ice](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/examples/Ejemplo-1-bombeo-bits.ice) | **Ejemplo 1**: Bombeo de bits por cable |
 | []() |  |
 | []() |  |
 | []() |  |
