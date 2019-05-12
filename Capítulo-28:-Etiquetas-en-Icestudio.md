@@ -130,6 +130,8 @@ Ahora reconvertimos este bus en una **etiqueta de bus** para enviar los números
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-16.png)
 
+Este circuito es **totalmente equivalente** al anterior, donde se usaba un bus explícito para hacer la conexión. Lo cargamos y lo probamos. En esta **animación** se muestra la secuencia en los LEDs:
+
 (vídeo)  
 
 ## Múltiples etiquetas
