@@ -195,7 +195,8 @@ Este circuito se está disponible en el **repositorio de la alhambra II**, y se 
 
 # Créditos y agradecimientos
 
-* Carlos Venagas (Charli)
+* [Carlos Venegas](https://github.com/cavearr) (Charli). Ha implementado las etiquetas en Icestudio. ¡Muchísimas gracias!
+* [Jesús Arroyo](https://github.com/Jesus89). Creador y desarrollador principal de Icestudio. ¡Muchísimas gracias!
 * Imagen cableado caótico: https://blog.dotcom-monitor.com/dotcom-monitor-news/server-cable-hell-worst-wiring-jobs-ever/
 
 ## Enlaces
