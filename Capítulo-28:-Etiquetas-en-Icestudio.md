@@ -136,6 +136,16 @@ Este circuito es **totalmente equivalente** al anterior, donde se usaba un bus e
 
 ## Múltiples etiquetas
 
+En nuestros diseños podemos añadir **tantas etiquetas como queramos**. La conexión se hace por el **nombre** de la etiqueta, pero resulta útil utilizar **diferentes colores** para mejorar la legibilidad. El **color** lo definimos al crear la etiqueta
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-19.png)
+
+### Ejemplo 8: Secuencia en LEDs y puerto serie
+
+**Modificamos** el ejemplo anterior para hacer que los **números** se envíen por el **puerto serie al PC**, además de mostrarse por los **LEDs**. Para ello añadimos la **etiqueta numero** que contiene la **señal del corazón**. El circuito de envío al PC recibe el dato de la etiqueta **sec[7:0]** y genera un tic en los flancos de subida y bajada para iniciar la transmisión
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-18.png)
+
 (Ejemplo que viene con la Alhambra II)  
 (Múltiples colores)  
 (Múltiples etiquetas)  
