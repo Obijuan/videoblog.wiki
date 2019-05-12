@@ -10,7 +10,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ## Descripción
 
-(TODO)
+A partir de la versión 0.4-dev Nightly Build, disponemos de **etiquetas en Icestudio**. Esto nos permite organizar mejor los diseños y que sean mucho más **legibles** y fáciles de **reutilizar**. Veremos **ejemplos** de cómo utilizarlas
 
 ## Contenido
 
