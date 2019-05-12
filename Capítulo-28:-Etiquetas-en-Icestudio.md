@@ -155,11 +155,19 @@ El circuito de envío al PC recibe el dato de la etiqueta **sec[7:0]** y genera 
 
 ### Ejemplo 9: Circuito grabado en fábrica en la Alhambra-II
 
-(Ejemplo que viene con la Alhambra II)  
-(Múltiples colores)  
-(Múltiples etiquetas)  
+El circuito que viene **pre-grabado** de fábrica en la **Alhambra-II** utiliza diferentes etiquetas para mejorar la legibilidad. Hay **3 etiquetas de cables**: sw2 (amarilla), tx-3 (azul) y tx-4 (azul) y **dos de buses**: rxdata[7:0] (fuxia) y circuit[1:0] (naranja)
 
-(TODO)
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-21.png)
+
+Este circuito se está disponible en el **repositorio de la alhambra II**, y se puede descargar desde [este enlace](https://github.com/FPGAwars/Alhambra-II-FPGA/raw/master/examples/user-test/A2-user-test.ice). Su funcionamiento se mostró en el [Videoblog 27](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II)
+
+## Conclusiones
+
+* Las etiquetas mejoran la **legibilidad** de nuestros circuitos
+* Si dos etiquetas tienen el **mismo nombre**, se establece una **unión** entre ellas
+* Las podemos usar tanto para **cables** como para **buses**
+* Podemos establecer **los colores **que queramos
+* **¡Usa etiquetas siempre!**
 
 ## Descargas
 
