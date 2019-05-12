@@ -152,7 +152,7 @@ El circuito de envío al PC recibe el dato de la etiqueta **sec[7:0]** y genera 
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-20.gif)
 
-### Ejemplo 8: Circuito grabado en fábrica en la Alhambra-II
+### Ejemplo 9: Circuito grabado en fábrica en la Alhambra-II
 
 (Ejemplo que viene con la Alhambra II)  
 (Múltiples colores)  
