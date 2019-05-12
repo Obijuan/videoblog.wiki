@@ -26,6 +26,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Ejemplo 6: Bombeo de números por bus](#ejemplo-6-bombeo-de-n%C3%BAmeros-por-bus)
   * [Ejemplo 7: Bombeo de números por etiquetas](#ejemplo-7-bombeo-de-n%C3%BAmeros-por-etiquetas)
 * [Múltiples etiquetas](#m%C3%BAltiples-etiquetas)
+  * [Ejemplo 8: Secuencia en LEDs y puerto serie](#ejemplo-8-secuencia-en-leds-y-puerto-serie)
 * [Descargas](#descargas)
 * [Autor](#autor)
 * [Licencia](#licencia)
