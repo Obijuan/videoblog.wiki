@@ -166,7 +166,7 @@ Este circuito se está disponible en el **repositorio de la alhambra II**, y se 
 * Las etiquetas mejoran la **legibilidad** de nuestros circuitos
 * Si dos etiquetas tienen el **mismo nombre**, se establece una **unión** entre ellas
 * Las podemos usar tanto para **cables** como para **buses**
-* Podemos establecer **los colores **que queramos
+* Podemos establecer **los colores** que queramos
 * **¡Usa etiquetas siempre!**
 
 ## Descargas
