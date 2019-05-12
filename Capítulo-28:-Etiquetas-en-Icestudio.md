@@ -143,9 +143,11 @@ En nuestros diseños podemos añadir **tantas etiquetas como queramos**. La cone
 
 ### Ejemplo 8: Secuencia en LEDs y puerto serie
 
-**Modificamos** el ejemplo anterior para hacer que los **números** se envíen por el **puerto serie al PC**, además de mostrarse por los **LEDs**. Para ello añadimos la **etiqueta numero** que contiene la **señal del corazón**. El circuito de envío al PC recibe el dato de la etiqueta **sec[7:0]** y genera un tic en los flancos de subida y bajada para iniciar la transmisión
+**Modificamos** el ejemplo anterior para hacer que los **números** se envíen por el **puerto serie al PC**, además de mostrarse por los **LEDs**. Para ello añadimos la **etiqueta numero** que contiene la **señal del corazón**
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-18.png)
+
+El circuito de envío al PC recibe el dato de la etiqueta **sec[7:0]** y genera un **tic** en los **flancos de subida** y **bajada** para iniciar la transmisión del valor que toca. En el **terminal de comunicaciones del pc** podemos ver que los valores obtenidos son los correctos: 0xAA y 0x55:
 
 (Ejemplo que viene con la Alhambra II)  
 (Múltiples colores)  
