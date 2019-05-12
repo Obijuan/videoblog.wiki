@@ -126,7 +126,10 @@ Empezamos por un circuito que **bombea números** de 8 bits a los **LEDs** para 
 
 ### Ejemplo 7: Bombeo de números por etiquetas
 
-(circuito)  
+Ahora reconvertimos este bus en una **etiqueta de bus** para enviar los números a través de ella. Como el bus es de **8 bits**, creamos una **etiqueta de entrada** finalizada en [7:0], por ejemplo **sec[7:0]**. Y su **etiqueta de salida**, con el mismo nombre para que se establezca la unión
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-16.png)
+
 (vídeo)  
 
 ## Múltiples etiquetas
