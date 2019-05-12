@@ -175,19 +175,13 @@ Este circuito se está disponible en el **repositorio de la alhambra II**, y se 
 | Fichero  | Descripción |
 |----------|-------------|
 | [Ejemplo-1-bombeo-bits.ice](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/examples/Ejemplo-1-bombeo-bits.ice) | **Ejemplo 1**: Bombeo de bits por cable |
-| []() |  |
-| []() |  |
-| []() |  |
-| []() |  |
-| []() |  |
-| []() |  |
-| []() |  |
-| []() |  |
-| []() |  |
-
-
-
-
+| [Ejemplo-2-bombeo-labels.ice](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/examples/Ejemplo-2-bombeo-labels.ice) | **Ejemplo 2**: Mi primera conexión con etiquetas |
+| [Ejemplo-3-leds-alternantes-1.ice](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/examples/Ejemplo-3-leds-alternantes-1.ice) | **Ejemplo 3**: LEDs alternantes |
+| [Ejemplo-4-dos-etiquetas-salida.ice](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/examples/Ejemplo-4-dos-etiquetas-salida.ice) | **Ejemplo 4**: Varias etiquetas de salida |
+| [Ejemplo-5-medicion-con-etiquetas.ice](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/examples/Ejemplo-5-medicion-con-etiquetas.ice) | **Ejemplo 5**: Tomando medidas |
+| [Ejemplo-6-bombeo-numeros-bus.ice](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/examples/Ejemplo-6-bombeo-numeros-bus.ice) | **Ejemplo 6**: Bombeo de números por bus |
+| [Ejemplo-7-bombeo-numeros-etiquetas.ice](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/examples/Ejemplo-7-bombeo-numeros-etiquetas.ice) | **Ejemplo 7**: Bombeo de números por etiquetas |
+| [Ejemplo-8-bombeo-numeros-LEDs-serial.ice](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/examples/Ejemplo-8-bombeo-numeros-LEDs-serial.ice) | **Ejemplo 8**: Secuencia en LEDs y puerto serie  |
 
 # Autor
 
