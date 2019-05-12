@@ -149,6 +149,8 @@ En nuestros diseños podemos añadir **tantas etiquetas como queramos**. La cone
 
 El circuito de envío al PC recibe el dato de la etiqueta **sec[7:0]** y genera un **tic** en los **flancos de subida** y **bajada** para iniciar la transmisión del valor que toca. En el **terminal de comunicaciones del pc** podemos ver que los valores obtenidos son los correctos: 0xAA y 0x55:
 
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-20.gif)
+
 (Ejemplo que viene con la Alhambra II)  
 (Múltiples colores)  
 (Múltiples etiquetas)  
