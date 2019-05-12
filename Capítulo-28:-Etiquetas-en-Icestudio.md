@@ -1,8 +1,8 @@
-![]()
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/Portada/2019-05-12-cover.png)
 
 # Vídeo
 
-* **Fecha**: 2019/Mayo/xx
+* **Fecha**: 2019/Mayo/12
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
