@@ -1,1 +1,55 @@
+![]()
+
+# Vídeo
+
+* **Fecha**: 2019/Mayo/31
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)](h)
+
+## Descripción
+
+*TODO
+
+## Contenido
+
+* TODO
+* [Autor](#autor)
+* [Licencia](#licencia)
+* [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
+* [Enlaces](#enlaces)
+
+## Instrucciones
+
+Para hacer los **ejemplos** mostrados en este videoblog necesitarás:
+
+* [Jedi collection 1.4.0](https://github.com/FPGAwars/Collection-Jedi). Colección Jedi de bloques para Icestudio (1.4.0 ó superior)
+* [Icestudio 0.4-dev nightly](https://icestudio.io/#lk-download). Versión de icestudio 0.4-dev Nightly o superior
+
+![](https://github.com/Obijuan/videoblog/raw/master/Video-28-etiquetas-Icestudio/wiki/icestudio-01.png)
+
+## Introducción
+
 TODO
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Créditos y agradecimientos
+
+(TODO)
+
+## Enlaces
+
+* [Icestudio, Nigthly builds](https://icestudio.io/)
+* [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
+* [Cuadernos técnicos sobre FPGAs Libres](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki)
+
