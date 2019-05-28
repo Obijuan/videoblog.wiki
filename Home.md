@@ -30,6 +30,7 @@ Los **capitulos anteriores** se estaban documentando en otra wiki. Desde Diciemb
 |[Capítulo 26: Probando el analizador lógico compatible Saleae con la FPGA](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-26:-Probando-el-analizador-l%C3%B3gico-compatible-Saleae-con-la-FPGA) | [Videoblog 26](https://www.youtube.com/watch?v=ZPh1Goh93lk&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=26) |
 | [Capítulo 27: FPGA: La placa Alhambra-II](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II) | [Videoblog 27](https://www.youtube.com/watch?v=czBUt7ZjJfU&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=27) |
 | [Capítulo 28: Etiquetas en Icestudio](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-28:-Etiquetas-en-Icestudio)  | [Videoblog 28](https://www.youtube.com/watch?v=fxCkZe39pXY&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=28) |
+| [Capítulo 29: FPGAs: Control de LEDs]() (En construcción) | Videoblog 29 |
 
 # Sobre este VideoBlog
 Este videoblog está realizado exclusivamente **usando herramientas libres**
