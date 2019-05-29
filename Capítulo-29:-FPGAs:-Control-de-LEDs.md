@@ -29,6 +29,14 @@ Para hacer los **ejemplos** mostrados en este videoblog necesitarás:
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-29-control-LEDs/wiki/icestudio-01.png)
 
+## Drivers mejorados de Icestudio en Windows
+
+Si usas **icestudio** en **Windows**, actualiza la **toolchain** a la última versión. Hemos solucionado un problema con el driver USB, y ahora la **detección** de las placas funciona mucho mejor. No es necesario usar un hub usb, y ya funciona para los **USB 3.0**
+
+Ve al **menú Herramientas/Toolchain/Actualizar**. Necesitarás conexión a internet
+
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-29-control-LEDs/wiki/icestudio-02.png)
+
 ## Introducción
 
 TODO
