@@ -40,6 +40,8 @@ Este videoblog está realizado exclusivamente **usando herramientas libres**
 * **Grabación escritorio**: Kazam 1.4.5
 * **Inkscape**: 0.92.4
 * **Gimp**: 2.10.10
+* **Capturas de pantalla**: Flameshot 0.5.1
+* **Gif animados**: Peek 1.3.1
 
 ## Hasta el Videoblog 26
 * **Sistema Operativo**: [Ubuntu GNU/Linux 16.04](http://www.ubuntu.com/) 
