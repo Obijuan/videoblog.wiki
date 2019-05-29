@@ -10,7 +10,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ## Descripción
 
-*TODO
+La **intensidad** del brillo de los LEDs la podemos controlar de forma analógica, usando **señales PWM**. Mediante los nuevos bloques que se muestra en este cuadernos podremos **cambiar el brillo** y generar fácilmente efectos de **fundido** y **desvanecimiento** 
 
 ## Contenido
 
