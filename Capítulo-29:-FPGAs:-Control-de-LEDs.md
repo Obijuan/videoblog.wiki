@@ -1,8 +1,8 @@
-![]()
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-29-control-LEDs/wiki/Portada/2019-05-29-cover.png)
 
 # Vídeo
 
-* **Fecha**: 2019/Mayo/31
+* **Fecha**: 2019/Mayo/29
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
