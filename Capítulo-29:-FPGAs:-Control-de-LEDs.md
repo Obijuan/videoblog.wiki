@@ -39,9 +39,9 @@ Ve al **menú Herramientas/Toolchain/Actualizar**. Necesitarás conexión a inte
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-29-control-LEDs/wiki/icestudio-02.png)
 
-## Introducción
+## Control de LEDs
 
-TODO
+Toda la información está disponible en el [Cuaderno Técnico 4: Control de LEDs](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.4:-Control-de-LEDs)
 
 # Autor
 
