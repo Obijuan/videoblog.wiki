@@ -6,11 +6,13 @@
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
+TODO
+
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ## Descripción
 
-TODO
+Aprenderemos a hacer periféricos por el bus SPI, para que un maestro acceda a ellos. La comunicación maestro - periférico se implementa mediante comandos. Típicamente el esclavo tiene una serie de registros, mapeados en direcciones de memoria, a los que el maestro accede para leerlos o escribirlos
 
 ## Contenido
 
