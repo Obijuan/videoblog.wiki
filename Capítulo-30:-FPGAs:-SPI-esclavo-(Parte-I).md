@@ -28,7 +28,7 @@ Para hacer los **ejemplos** mostrados en este videoblog necesitarás:
 * [Jedi collection 1.6.0](https://github.com/FPGAwars/Collection-Jedi). Colección Jedi de bloques para Icestudio (1.6.0 ó superior)
 * [Icestudio 0.4-dev nightly](https://icestudio.io/#lk-download). Versión de icestudio 0.4-dev Nightly o superior
 
-![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-29-control-LEDs/wiki/icestudio-01.png)
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-30-spi-esclavo-I/wiki/icestudio-01.png)
 
 ## SPI esclavo
 
