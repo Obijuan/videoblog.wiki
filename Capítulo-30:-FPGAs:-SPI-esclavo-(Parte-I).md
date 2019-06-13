@@ -15,8 +15,7 @@ TODO
 ## Contenido
 
 * [Instrucciones](#instrucciones)
-* [Drivers mejorados de Icestudio en Windos](#drivers-mejorados-de-icestudio-en-windows)
-* [Control de LEDs](#control-de-leds)
+* 
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
