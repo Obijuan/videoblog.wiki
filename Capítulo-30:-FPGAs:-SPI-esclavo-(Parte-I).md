@@ -1,0 +1,57 @@
+![]()
+
+# Vídeo
+
+* **Fecha**: 2019/Junio/14
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+## Descripción
+
+TODO
+
+## Contenido
+
+* [Instrucciones](#instrucciones)
+* [Drivers mejorados de Icestudio en Windos](#drivers-mejorados-de-icestudio-en-windows)
+* [Control de LEDs](#control-de-leds)
+* [Autor](#autor)
+* [Licencia](#licencia)
+* [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
+* [Enlaces](#enlaces)
+
+## Instrucciones
+
+Para hacer los **ejemplos** mostrados en este videoblog necesitarás:
+
+* [Jedi collection 1.6.0](https://github.com/FPGAwars/Collection-Jedi). Colección Jedi de bloques para Icestudio (1.6.0 ó superior)
+* [Icestudio 0.4-dev nightly](https://icestudio.io/#lk-download). Versión de icestudio 0.4-dev Nightly o superior
+
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-29-control-LEDs/wiki/icestudio-01.png)
+
+## SPI esclavo
+
+Toda la información está disponible en el [Cuaderno Técnico 5: SPI esclavo](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.5:-SPI-esclavo)
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Créditos y agradecimientos
+
+(TODO)
+
+## Enlaces
+
+* [Icestudio, Nigthly builds](https://icestudio.io/)
+* [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
+* [Cuadernos técnicos sobre FPGAs Libres](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki)
+
