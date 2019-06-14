@@ -1,4 +1,4 @@
-![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-30-spi-esclavo-I/wiki/Portada/2019-06-14-cover.png)
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-31-spi-esclavo-II/wiki/Portada/2019-06-14-cover.png)
 
 # Vídeo
 
