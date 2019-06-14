@@ -21,3 +21,4 @@
 27. [FPGA: La placa Alhambra-II](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II)  
 28. [Etiquetas en Icestudio](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-28:-Etiquetas-en-Icestudio)   
 29. [FPGAs: Control de LEDs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-29:-FPGAs:-Control-de-LEDs)  
+30. [FPGAs: SPI esclavo (1/2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-30:-FPGAs:-SPI-esclavo-(Parte-I))
