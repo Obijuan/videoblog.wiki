@@ -32,7 +32,7 @@ Los **capitulos anteriores** se estaban documentando en otra wiki. Desde Diciemb
 | [Capítulo 28: Etiquetas en Icestudio](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-28:-Etiquetas-en-Icestudio)  | [Videoblog 28](https://www.youtube.com/watch?v=fxCkZe39pXY&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=28) |
 | [Capítulo 29: FPGAs: Control de LEDs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-29:-FPGAs:-Control-de-LEDs) | [Videoblog 29](https://www.youtube.com/watch?v=0ybt8NOvmWs&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=29) |
 | [Capítulo 30: FPGAs: SPI esclavo (Parte I)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-30:-FPGAs:-SPI-esclavo-(Parte-I)) | [Videoblog 30](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-30:-FPGAs:-SPI-esclavo-(Parte-I)) |
-| [Capítulo 31: FPGAs: SPI esclavo (Parte 2/2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-30:-FPGAs:-SPI-esclavo-(Parte-2-de-2)) (En construcción...)| [Videoblog 31 (todo)]() |
+| [Capítulo 31: FPGAs: SPI esclavo (Parte 2/2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-31:-FPGAs:-SPI-esclavo-(Parte-2-de-2)) (En construcción...)| [Videoblog 31 (todo)]() |
 
 # Sobre este VideoBlog
 Este videoblog está realizado exclusivamente **usando herramientas libres**
