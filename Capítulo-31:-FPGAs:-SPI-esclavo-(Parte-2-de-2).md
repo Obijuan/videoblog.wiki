@@ -2,7 +2,7 @@
 
 # Vídeo
 
-* **Fecha**: 2019/Junio/xx
+* **Fecha**: 2019/Junio/14
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
