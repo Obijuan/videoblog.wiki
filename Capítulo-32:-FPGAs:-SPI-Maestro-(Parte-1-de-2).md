@@ -1,4 +1,4 @@
-![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-32-spi-maestro-I/wiki/Portada/2019-07-06-cover.png)
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-32-spi-maestro-I/wiki/icestudio-01.png)
 
 # Vídeo
 
