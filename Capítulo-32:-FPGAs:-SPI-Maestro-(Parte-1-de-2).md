@@ -12,7 +12,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ## Descripción
 
-TODO
+Ya sabemos crear esclavos SPI. Ahora aprenderemos a hacer **maestros**, aunque de momento sólo a **nivel físico**, ya que cada periféricos tiene sus propios comandos y requiere por tanto de un controlador específico. Gracias al bloque **serial-SPI** podremos hacer pruebas fácilmente
 
 ## Contenido
 
