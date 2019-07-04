@@ -17,7 +17,7 @@ TODO
 ## Contenido
 
 * [Instrucciones](#instrucciones)
-* [SPI esclavo](#spi-esclavo)
+* [SPI maestro](#spi-maestro)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
