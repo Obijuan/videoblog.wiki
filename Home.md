@@ -33,7 +33,7 @@ Los **capitulos anteriores** se estaban documentando en otra wiki. Desde Diciemb
 | [Capítulo 29: FPGAs: Control de LEDs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-29:-FPGAs:-Control-de-LEDs) | [Videoblog 29](https://www.youtube.com/watch?v=0ybt8NOvmWs&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=29) |
 | [Capítulo 30: FPGAs: SPI esclavo (Parte I)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-30:-FPGAs:-SPI-esclavo-(Parte-I)) | [Videoblog 30](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-30:-FPGAs:-SPI-esclavo-(Parte-I)) |
 | [Capítulo 31: FPGAs: SPI esclavo (Parte 2/2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-31:-FPGAs:-SPI-esclavo-(Parte-2-de-2)) | [Videoblog 31](https://www.youtube.com/watch?v=nrs41nR_xkU&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=31) |
-| [Capítulo 32: FPGAs: SPI Maestro (1/2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-32:-FPGAs:-SPI-Maestro-(Parte-1-de-2)) | Videoblog 31 |
+| [Capítulo 32: FPGAs: SPI Maestro (1/2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-32:-FPGAs:-SPI-Maestro-(Parte-1-de-2)) | Videoblog 32 |
 
 
 # Sobre este VideoBlog
