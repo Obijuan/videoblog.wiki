@@ -24,3 +24,4 @@
 30. [FPGAs: SPI esclavo (1/2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-30:-FPGAs:-SPI-esclavo-(Parte-I))
 31. [FPGAs: SPI esclavo (2/2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-31:-FPGAs:-SPI-esclavo-(Parte-2-de-2))
 32. [FPGAs: SPI maestro (1/2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-32:-FPGAs:-SPI-Maestro-(Parte-1-de-2))
+33. [FPGAs: SPI maestro (2/2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-33:-FPGAs:-SPI-Maestro-(Parte-2-de-2))
