@@ -6,9 +6,7 @@
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-(En construcción...)
-
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/IkXRRDhyYJM/0.jpg)](https://www.youtube.com/watch?v=IkXRRDhyYJM&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=32)
 
 ## Descripción
 
