@@ -22,3 +22,4 @@
 28. [Etiquetas en Icestudio](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-28:-Etiquetas-en-Icestudio)   
 29. [FPGAs: Control de LEDs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-29:-FPGAs:-Control-de-LEDs)  
 30. [FPGAs: SPI esclavo (1/2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-30:-FPGAs:-SPI-esclavo-(Parte-I))
+31. [FPGAs: SPI maestro (2/2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-31:-FPGAs:-SPI-esclavo-(Parte-2-de-2))
