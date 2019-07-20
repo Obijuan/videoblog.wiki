@@ -36,6 +36,7 @@ Los **capitulos anteriores** se estaban documentando en otra wiki. Desde Diciemb
 | [Capítulo 32: FPGAs: SPI Maestro (1/2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-32:-FPGAs:-SPI-Maestro-(Parte-1-de-2)) | [Videoblog 32](https://www.youtube.com/watch?v=IkXRRDhyYJM&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=32) |
 | [Capítulo 33: FPGAs: SPI Maestro (2/2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-33:-FPGAs:-SPI-Maestro-(Parte-2-de-2)) | [Videoblog 33](https://www.youtube.com/watch?v=Y07LXr5sB94&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=33) |
 | Capítulo 34: FPGAs: Display SPI de 4 dígitos de 7 segmentos | Videoblog 34 |
+| Capítulo 35: FPGAs: Máquina de contador. Controlador para Display SPI | Videoblog 35 |
 
 
 # Sobre este VideoBlog
