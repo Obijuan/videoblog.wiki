@@ -15,7 +15,7 @@ TODO
 ## Contenido
 
 * [Instrucciones](#instrucciones)
-* [SPI maestro](#spi-maestro)
+* [Display SPI de 4 dígitos y 7 segmentos](#display-spi-de-4-d%C3%ADgitos-y-7-segmentos)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
