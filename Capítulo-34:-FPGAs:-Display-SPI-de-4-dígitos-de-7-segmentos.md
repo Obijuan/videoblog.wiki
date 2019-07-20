@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-34-display-spi/wiki/Portada/2019-07-22-cover.png)
 
 # Vídeo
 
