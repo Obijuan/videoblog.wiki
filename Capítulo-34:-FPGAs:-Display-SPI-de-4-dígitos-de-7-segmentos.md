@@ -25,14 +25,14 @@ TODO
 
 Para hacer los **ejemplos** mostrados en este videoblog necesitarás:
 
-* [Jedi collection 1.7.0](https://github.com/FPGAwars/Collection-Jedi). Colección Jedi de bloques para Icestudio (1.7.0 ó superior)
+* [Jedi collection 1.8.0](https://github.com/FPGAwars/Collection-Jedi). Colección Jedi de bloques para Icestudio (1.8.0 ó superior)
 * [Icestudio 0.4-dev nightly](https://icestudio.io/#lk-download). Versión de icestudio 0.4-dev Nightly o superior
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-32-spi-maestro-I/wiki/icestudio-01.png)
 
-## SPI Maestro
+## Display SPI de 4 dígitos y 7 segmentos
 
-Toda la información está disponible en el [Cuaderno Técnico 6: SPI Maestro](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.6:-SPI-maestro)
+Toda la información está disponible en el [CT.7: Display SPI de 4 dígitos de 7 segmentos](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.7:-Display-SPI-de-4-d%C3%ADgitos-de-7-segmentos)
 
 # Autor
 
