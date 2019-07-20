@@ -28,7 +28,7 @@ Para hacer los **ejemplos** mostrados en este videoblog necesitarás:
 * [Jedi collection 1.8.0](https://github.com/FPGAwars/Collection-Jedi). Colección Jedi de bloques para Icestudio (1.8.0 ó superior)
 * [Icestudio 0.4-dev nightly](https://icestudio.io/#lk-download). Versión de icestudio 0.4-dev Nightly o superior
 
-![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-32-spi-maestro-I/wiki/icestudio-01.png)
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-34-display-spi/wiki/icestudio-01.png)
 
 ## Display SPI de 4 dígitos y 7 segmentos
 
