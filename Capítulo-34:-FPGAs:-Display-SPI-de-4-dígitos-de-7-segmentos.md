@@ -10,7 +10,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ## Descripción
 
-TODO
+Manejo del **display** de 4 dígitos de 7 segmentos de Sparkfun, que se conecta por el **SPI**. Se pone en marcha usando el puerto serie primero, y luego se desarrollan **controladores** propios para manejarlo desde nuestros **circuitos de aplicación**
 
 ## Contenido
 
