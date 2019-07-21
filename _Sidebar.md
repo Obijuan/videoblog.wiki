@@ -25,3 +25,4 @@
 31. [FPGAs: SPI esclavo (2/2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-31:-FPGAs:-SPI-esclavo-(Parte-2-de-2))
 32. [FPGAs: SPI maestro (1/2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-32:-FPGAs:-SPI-Maestro-(Parte-1-de-2))
 33. [FPGAs: SPI maestro (2/2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-33:-FPGAs:-SPI-Maestro-(Parte-2-de-2))
+34. [FPGAs: Display SPI de 4 dígitos de 7 segmentos](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-34:-FPGAs:-Display-SPI-de-4-d%C3%ADgitos-de-7-segmentos)
