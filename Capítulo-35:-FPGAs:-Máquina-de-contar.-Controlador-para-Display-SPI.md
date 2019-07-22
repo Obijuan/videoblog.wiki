@@ -10,7 +10,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ## Descripción
 
-TODO
+Introducción al **diseño de controladores** de forma intuitiva, a partir de la **máquina de contar**. Lo aplicaremos al desarrollo del controlador **digit-4** para mostrar información en el **display SPI** de SparkFun
 
 ## Contenido
 
