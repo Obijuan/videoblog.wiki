@@ -42,7 +42,9 @@ Para hacer los **ejemplos** mostrados en este videoblog necesitarás:
 
 # Créditos y agradecimientos
 
-(TODO)
+* **Carlos Venegas**. Ha implementando las nuevas mejoras de icestudio 0.5-dev: edición de módulos, etiquetas y cantidad de errores corregidos. ¡Muchas gracias!
+* **Jesús Arroyo**. Creador de Icestudio. Gracias a esta herramienta podemos acercar la electrónica digital práctica a mucha más gente. ¡Muchas gracias!
+* **Clifford Wolf** y la comunidad de **FPGAs libres**: Gracias a ellos disponemos de herramientas libres para adaptarlas a nuestros propósitos. Muchísimas gracias
 
 ## Enlaces
 
