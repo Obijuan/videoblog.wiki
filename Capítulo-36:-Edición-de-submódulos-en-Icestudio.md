@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-36-edicion-icestudio/wiki/Portada/2019-09-03-cover.png)
 
 # Vídeo
 
