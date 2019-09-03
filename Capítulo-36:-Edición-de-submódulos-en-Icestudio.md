@@ -10,11 +10,10 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ## Descripción
 
-TODO
+Se muestran las nuevas mejoras incluidas en Icestudio 0.5-dev y ejemplos de cómo editar módulos. Ahora es mucho más fácil crear proyectos complejos :-)
 
 ## Contenido
 
-TODO
 * [Instrucciones](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-36:-Edici%C3%B3n-de-subm%C3%B3dulos-en-Icestudio#instrucciones)
 * [Autor](#autor)
 * [Licencia](#licencia)
