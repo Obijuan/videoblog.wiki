@@ -20,9 +20,14 @@ TODO
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
 * [Enlaces](#enlaces)
 
-## Intro
+## Instrucciones
 
-TODO
+Para hacer los **ejemplos** mostrados en este videoblog necesitarás:
+
+* [Jedi collection 1.8.0](https://github.com/FPGAwars/Collection-Jedi). Colección Jedi de bloques para Icestudio (1.8.0 ó superior)
+* [Icestudio 0.5-dev nightly](https://icestudio.io/#lk-download). Versión de icestudio 0.5-dev Nightly o superior
+
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-36-edicion-icestudio/wiki/icestudio-01.png)
 
 
 # Autor
