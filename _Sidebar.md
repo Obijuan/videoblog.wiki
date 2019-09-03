@@ -27,3 +27,4 @@
 33. [FPGAs: SPI maestro (2/2)](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-33:-FPGAs:-SPI-Maestro-(Parte-2-de-2))
 34. [FPGAs: Display SPI de 4 dígitos de 7 segmentos](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-34:-FPGAs:-Display-SPI-de-4-d%C3%ADgitos-de-7-segmentos)  
 35. [FPGAs: Máquina de contar. Controlador para Display SPI](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-35:-FPGAs:-M%C3%A1quina-de-contar.-Controlador-para-Display-SPI)  
+36. [FPGAs: Edición de submódulos en Icestudio 0.5-dev](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-36:-Edici%C3%B3n-de-subm%C3%B3dulos-en-Icestudio)
