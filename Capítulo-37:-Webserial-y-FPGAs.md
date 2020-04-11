@@ -12,7 +12,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 * [Ejemplo 1: Abriendo y cerrando una pinza](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-37:-Webserial-y-FPGAs#ejemplo-1-abriendo-y-cerrando-una-pinza)
   * [Primer acceso al panel web](#primer-acceso-al-panel-web)
-  * [Conexión desde el panel WEB](#conexi%C3%B3n-desde-el-panel-web)
+  * [Control de la pinza desde el panel WEB](#control-de-la-pinza-desde-el-panel-web)  
 * TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
