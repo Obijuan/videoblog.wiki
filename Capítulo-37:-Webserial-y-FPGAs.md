@@ -39,6 +39,7 @@ Desde un **terminal serie** podemos accionar ahora la pinza, sin más que enviar
 
 Ahora lo probamos desde una **aplicación Javascript** que están en **una web**. Nos conectamos a esta URL: [PANEL DE PRUEBAS](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-Switch/panel.html)
 
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/panel-01.png)
 
 TODO
 
