@@ -38,9 +38,9 @@ Desde un **terminal serie** podemos accionar ahora la pinza, sin más que enviar
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/pinza-02.png)
 
-### Conexión desde el PANEL WEB
+### Primer acceso al PANEL WEB
 
-Ahora lo probamos desde una **aplicación Javascript** que están en **una web**. Nos conectamos a esta URL: [PANEL DE PRUEBAS](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-Switch/panel.html). 
+Ahora lo probamos desde una **aplicación Javascript** que están en **una web**. Nos conectamos a esta URL: [PANEL DE PRUEBAS](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-Switch/panel.html) 
 
 La **API del Webserial** de momento está en **fase experimental** y no está soportada todavía en todos los navegadores. Yo lo estoy usando con [Chromium](https://www.chromium.org/Home), que es libre y multiplataforma. Tambien funciona en Chrome, Edge y Ópera 
 
@@ -58,9 +58,15 @@ Nos fijamos en la primera opción: **Experimental Web Platform Features**, que p
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/pinza-05.png)
 
-La **activamos** (Enabled). En la parte inferior nos aparecerá una nueva opción indicando que **relancemos** el navegador para que se active la nueva opción
+La **activamos** (Enabled). En la parte inferior nos aparecerá una nueva opción indicando que **relancemos** el navegador para que se active la nueva opción 
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/pinza-06.png)
+
+Se nos abrirá de nuevo el navegador, en la misma página de configuración. Ahora nos volvemos a conectar a la [URL del PANEL]((https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-Switch/panel.html)). Y nos aparecerá este panel, sin el mensaje en rojo anterior:
+
+https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/pinza-07.png
+
+### Control de la pinza desde el panel WEB
 
 TODO
 
