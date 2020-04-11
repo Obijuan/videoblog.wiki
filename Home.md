@@ -38,7 +38,7 @@ Los **capitulos anteriores** se estaban documentando en otra wiki. Desde Diciemb
 | [Capítulo 34: FPGAs: Display SPI de 4 dígitos de 7 segmentos](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-34:-FPGAs:-Display-SPI-de-4-d%C3%ADgitos-de-7-segmentos)  | [Videoblog 34](https://www.youtube.com/watch?v=VKCdSxKfsEY&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=34) |
 | [Capítulo 35: FPGAs: Máquina de contar. Controlador para Display SPI](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-35:-FPGAs:-M%C3%A1quina-de-contar.-Controlador-para-Display-SPI) | [Videoblog 35](https://www.youtube.com/watch?v=TT8eNQ2egnw&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=35) |
 | [Capítulo 36: Edición de submódulos en Icestudio](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-36:-Edici%C3%B3n-de-subm%C3%B3dulos-en-Icestudio) | [Videoblog 36](https://www.youtube.com/watch?v=mxnWXmacY1I&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=36])|
-| [Capítulo 37: Webserial y FPGAs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-37:-Webserial-y-FPGAs) | [Videoblog 36](https://www.youtube.com/watch?v=GKUM6lG_Ts0&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=37])|
+| [Capítulo 37: Webserial y FPGAs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-37:-Webserial-y-FPGAs) | [Videoblog 37](https://www.youtube.com/watch?v=GKUM6lG_Ts0&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=37])|
 
 
 # Sobre este VideoBlog
