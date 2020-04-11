@@ -73,7 +73,7 @@ Para acceder al **puerto serie**, primero tenemos que **abrirlo** pinchando en *
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/pinza-08.png)
 
-
+Se nos abre una ventana con los nombres de los dispositivos serie que podemos abrir. Estos nombres cambiarán de un sistema operativo a otro. En **Linux**, si lo que tienes es conectada una placa **Alhambra II**, debemos abrir el dispositivo **TTYUSB1**. Lo seleccionamos y pinchamos en **Connect**
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/panel-01.png)
 
