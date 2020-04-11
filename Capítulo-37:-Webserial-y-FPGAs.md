@@ -126,22 +126,15 @@ $ff leds
 
 La API webserial es muy prometedora. Va a permitir hacer aplicaciones WEB que tengan acceso al mundo físico: microprocesadores, FPGAs, impresoras 3D, robots, etc... Todo de una forma muy sencilla para el usuario, sin tener que instalar nada. Simplemente conectándose a una URL
 
+## Enlaces
 
-
-* Estado del webserial
-
-https://bugs.chromium.org/p/chromium/issues/detail?id=884928
-
-
-## Instrucciones
-
-Para hacer los **ejemplos** mostrados en este videoblog necesitarás:
-
-* [Jedi collection 1.8.0](https://github.com/FPGAwars/Collection-Jedi). Colección Jedi de bloques para Icestudio (1.8.0 ó superior)
-* [Icestudio 0.5-dev nightly](https://icestudio.io/#lk-download). Versión de icestudio 0.5-dev Nightly o superior
-
-![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-36-edicion-icestudio/wiki/icestudio-01.png)
-
+* [Getting started with the Web Serial API](https://codelabs.developers.google.com/codelabs/web-serial/index.html?index=..%2F..index#0)
+* [Estado del WEB Serial](https://bugs.chromium.org/p/chromium/issues/detail?id=884928)
+* [Tutorial 18: Bloques con parámetros](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-18:-Bloques-con-par%C3%A1metros). Ejemplo 5: Pinza mecánica
+* [Tutorial 10: Servobit](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-10:-ServoBit). Manejo de servos (dos posiciones) desde la FPGA
+* [Icestudio, Nigthly builds](https://icestudio.io/)
+* [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
+* [Cuadernos técnicos sobre FPGAs Libres](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki)
 
 # Autor
 
@@ -158,13 +151,4 @@ Para hacer los **ejemplos** mostrados en este videoblog necesitarás:
 * **Carlos Venegas**. Ha implementando las nuevas mejoras de icestudio 0.5-dev: edición de módulos, etiquetas y cantidad de errores corregidos. ¡Muchas gracias!
 * **Jesús Arroyo**. Creador de Icestudio. Gracias a esta herramienta podemos acercar la electrónica digital práctica a mucha más gente. ¡Muchas gracias!
 * **Clifford Wolf** y la comunidad de **FPGAs libres**: Gracias a ellos disponemos de herramientas libres para adaptarlas a nuestros propósitos. Muchísimas gracias
-
-## Enlaces
-
-* [sssss](https://codelabs.developers.google.com/codelabs/web-serial/index.html?index=..%2F..index#0)
-* [Tutorial 18: Bloques con parámetros](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-18:-Bloques-con-par%C3%A1metros). Ejemplo 5: Pinza mecánica
-* [Tutorial 10: Servobit](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-10:-ServoBit). Manejo de servos (dos posiciones) desde la FPGA
-* [Icestudio, Nigthly builds](https://icestudio.io/)
-* [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
-* [Cuadernos técnicos sobre FPGAs Libres](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki)
 
