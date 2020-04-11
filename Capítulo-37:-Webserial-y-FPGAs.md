@@ -120,18 +120,13 @@ o encender todos los LEDs, con este comando:
 $ff leds
 ```
 
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/webterm-03.png)
 
-TODO
+## Conclusiones
+
+La API webserial es muy prometedora. Va a permitir hacer aplicaciones WEB que tengan acceso al mundo físico: microprocesadores, FPGAs, impresoras 3D, robots, etc... Todo de una forma muy sencilla para el usuario, sin tener que instalar nada. Simplemente conectándose a una URL
 
 
-## TODO
-
-TODO
-
-* Ejemplo del j1
-* Conclusiones: paneles de test, control impresoras 3D, escornabots.... también en móviles!
-
-https://codelabs.developers.google.com/codelabs/web-serial/index.html?index=..%2F..index#0
 
 * Estado del webserial
 
@@ -166,6 +161,7 @@ Para hacer los **ejemplos** mostrados en este videoblog necesitarás:
 
 ## Enlaces
 
+* [sssss](https://codelabs.developers.google.com/codelabs/web-serial/index.html?index=..%2F..index#0)
 * [Tutorial 18: Bloques con parámetros](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-18:-Bloques-con-par%C3%A1metros). Ejemplo 5: Pinza mecánica
 * [Tutorial 10: Servobit](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-10:-ServoBit). Manejo de servos (dos posiciones) desde la FPGA
 * [Icestudio, Nigthly builds](https://icestudio.io/)
