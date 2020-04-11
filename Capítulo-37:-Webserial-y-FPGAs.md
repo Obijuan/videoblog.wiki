@@ -83,11 +83,19 @@ Ya estamos conectados. Si apretamos el **switch rojo** con el ratón, veremos c�
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/panel-01.png)
 
-Es un panel web
+## Ejemplo 2: Terminal serie web
+
+
 
 TODO
 
-* Ponerlo en marcha!!
+
+## TODO
+
+TODO
+
+* Ejemplo del j1
+* Conclusiones: paneles de test, control impresoras 3D, escornabots.... también en móviles!
 
 https://codelabs.developers.google.com/codelabs/web-serial/index.html?index=..%2F..index#0
 
@@ -95,16 +103,6 @@ https://codelabs.developers.google.com/codelabs/web-serial/index.html?index=..%2
 
 https://bugs.chromium.org/p/chromium/issues/detail?id=884928
 
-## TODO
-
-TODO
-
-* Ejemplo webserial de la pinza: para enseñar de qué va esto
-* Puesta en marcha ejemplo pinza
-  *  Parte del webserial..... 
-  * Carga del circuito
-* Ejemplo del j1
-* Conclusiones: paneles de test, control impresoras 3D, escornabots.... también en móviles!
 
 ## Instrucciones
 
