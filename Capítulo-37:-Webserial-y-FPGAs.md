@@ -88,6 +88,18 @@ Una vez que hayamos termiando de probarlo, es IMPORTANTE **desconetarse del puer
 
 ## Ejemplo 2: Terminal serie web
 
+Además de crear nuestros paneles para acceder al hardware, también podemos usar un **terminal WEB** desde el navegador, cuyo funcionamiento es similar a los terminales serie clásicos
+
+Para probarlo vamos a cargar primero en la Alhambra II un circuito que tiene el **procesador J1** ejecutando un intérprete del **lenguaje FORTH**. El fichero a cargar es este: [j1a-cpu-dev.ice](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/j1a-cpu-dev.ice)
+
+Podéis encontrar **más información** sobre este proyecto en este enlace: [Proyecto J1a-Icestudio](https://github.com/Obijuan/j1a-icestudio)
+
+Ahora abrimos el **terminal WEB**, desde esta URL: [Terminal WEB](https://obijuan.github.io/FPGA-WEB-Serial/WebTerm/index.html)
+
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/webterm-01.png)
+
+Para usarlo tenemos que conectarnos primero, pinchando en **Conectar** y seleccionando el puerto serie. Una vez hecho esto ya podemos escribir comandos en el terminal. Por ejemplo pulsamos ENTER varias veces. El intérprete de FORTH nos devolverá el mensaje "OK"
+
 
 
 TODO
