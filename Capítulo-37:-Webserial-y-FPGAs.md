@@ -14,11 +14,15 @@ TODO
 
 ## Contenido
 
-* [Instrucciones](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-36:-Edici%C3%B3n-de-subm%C3%B3dulos-en-Icestudio#instrucciones)
+* TODO
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
 * [Enlaces](#enlaces)
+
+## TODO
+
+
 
 ## Instrucciones
 
