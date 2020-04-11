@@ -27,9 +27,9 @@ Tenemos el siguiente **escenario** montado: La placa con FPGA [Alhambra II](http
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/pinza-01.png)
 
+Le cargamos un **circuito** para **abrir** y **cerrar** la pinza cuando se **aprieta el pulsador** SW1 de la placa. En el [ejemplo 5 del tutorial 18](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-18:-Bloques-con-par%C3%A1metros#ejemplo-5-pinza-mec%C3%A1nica) están los detalles de este circuito
 
 
-* [Tutorial 18: Bloques con parámetros](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-18:-Bloques-con-par%C3%A1metros#ejemplo-5-pinza-mec%C3%A1nica). Ejemplo 5: Pinza mecánica
 
 * Ponerlo en marcha!!
 
