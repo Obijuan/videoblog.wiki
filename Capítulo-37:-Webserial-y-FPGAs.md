@@ -40,7 +40,29 @@ Desde un **terminal serie** podemos accionar ahora la pinza, sin más que enviar
 
 ### Conexión desde el PANEL WEB
 
-Ahora lo probamos desde una **aplicación Javascript** que están en **una web**. Nos conectamos a esta URL: [PANEL DE PRUEBAS](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-Switch/panel.html). Si ya lo tenemos todo configurado (ver siguiente apartado), nos aparecerá esto:
+Ahora lo probamos desde una **aplicación Javascript** que están en **una web**. Nos conectamos a esta URL: [PANEL DE PRUEBAS](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-Switch/panel.html). 
+
+La **API del Webserial** de momento está en **fase experimental** y no está soportada todavía en todos los navegadores. Yo lo estoy usando con [Chromium](https://www.chromium.org/Home), que es libre y multiplataforma. Tambien funciona en Chrome, Edge y Ópera 
+
+Al ser **experimental** NO está activado por defecto. Será lo primero que hagamos. Al conectarnos la primera vez nos aparecerá un mensaje de aviso diciendo que nuestro navegador NO soporta WEB Serial:
+
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/pinza-04.png)
+
+Activarlo es muy sencillo, sólo hay que poner en la **barra de navegación** esta URL:
+
+```
+chrome://flags/#enable-experimental-web-platform-features
+```
+
+Nos fijamos en la primera opción: **Experimental Web Platform Features**, que por defecto estará desabilitada (Disabled)
+
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/pinza-05.png)
+
+La **activamos** (Enabled). En la parte inferior nos aparecerá una nueva opción indicando que **relancemos** el navegador para que se active la nueva opción
+
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/pinza-06.png)
+
+TODO
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/panel-01.png)
 
