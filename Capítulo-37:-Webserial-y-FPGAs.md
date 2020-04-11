@@ -35,6 +35,8 @@ Ahora queremos controlar la pinza desde el ordenador, a través del puerto serie
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/pinza-03.png)
 
+El circuito está en este fichero: [01-Ejemplo-1-Pinza.ice](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/01-Ejemplo-1-Pinza.ice)
+
 Desde un **terminal serie** podemos accionar ahora la pinza, sin más que enviar el comando "a" más el estado del bit ("0","1")  más un carácter de final de línea "\n". Así, los dos comandos posibles son "a1\n" y "a0\n
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/pinza-02.png)
