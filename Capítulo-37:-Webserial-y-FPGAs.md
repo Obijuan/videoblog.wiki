@@ -83,6 +83,8 @@ Ya estamos conectados. Si apretamos el **switch rojo** con el ratón, veremos c�
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/panel-01.png)
 
+Una vez que hayamos termiando de probarlo, es IMPORTANTE **desconetarse del puerto serie**, para poder usarlo desde otra aplicación. Para ello sólo hay que pinchar en **Disconnect** y el panel vuelve al estado inicial
+
 ## Ejemplo 2: Terminal serie web
 
 
