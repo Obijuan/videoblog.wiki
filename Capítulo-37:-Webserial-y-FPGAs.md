@@ -23,6 +23,10 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 https://codelabs.developers.google.com/codelabs/web-serial/index.html?index=..%2F..index#0
 
+* Estado del webserial
+
+https://bugs.chromium.org/p/chromium/issues/detail?id=884928
+
 ## TODO
 
 TODO
