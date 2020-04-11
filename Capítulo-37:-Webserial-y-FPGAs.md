@@ -14,11 +14,12 @@ Haz click en la imagen para ver el **vídeo en Youtube**
   * [Primer acceso al panel web](#primer-acceso-al-panel-web)
   * [Control de la pinza desde el panel WEB](#control-de-la-pinza-desde-el-panel-web)  
 * [Ejemplo 2: Terminal serie Web](#ejemplo-2-terminal-serie-web)  
-* TODO
+* [Conclusiones](#conclusiones)
+* [Enlaces](#enlaces)
 * [Autor](#autor)
 * [Licencia](#licencia)
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
-* [Enlaces](#enlaces)
+
 
 ## Acceso al mundo físico desde el navegador
 
@@ -145,10 +146,4 @@ La API webserial es muy prometedora. Va a permitir hacer aplicaciones WEB que te
 # Licencia
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
-
-# Créditos y agradecimientos
-
-* **Carlos Venegas**. Ha implementando las nuevas mejoras de icestudio 0.5-dev: edición de módulos, etiquetas y cantidad de errores corregidos. ¡Muchas gracias!
-* **Jesús Arroyo**. Creador de Icestudio. Gracias a esta herramienta podemos acercar la electrónica digital práctica a mucha más gente. ¡Muchas gracias!
-* **Clifford Wolf** y la comunidad de **FPGAs libres**: Gracias a ellos disponemos de herramientas libres para adaptarlas a nuestros propósitos. Muchísimas gracias
 
