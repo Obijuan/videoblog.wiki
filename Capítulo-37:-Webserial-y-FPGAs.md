@@ -63,13 +63,13 @@ La **activamos** (Enabled). En la parte inferior nos aparecerá una nueva opció
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/pinza-06.png)
 
-Se nos abrirá de nuevo el navegador, en la misma página de configuración. Ahora nos volvemos a conectar a la [URL del PANEL]((https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-Switch/panel.html)). Y nos aparecerá este panel, sin el mensaje en rojo anterior:
+Se nos abrirá de nuevo el navegador, en la misma página de configuración. Ahora nos volvemos a conectar a la [URL del PANEL](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-Switch/panel.html). Y nos aparecerá este panel, sin el mensaje en rojo anterior:
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/pinza-07.png)
 
 ### Control de la pinza desde el panel WEB
 
-TODO
+Para acceder al puerto serie, primero tenemos que abrirlo primero pinchando en **Connect**
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/panel-01.png)
 
