@@ -8,7 +8,20 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
+## Contenido
+
+* [Ejemplo 1: Abriendo y cerrando una pinza desde el navegador](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-37:-Webserial-y-FPGAs#ejemplo-1-abriendo-y-cerrando-una-pinza-desde-el-navegador)
+* TODO
+* [Autor](#autor)
+* [Licencia](#licencia)
+* [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
+* [Enlaces](#enlaces)
+
 ## Ejemplo 1: Abriendo y cerrando una pinza desde el navegador
+
+* Ponerlo en marcha!!
+
+## TODO
 
 TODO
 
@@ -18,18 +31,6 @@ TODO
   * Carga del circuito
 * Ejemplo del j1
 * Conclusiones: paneles de test, control impresoras 3D, escornabots.... también en móviles!
-
-## Contenido
-
-* TODO
-* [Autor](#autor)
-* [Licencia](#licencia)
-* [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
-* [Enlaces](#enlaces)
-
-## TODO
-
-
 
 ## Instrucciones
 
