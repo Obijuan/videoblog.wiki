@@ -69,7 +69,7 @@ Se nos abrirá de nuevo el navegador, en la misma página de configuración. Aho
 
 ### Control de la pinza desde el panel WEB
 
-Para acceder al **puerto serie**, primero tenemos que **abrirlo** pinchando en **Connect**
+Para acceder al **puerto serie**, primero tenemos que **abrirlo** pinchando en **Connect**. Esto es obligatorio siempre, porque por motivos de seguridad, el navegador no deja acceder al puerto serie a los programas en javascript, sin nuestro consentimiento
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/pinza-08.png)
 
