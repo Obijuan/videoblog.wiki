@@ -25,7 +25,12 @@ TODO
 
 Tenemos el siguiente **escenario** montado: La placa con FPGA [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA) conectada directamente a una [pinza robótica](http://www.iearobotics.com/wiki/index.php?title=Freecad:_Pinza_mecanica) accionada por un **servo**
 
+
+
 (Dibujo panel)
+
+
+* [Tutorial 18: Bloques con parámetros](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-18:-Bloques-con-par%C3%A1metros#ejemplo-5-pinza-mec%C3%A1nica). Ejemplo 5: Pinza mecánica
 
 * Ponerlo en marcha!!
 
@@ -74,7 +79,8 @@ Para hacer los **ejemplos** mostrados en este videoblog necesitarás:
 
 ## Enlaces
 
-* [Tutorial 18: Servobit](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-10:-ServoBit). Manejo de servos (dos posiciones) desde la FPGA
+* [Tutorial 18: Bloques con parámetros](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-18:-Bloques-con-par%C3%A1metros). Ejemplo 5: Pinza mecánica
+* [Tutorial 10: Servobit](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-10:-ServoBit). Manejo de servos (dos posiciones) desde la FPGA
 * [Icestudio, Nigthly builds](https://icestudio.io/)
 * [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
 * [Cuadernos técnicos sobre FPGAs Libres](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki)
