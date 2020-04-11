@@ -29,7 +29,15 @@ Tenemos el siguiente **escenario** montado: La placa con FPGA [Alhambra II](http
 
 Le cargamos un **circuito** para **abrir** y **cerrar** la pinza cuando se **aprieta el pulsador** SW1 de la placa. En el [ejemplo 5 del tutorial 18](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-18:-Bloques-con-par%C3%A1metros#ejemplo-5-pinza-mec%C3%A1nica) están los detalles de este circuito
 
+Ahora queremos controlar la pinza desde el ordenador, a través del puerto serie, además de a través del pulsador. Añadimos al circuito un **switch virtual**. Es un bloque recibe un **comando** por el **puerto serie** y saca un cero o uno, como si fuese un pulsador cualquiera
 
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/pinza-03.png)
+
+Desde un **terminal serie** podemos accionar ahora la pinza, sin más que enviar el comando "a" más el estado del bit ("0","1")  más un carácter de final de línea "\n". Así, los dos comandos posibles son "a1\n" y "a0\n
+
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/pinza-02.png)
+
+TODO
 
 * Ponerlo en marcha!!
 
