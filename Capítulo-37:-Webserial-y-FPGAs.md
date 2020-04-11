@@ -23,7 +23,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ## Acceso al mundo físico desde el navegador
 
-TODO
+Gracias a la **API** Experimental de **WebSeial** podemos acceder a dispositivos externos al ordenador desde el **navegador** a través del **puerto serie**. Esto permite que nos comuniquemos muy fácilmente con nuestros circuitos de las **FPGAs**, o microprocesadores en placas como **Arduino**
 
 ## Ejemplo 1: Abriendo y cerrando una pinza
 
