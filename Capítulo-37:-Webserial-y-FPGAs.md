@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/Portada/2020-04-11-cover.png)
 
 # Vídeo
 
