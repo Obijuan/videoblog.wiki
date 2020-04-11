@@ -17,11 +17,15 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 * [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
 * [Enlaces](#enlaces)
 
-## Introducción: Acceso al mundo físico desde el navegador
+## Acceso al mundo físico desde el navegador
 
-
+TODO
 
 ## Ejemplo 1: Abriendo y cerrando una pinza
+
+Tenemos el siguiente **escenario** montado: La placa con FPGA [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA) conectada directamente a una [pinza robótica](http://www.iearobotics.com/wiki/index.php?title=Freecad:_Pinza_mecanica) accionada por un **servo**
+
+(Dibujo panel)
 
 * Ponerlo en marcha!!
 
