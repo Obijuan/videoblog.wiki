@@ -100,6 +100,25 @@ Ahora abrimos el **terminal WEB**, desde esta URL: [Terminal WEB](https://obijua
 
 Para usarlo tenemos que conectarnos primero, pinchando en **Conectar** y seleccionando el puerto serie. Una vez hecho esto ya podemos escribir comandos en el terminal. Por ejemplo pulsamos ENTER varias veces. El intérprete de FORTH nos devolverá el mensaje "OK"
 
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-37-WebSerial/wiki/webterm-02.png)
+
+Podemos probar unos cuandos comandos sencillos de Forth, como por ejemplo realizar una suma:
+
+```
+1 2 + .
+```
+
+o mostrar todas las palabras implementadas en este Forth:
+
+```
+words
+```
+
+o encender todos los LEDs, con este comando:
+
+```
+$ff leds
+```
 
 
 TODO
