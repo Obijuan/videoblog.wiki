@@ -10,7 +10,12 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ## Descripción
 
-TODO
+* Ejemplo webserial de la pinza: para enseñar de qué va esto
+* Puesta en marcha ejemplo pinza
+  *  Parte del webserial..... 
+  * Carga del circuito
+* Ejemplo del j1
+* Conclusiones: paneles de test, control impresoras 3D, escornabots.... también en móviles!
 
 ## Contenido
 
