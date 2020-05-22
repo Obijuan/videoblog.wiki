@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-38-Componentes-virtuales-FPGA/wiki/Portada/2020-05-22-cover.png)
 
 # Vídeo
 
