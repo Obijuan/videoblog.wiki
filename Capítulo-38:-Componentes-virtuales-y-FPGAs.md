@@ -2,7 +2,7 @@
 
 # Vídeo
 
-* **Fecha**: 2020/Mayo/22
+* **Fecha**: 2020/Mayo/23
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
@@ -10,29 +10,10 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ## Descripción
 
-TODO
+Aprenderemos a utilizar **elementos virtuales**: Interruptores, pulsadores y LEDs para **comunicarnos** con nuestros **circuitos reales** desde el ordenador, y poder así hacer pruebas más fácilmente. Usaremos los elementos que se encuentran disponibles en la **colección LOVE-FPGA**
 
-## Contenido
-
-* [Instrucciones](#instrucciones)
-* [Display SPI de 4 dígitos y 7 segmentos](#display-spi-de-4-d%C3%ADgitos-y-7-segmentos)
-* [Autor](#autor)
-* [Licencia](#licencia)
-* [Créditos y agradecimientos](#cr%C3%A9ditos-y-agradecimientos)
-* [Enlaces](#enlaces)
-
-## Instrucciones
-
-Para hacer los **ejemplos** mostrados en este videoblog necesitarás:
-
-* [Jedi collection 1.8.0](https://github.com/FPGAwars/Collection-Jedi). Colección Jedi de bloques para Icestudio (1.8.0 ó superior)
-* [Icestudio 0.4-dev nightly](https://icestudio.io/#lk-download). Versión de icestudio 0.4-dev Nightly o superior
-
-![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-34-display-spi/wiki/icestudio-01.png)
-
-## Display SPI de 4 dígitos y 7 segmentos
-
-Toda la información está disponible en el [CT.7: Display SPI de 4 dígitos de 7 segmentos](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.7:-Display-SPI-de-4-d%C3%ADgitos-de-7-segmentos)
+Toda la información está disponible en el [CT.8: Entrada y Salida de bits con componentes virtuales
+](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales)
 
 # Autor
 
