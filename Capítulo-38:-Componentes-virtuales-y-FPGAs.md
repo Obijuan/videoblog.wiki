@@ -27,7 +27,7 @@ Toda la información está disponible en el [CT.8: Entrada y Salida de bits con 
 
 # Créditos y agradecimientos
 
-(TODO)
+* [Carlos Venegas](https://github.com/cavearr). Muchísimas gracias por toda tu ayuda y tus aportaciones :smile:
 
 ## Enlaces
 
