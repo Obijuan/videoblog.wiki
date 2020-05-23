@@ -29,4 +29,4 @@
 35. [FPGAs: Máquina de contar. Controlador para Display SPI](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-35:-FPGAs:-M%C3%A1quina-de-contar.-Controlador-para-Display-SPI)  
 36. [FPGAs: Edición de submódulos en Icestudio 0.5-dev](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-36:-Edici%C3%B3n-de-subm%C3%B3dulos-en-Icestudio)
 37. [Webserial y FPGAs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-37:-Webserial-y-FPGAs)
-
+38. [Componentes virtuales y FPGA](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-38:-Componentes-virtuales-y-FPGAs)  
