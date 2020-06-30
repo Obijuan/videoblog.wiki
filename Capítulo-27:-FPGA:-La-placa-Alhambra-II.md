@@ -90,7 +90,7 @@ Este **circuito** de pruebas está disponible en el [repositorio de la alhambra 
 
 ## Cargando el circuito "hola mundo"
 
-**Sintetizaremos** y **cargaremos** un circuito que hace parpadear el **LED 7** de la Alhambra II. Instalar la **última versión** de icestudio, que actualente es la **0.4-dev nightly** que puedes [descargar de este enlace](https://icestudio.io/#lk-download) para Linux, Mac y Windows
+**Sintetizaremos** y **cargaremos** un circuito que hace parpadear el **LED 7** de la Alhambra II. Instalar la **última versión** de icestudio, que en el momento de haces este vído blog es la **0.4-dev nightly** que puedes [descargar de este enlace](https://icestudio.io/#lk-download) para Linux, Mac y Windows.
 
 ![](https://github.com/Obijuan/videoblog/raw/master/Video-27-FPGA-La-placa-Alhambra-II/wiki/Alhambra-II-06.png)
 
