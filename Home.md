@@ -48,7 +48,15 @@ Los **capitulos anteriores** se estaban documentando en otra wiki. Desde Diciemb
 # Sobre este VideoBlog
 Este videoblog está realizado exclusivamente **usando herramientas libres**
 
-## Desde el videoblog 27
+## Desde el Videoblog 39
+* **Sistema Operativo**: [Ubunu GNU/Linux 20.04](https://es.wikipedia.org/wiki/Ubuntu)
+* **Grabación escritorio**: [Open Broadcaster Software](https://obsproject.com/es) OBS 26
+* **Inkscape**: 1.0.1
+* **Gimp**: 2.10.20
+* **Capturas de pantalla**: Flameshot 0.6.0
+* **Gif animados**: Peek 1.3.1
+
+## Videoblogs del 27 al 38
 * **Sistema Operativo**: [Ubunu GNU/Linux 18.04](https://es.wikipedia.org/wiki/Ubuntu)
 * **Grabación escritorio**: Kazam 1.4.5
 * **Inkscape**: 0.92.4
