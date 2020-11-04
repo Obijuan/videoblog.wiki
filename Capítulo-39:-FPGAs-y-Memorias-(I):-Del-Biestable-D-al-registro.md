@@ -6,14 +6,13 @@
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi/u5eY0O72oyo/0.jpg)](https://www.youtube.com/watch?v=u5eY0O72oyo&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=38)
+[![Click to see the youtube video](http://img.youtube.com/vi/x2YvcWnVVhc/0.jpg)](https://www.youtube.com/watch?v=x2YvcWnVVhc&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=39)
 
 ## Descripción
 
-Aprenderemos a utilizar **elementos virtuales**: Interruptores, pulsadores y LEDs para **comunicarnos** con nuestros **circuitos reales** desde el ordenador, y poder así hacer pruebas más fácilmente. Usaremos los elementos que se encuentran disponibles en la **colección LOVE-FPGA**
+Miniserie de vídeos sobre las Memorias en FPGAs Libres. En este vamos desde el Biestable D hasta los registros
 
-Toda la información está disponible en el [CT.8: Entrada y Salida de bits con componentes virtuales
-](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales)
+Toda la información está disponible en el [CT.9: Memorias](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.9:-Memorias)
 
 # Autor
 
