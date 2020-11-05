@@ -1,4 +1,4 @@
-![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-42-FPGA-Memoria-4/wiki/Portada/2020-11-05-cover.png)
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-43-FPGA-Memoria-5/wiki/Portada/2020-11-05-cover.png)
 
 # Vídeo
 
