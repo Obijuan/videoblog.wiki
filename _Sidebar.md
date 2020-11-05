@@ -32,3 +32,4 @@
 38. [Componentes virtuales y FPGA](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-38:-Componentes-virtuales-y-FPGAs)  
 39. [FPGAs y Memoria (I): Del biestable D al registro](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-39:-FPGAs-y-Memorias-(I):-Del-Biestable-D-al-registro)  
 40. [FPGAs y Memoria (II): Banco de registros](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-40:-FPGAs-y-Memorias-(II):-Banco-de-registros)  
+41. [FPGAs y Memoria (III): Memorias síncronas](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-41:-FPGAs-y-Memorias-(III):-Memorias-s%C3%ADncronas)  
