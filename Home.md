@@ -45,7 +45,7 @@ Los **capitulos anteriores** se estaban documentando en otra wiki. Desde Diciemb
 | [Capítulo 41: FPGAs y Memorias (III): Memorias síncronas](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-41:-FPGAs-y-Memorias-(III):-Memorias-s%C3%ADncronas) | [Videoblog 41](https://www.youtube.com/watch?v=nlVtQxu_SZI&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=41)|
 | [Capítulo 42: FPGAs y Memorias (IV): Aplicación: Secuencia programable en los LEDs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-42:-FPGAs-y-Memorias-(IV):-Aplicaci%C3%B3n:-Secuencia-programable-en-los-LEDs) | [Videoblog 42](https://www.youtube.com/watch?v=kBYGC3ywQSk&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=42) |
 | [Capítulo 43: FPGAs y Memorias (V): Aplicación: Volcado de memoria al PC](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-43:-FPGAs-y-Memorias-(IV):-Aplicaci%C3%B3n:-Volcado-de-memoria-al-PC) | [Videoblog 43](https://www.youtube.com/watch?v=Cb3tc0mheuU&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=43) |
-| Capítulo 44: FPGAs y Memorias (VI): Mapeo de recursos en memoria | [Videoblog 44](https://www.youtube.com/watch?v=8NVwLoBVHQM&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=44) |
+| [Capítulo 44: FPGAs y Memorias (VI): Mapeo de recursos en memoria](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-44:-FPGAs-y-Memorias-(VI):-Mapeo-de-recursos-en-memoria) | [Videoblog 44](https://www.youtube.com/watch?v=8NVwLoBVHQM&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=44) |
 
 
 
