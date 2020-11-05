@@ -43,7 +43,7 @@ Los **capitulos anteriores** se estaban documentando en otra wiki. Desde Diciemb
 | [Capítulo 39: FPGAs y Memorias (I): Del biestable D al registro](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-39:-FPGAs-y-Memorias-(I):-Del-Biestable-D-al-registro) | [Videoblog 39](https://www.youtube.com/watch?v=x2YvcWnVVhc&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=39])|
 | [Capítulo 40: FPGAs y Memorias (II): Banco de registros](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-40:-FPGAs-y-Memorias-(II):-Banco-de-registros) | [Videoblog 40](https://www.youtube.com/watch?v=ufhYHGrLlhI&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=40)|
 | [Capítulo 41: FPGAs y Memorias (III): Memorias síncronas](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-41:-FPGAs-y-Memorias-(III):-Memorias-s%C3%ADncronas) | [Videoblog 41](https://www.youtube.com/watch?v=nlVtQxu_SZI&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=41)|
-| [Capítulo 42: FPGAs y Memorias (IV): Aplicación: Secuencia programable en los LEDs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-42:-FPGAs-y-Memorias-(IV):-Aplicaci%C3%B3n:-Secuencia-programable-en-los-LEDs) | Videoblog 42() |
+| [Capítulo 42: FPGAs y Memorias (IV): Aplicación: Secuencia programable en los LEDs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-42:-FPGAs-y-Memorias-(IV):-Aplicaci%C3%B3n:-Secuencia-programable-en-los-LEDs) | [Videoblog 42](https://www.youtube.com/watch?v=kBYGC3ywQSk&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=42) |
 | Capítulo 43: FPGAs y Memorias (V): Aplicación: Volcado de memoria al PC() | Videoblog 43() |
 | Capítulo 44: FPGAs y Memorias (VI): Mapeo de recursos en memoria | Videoblog 44() |
 
