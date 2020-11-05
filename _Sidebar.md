@@ -35,3 +35,4 @@
 41. [FPGAs y Memoria (III): Memorias síncronas](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-41:-FPGAs-y-Memorias-(III):-Memorias-s%C3%ADncronas)  
 42. [FPGAs y Memoria (VI): Aplicación: Secuencia programable en los LEDs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-42:-FPGAs-y-Memorias-(IV):-Aplicaci%C3%B3n:-Secuencia-programable-en-los-LEDs)  
 43. [FPGAs y Memoria (V): Aplicación: Volcado de memoria al PC](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-43:-FPGAs-y-Memorias-(IV):-Aplicaci%C3%B3n:-Volcado-de-memoria-al-PC)  
+44. [FPGAs y Memorias (VI): Mapeo de recursos en memoria](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-44:-FPGAs-y-Memorias-(VI):-Mapeo-de-recursos-en-memoria)  
