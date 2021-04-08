@@ -10,7 +10,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ## Descripción
 
-Miniserie de vídeos sobre entradas y pulsadores en FPGAs Libres. En este vamos las etapas de procesamiento de las entradas
+Miniserie de vídeos sobre entradas y pulsadores en FPGAs Libres. En este vemos las etapas de procesamiento de las entradas
 
 Toda la información está disponible en el [CT.10: Pulsadores y entradas](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores)
 
