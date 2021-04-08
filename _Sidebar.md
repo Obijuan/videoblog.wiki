@@ -37,4 +37,4 @@
 43. [FPGAs y Memoria (V): Aplicación: Volcado de memoria al PC](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-43:-FPGAs-y-Memorias-(IV):-Aplicaci%C3%B3n:-Volcado-de-memoria-al-PC)  
 44. [FPGAs y Memorias (VI): Mapeo de recursos en memoria](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-44:-FPGAs-y-Memorias-(VI):-Mapeo-de-recursos-en-memoria)  
 45. [FPGAs y Pulsadores (I). Etapas de procesamiento de las entradas](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-45:-FPGAs.-Pulsadores-(I).-Etapas-de-procesamiento-de-las-entradas)  
-46: [FPGAs y Pulsadores (II). La etapa física: pulsadores y placas](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-46:-FPGAs.-La-etapa-f%C3%ADsica:-Pulsadores-y-placas)  
+46. [FPGAs y Pulsadores (II). La etapa física: pulsadores y placas](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-46:-FPGAs.-La-etapa-f%C3%ADsica:-Pulsadores-y-placas)  
