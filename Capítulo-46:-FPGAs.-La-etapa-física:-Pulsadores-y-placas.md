@@ -1,4 +1,4 @@
-![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-46-FPGA-pulsador-2/wiki/Portada/2021-04-08-cover.png)
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-47-FPGA-pulsador-3/wiki/Portada/2021-04-13-cover.png)
 
 # Vídeo
 
@@ -6,7 +6,7 @@
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi/j1BixPMFWGY/0.jpg)](https://www.youtube.com/watch?v=j1BixPMFWGY&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=48)
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ## Descripción
 
