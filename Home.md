@@ -49,6 +49,9 @@ Los **capitulos anteriores** se estaban documentando en otra wiki. Desde Diciemb
 | [Capítulo 45: FPGAs. Pulsadores (I). Etapas de procesamiento de las entradas](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-45:-FPGAs.-Pulsadores-(I).-Etapas-de-procesamiento-de-las-entradas) | [Videoblog 45](https://www.youtube.com/watch?v=TWnnmXevXKo&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=48) |
 | [Capítulo 46: FPGAs. Pulsadores (II). La etapa física: pulsadores y placas](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-46:-FPGAs.-La-etapa-f%C3%ADsica:-Pulsadores-y-placas) | [Videoblog 46](https://www.youtube.com/watch?v=j1BixPMFWGY&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=48) |
 | [Capítulo 47: FPGAs. Pulsadores (III). Etapas 1 y 2: Pull-ups y pull-downs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-47:-FPGAs.-Etapas-1-y-2:-pull-ups-y-Pull-downs) | Videoblog 47 |
+| [Capítulo 48: FPGAs. Pulsadores (IV). Etapa 3: Sincronización](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-48:-FPGAs.-Etapa-3:-Sincronizaci%C3%B3n) | Videoblog 48 |
+
+https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-48:-FPGAs.-Etapa-3:-Sincronizaci%C3%B3n
 
 # Sobre este VideoBlog
 Este videoblog está realizado exclusivamente **usando herramientas libres**
