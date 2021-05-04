@@ -51,7 +51,6 @@ Los **capitulos anteriores** se estaban documentando en otra wiki. Desde Diciemb
 | [Capítulo 47: FPGAs. Pulsadores (III). Etapas 1 y 2: Pull-ups y pull-downs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-47:-FPGAs.-Etapas-1-y-2:-pull-ups-y-Pull-downs) | [Videoblog 47](https://www.youtube.com/watch?v=TBOwKngTJ1I&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=47) |
 | [Capítulo 48: FPGAs. Pulsadores (IV). Etapa 3: Sincronización](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-48:-FPGAs.-Etapa-3:-Sincronizaci%C3%B3n) | Videoblog 48 |
 
-https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-48:-FPGAs.-Etapa-3:-Sincronizaci%C3%B3n
 
 # Sobre este VideoBlog
 Este videoblog está realizado exclusivamente **usando herramientas libres**
