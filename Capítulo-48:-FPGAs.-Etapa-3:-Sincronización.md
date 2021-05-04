@@ -7,7 +7,7 @@
 
 Haz click en la imagen para ver el **vídeo en Youtube**
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/lTEmB7vP8WI/0.jpg)](https://www.youtube.com/watch?v=lTEmB7vP8WI&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=47)
 
 ## Descripción
 
