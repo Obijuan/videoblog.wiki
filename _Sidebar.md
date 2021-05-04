@@ -39,3 +39,6 @@
 45. [FPGAs y Pulsadores (I). Etapas de procesamiento de las entradas](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-45:-FPGAs.-Pulsadores-(I).-Etapas-de-procesamiento-de-las-entradas)  
 46. [FPGAs y Pulsadores (II). La etapa física: pulsadores y placas](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-46:-FPGAs.-La-etapa-f%C3%ADsica:-Pulsadores-y-placas)  
 47. [FPGAs y Pulsadores (III). Etapas 1 y 2: Pull-ups y pull-downs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-47:-FPGAs.-Etapas-1-y-2:-pull-ups-y-Pull-downs)  
+48. [FPGAs y Pulsadores (IV). Etapa 3: Sincronización](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-48:-FPGAs.-Etapa-3:-Sincronizaci%C3%B3n)  
+
+
