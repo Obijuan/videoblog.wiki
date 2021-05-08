@@ -41,5 +41,5 @@
 47. [FPGAs y Pulsadores (III). Etapas 1 y 2: Pull-ups y pull-downs](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-47:-FPGAs.-Etapas-1-y-2:-pull-ups-y-Pull-downs)  
 48. [FPGAs y Pulsadores (IV). Etapa 3: Sincronización](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-48:-FPGAs.-Etapa-3:-Sincronizaci%C3%B3n)  
 49. [FPGAs y Pulsadores (V). Etapa 4: Normalización](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-49:-FPGAs.-Etapa-4:-Normalizaci%C3%B3n) 
-
+50. [FPGAs y Pulsadores (VI). Etapa 5: Antirrebotes](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-50:-FPGAs.-Etapa-5:-Antirrebotes) 
 
