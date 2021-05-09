@@ -1,4 +1,4 @@
-![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-50-FPGA-pulsador-5/wiki/Portada/2021-05-04-cover.png)
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-51-FPGA-pulsador-6/wiki/Portada/2021-05-04-cover.png)
 
 
 # Vídeo
