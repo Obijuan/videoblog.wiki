@@ -1,0 +1,37 @@
+![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-52-FPGA-iceK/wiki/Portada/2021-05-31-cover.png)
+
+
+# Vídeo
+
+* **Fecha**: 2021/Mayo/31
+
+Haz click en la imagen para ver el **vídeo en Youtube**
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+## Descripción
+
+Miniserie de 3 vídeos sobre la colección iceK para trabajar con constantes
+
+Toda la información está disponible en el [repositiroio de la colección iceK](https://github.com/FPGAwars/iceK) y en su [Wiki](https://github.com/FPGAwars/iceK/wiki)]
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/logos-urjc-gsyc-peloto.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Créditos y agradecimientos
+
+* [Carlos Venegas](https://github.com/cavearr). Muchísimas gracias por toda tu ayuda y tus aportaciones :smile:
+
+## Enlaces
+
+* [Icestudio, Nigthly builds](https://icestudio.io/)
+* [Tutorial de Electrónica digital para makers con FPGAs libres](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki)
+* [Cuadernos técnicos sobre FPGAs Libres](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki)
+
