@@ -1,11 +1,21 @@
 ![](https://github.com/Obijuan/videoblog/raw/master/Videoblog-52-FPGA-iceK/wiki/Portada/2021-05-31-cover.png)
 
 
-# Vídeo
+# Vídeos
 
 * **Fecha**: 2021/Mayo/31
 
 Haz click en la imagen para ver el **vídeo en Youtube**
+
+## Vídeo 1/3: Instalación de la colección en Icestudio
+
+[![Click to see the youtube video](http://img.youtube.com/vi/s3JRc4vwrPA/0.jpg)](https://www.youtube.com/watch?v=s3JRc4vwrPA&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=52)
+
+## Vídeo 2/3: Manejando constantes
+
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+
+## Vídeo 3/3: ¡Contribuye! Traducciones y contribuciones  
 
 [![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
