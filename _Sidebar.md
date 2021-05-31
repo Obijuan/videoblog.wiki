@@ -43,5 +43,5 @@
 49. [FPGAs y Pulsadores (V). Etapa 4: Normalización](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-49:-FPGAs.-Etapa-4:-Normalizaci%C3%B3n) 
 50. [FPGAs y Pulsadores (VI). Etapa 5: Antirrebotes](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-50:-FPGAs.-Etapa-5:-Antirrebotes) 
 51. [FPGAs y Pulsadores (VII). Ejemplos de uso](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-51:-FPGAs.-Pulsadores.-Ejemplos-de-uso)   
-52. (-54). [FPGAs. Colección iceK y contantes](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-52:-FPGAs.-Colecci%C3%B3n-iceK.-Constantes)  
+52. (-54). [Colección iceK. FPGAs y contantes](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-52:-FPGAs.-Colecci%C3%B3n-iceK.-Constantes)  
 
