@@ -17,7 +17,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 ## Vídeo 3/4: Ejemplos "Hola mundo"
 
-[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/UWahee_PGdI/0.jpg)](https://www.youtube.com/watch?v=UWahee_PGdI&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=54)
 
 ## Vídeo 4/4: ¡Contribuye! Traducciones y contribuciones  
 
